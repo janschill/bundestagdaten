@@ -49,12 +49,6 @@
    "n_reden": 29
   },
   {
-   "speaker": "Marc Biadacz",
-   "party": "CDU/CSU",
-   "rate": 22.2,
-   "n_reden": 14
-  },
-  {
    "speaker": "Jasmina Hostert",
    "party": "SPD",
    "rate": 22.2,
@@ -89,6 +83,12 @@
    "party": "Grüne",
    "rate": 20.9,
    "n_reden": 19
+  },
+  {
+   "speaker": "Knut Abraham",
+   "party": "CDU/CSU",
+   "rate": 20.8,
+   "n_reden": 17
   }
  ],
  "zurufe": [
@@ -100,7 +100,7 @@
   {
    "person": "Dr. Götz Frömming",
    "party": "AfD",
-   "n": 1357
+   "n": 1364
   },
   {
    "person": "Martin Reichardt",
@@ -115,7 +115,7 @@
   {
    "person": "Jörn König",
    "party": "AfD",
-   "n": 1000
+   "n": 1017
   },
   {
    "person": "Beatrix von Storch",
@@ -130,7 +130,7 @@
   {
    "person": "Britta Haßelmann",
    "party": "Grüne",
-   "n": 864
+   "n": 867
   },
   {
    "person": "Lisa Badum",
@@ -160,7 +160,7 @@
   {
    "person": "Filiz Polat",
    "party": "Grüne",
-   "n": 609
+   "n": 611
   },
   {
    "person": "Claudia Roth",

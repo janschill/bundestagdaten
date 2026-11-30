@@ -1,5 +1,5 @@
 {
- "gesamt": 47487,
+ "gesamt": 47690,
  "jahre": [
   2025,
   2026
@@ -7,19 +7,19 @@
  "haeufig": [
   {
    "quote": "Ja!",
-   "n": 481
+   "n": 484
   },
   {
    "quote": "Genau!",
-   "n": 469
+   "n": 470
   },
   {
    "quote": "So ist es!",
-   "n": 422
+   "n": 423
   },
   {
    "quote": "Hört! Hört!",
-   "n": 301
+   "n": 302
   },
   {
    "quote": "Richtig!",
@@ -31,7 +31,7 @@
   },
   {
    "quote": "Sehr gut!",
-   "n": 153
+   "n": 154
   },
   {
    "quote": "Aha!",
@@ -39,7 +39,7 @@
   },
   {
    "quote": "Sehr richtig!",
-   "n": 137
+   "n": 138
   },
   {
    "quote": "Doch!",
@@ -51,169 +51,169 @@
   },
   {
    "quote": "Quatsch!",
-   "n": 109
+   "n": 110
   }
  ],
  "zuletzt": [
   {
-   "quote": "Ich kriege dafür immer Ordnungsrufe!",
-   "person": "Martin Reichardt",
+   "quote": "Wir sitzen nicht im gleichen Ausschuss!",
+   "person": "Dr. Michael Espendiller",
    "party": "AfD",
-   "to_speaker": "Christoph Naser",
+   "to_speaker": "Oliver Pöpsel",
    "to_party": "CDU/CSU",
-   "date": "2026-11-26"
+   "date": "2026-11-27"
   },
   {
-   "quote": "Was? Und Frauenfeindlichkeit nicht vergessen!",
-   "person": "Stephan Brandner",
-   "party": "AfD",
-   "to_speaker": "Carl-Philipp Sassenrath",
-   "to_party": "CDU/CSU",
-   "date": "2026-11-26"
-  },
-  {
-   "quote": "Sie haben sie gemacht, die Probleme! Das ist noch viel schlimmer!",
-   "person": "Stephan Brandner",
-   "party": "AfD",
-   "to_speaker": "Carl-Philipp Sassenrath",
-   "to_party": "CDU/CSU",
-   "date": "2026-11-26"
-  },
-  {
-   "quote": "Ja, das wollen wir auch! Da sind wir uns ja einig!",
-   "person": "Stephan Brandner",
-   "party": "AfD",
-   "to_speaker": "Carl-Philipp Sassenrath",
-   "to_party": "CDU/CSU",
-   "date": "2026-11-26"
-  },
-  {
-   "quote": "Orientierungslosigkeit?",
-   "person": "Dr. Sandra Detzer",
-   "party": "Grüne",
-   "to_speaker": "Carl-Philipp Sassenrath",
-   "to_party": "CDU/CSU",
-   "date": "2026-11-26"
-  },
-  {
-   "quote": "Ausgaben und Schulden explodieren!",
-   "person": "Stephan Brandner",
-   "party": "AfD",
-   "to_speaker": "Carl-Philipp Sassenrath",
-   "to_party": "CDU/CSU",
-   "date": "2026-11-26"
-  },
-  {
-   "quote": "Ja, dann machen Sie was dagegen! Sie regieren doch!",
-   "person": "Stephan Brandner",
-   "party": "AfD",
-   "to_speaker": "Carl-Philipp Sassenrath",
-   "to_party": "CDU/CSU",
-   "date": "2026-11-26"
-  },
-  {
-   "quote": "Ja, das Richtige machen!",
-   "person": "Dr. Klaus Wiener",
+   "quote": "Das sind EU-Gesetze!",
+   "person": "Dr. Hülya Düber",
    "party": "CDU/CSU",
-   "to_speaker": "Katrin Uhlig",
+   "to_speaker": "René Springer",
+   "to_party": "AfD",
+   "date": "2026-11-27"
+  },
+  {
+   "quote": "Sind die Grünen jetzt eine Autobahnpartei? Das ist ja echt eine total neue Qualität!",
+   "person": "Florian Oßner",
+   "party": "CDU/CSU",
+   "to_speaker": "Paula Piechotta",
    "to_party": "Grüne",
-   "date": "2026-11-26"
+   "date": "2026-11-27"
   },
   {
-   "quote": "Wer ist Linnemann?",
-   "person": "Dr. Sandra Detzer",
+   "quote": "Seit wann sind die Grünen für Autos?",
+   "person": "Henning Rehbaum",
+   "party": "CDU/CSU",
+   "to_speaker": "Paula Piechotta",
+   "to_party": "Grüne",
+   "date": "2026-11-27"
+  },
+  {
+   "quote": "Unfassbar!",
+   "person": "Dr. Julia Verlinden",
    "party": "Grüne",
-   "to_speaker": "Daniel Walter",
-   "to_party": "SPD",
-   "date": "2026-11-26"
+   "to_speaker": "Paula Piechotta",
+   "to_party": "Grüne",
+   "date": "2026-11-27"
   },
   {
-   "quote": "Sehr wahr!",
-   "person": "Jürgen Coße",
-   "party": "SPD",
-   "to_speaker": "Daniel Walter",
-   "to_party": "SPD",
-   "date": "2026-11-26"
-  },
-  {
-   "quote": "Klar! Wenn Sie reden bestimmt!",
-   "person": "Enrico Komning",
-   "party": "AfD",
-   "to_speaker": "Tamara Mazzi",
-   "to_party": "Linke",
-   "date": "2026-11-26"
-  },
-  {
-   "quote": "Doch, er wirkt!",
-   "person": "Dr. Andreas Lenz",
+   "quote": "Sehr gut!",
+   "person": "Henning Rehbaum",
    "party": "CDU/CSU",
-   "to_speaker": "Tamara Mazzi",
-   "to_party": "Linke",
-   "date": "2026-11-26"
-  },
-  {
-   "quote": "Doch, wirkt! Wirkt sehr gut! Können Sie nachlesen! 35 Prozent kommen an!",
-   "person": "Dr. Klaus Wiener",
-   "party": "CDU/CSU",
-   "to_speaker": "Tamara Mazzi",
-   "to_party": "Linke",
-   "date": "2026-11-26"
-  },
-  {
-   "quote": "Reden Sie doch mal über den Haushalt! Reden Sie mal über den Haushalt!",
-   "person": "Dr. Klaus Wiener",
-   "party": "CDU/CSU",
-   "to_speaker": "Tamara Mazzi",
-   "to_party": "Linke",
-   "date": "2026-11-26"
-  },
-  {
-   "quote": "Nee! Die Konzerne finanzieren den Staat, Frau Mazzi! So rum läuft das! Gucken Sie sich mal die Steuerstatistiken an! Am Ende übrigens auch Ihre Diät!",
-   "person": "Dr. Klaus Wiener",
-   "party": "CDU/CSU",
-   "to_speaker": "Tamara Mazzi",
-   "to_party": "Linke",
-   "date": "2026-11-26"
-  },
-  {
-   "quote": "Wo ist der günstig?",
-   "person": "Ruben Rupp",
-   "party": "AfD",
-   "to_speaker": "Tamara Mazzi",
-   "to_party": "Linke",
-   "date": "2026-11-26"
-  },
-  {
-   "quote": "Nee! Nicht alles!",
-   "person": "Daniel Walter",
-   "party": "SPD",
-   "to_speaker": "Sepp Müller",
+   "to_speaker": "Florian Oßner",
    "to_party": "CDU/CSU",
-   "date": "2026-11-26"
+   "date": "2026-11-27"
   },
   {
-   "quote": "0,1 Prozent dieses Quartal!",
-   "person": "Raimond Scheirich",
-   "party": "AfD",
-   "to_speaker": "Sepp Müller",
-   "to_party": "CDU/CSU",
-   "date": "2026-11-26"
-  },
-  {
-   "quote": "Trotz dieser Regierung!",
-   "person": "Katrin Uhlig",
+   "quote": "Also bis jetzt nicht!",
+   "person": "Dr. Paula Piechotta",
    "party": "Grüne",
-   "to_speaker": "Sepp Müller",
+   "to_speaker": "Florian Oßner",
    "to_party": "CDU/CSU",
-   "date": "2026-11-26"
+   "date": "2026-11-27"
   },
   {
-   "quote": "Lächerlich!",
-   "person": "Steffen Kotré",
-   "party": "AfD",
-   "to_speaker": "Sepp Müller",
-   "to_party": "CDU/CSU",
-   "date": "2026-11-26"
+   "quote": "Das ist ja alles super konkret! Dafür sind Sie schon etwas zu lange im Haushaltsausschuss!",
+   "person": "Dr. Paula Piechotta",
+   "party": "Grüne",
+   "to_speaker": "Marcus Bühl",
+   "to_party": "AfD",
+   "date": "2026-11-27"
+  },
+  {
+   "quote": "Nicht alle!",
+   "person": "Björn Simon",
+   "party": "CDU/CSU",
+   "to_speaker": "Marcus Bühl",
+   "to_party": "AfD",
+   "date": "2026-11-27"
+  },
+  {
+   "quote": "Wer fährt denn eure Taxis?",
+   "person": "Cem Ince",
+   "party": "Linke",
+   "to_speaker": "René Springer",
+   "to_party": "AfD",
+   "date": "2026-11-27"
+  },
+  {
+   "quote": "Jetzt reicht’s aber!",
+   "person": "Katalin Gennburg",
+   "party": "Linke",
+   "to_speaker": "René Springer",
+   "to_party": "AfD",
+   "date": "2026-11-27"
+  },
+  {
+   "quote": "Rechtsextremistisches Phantasialand!",
+   "person": "Leon Eckert",
+   "party": "Grüne",
+   "to_speaker": "René Springer",
+   "to_party": "AfD",
+   "date": "2026-11-27"
+  },
+  {
+   "quote": "Das sind europäische Gesetze!",
+   "person": "Dr. Hülya Düber",
+   "party": "CDU/CSU",
+   "to_speaker": "René Springer",
+   "to_party": "AfD",
+   "date": "2026-11-27"
+  },
+  {
+   "quote": "Nein? Ah! Ich dachte, ihr wollt Autobahnen? Die Grünen, die neue Autobahnpartei!",
+   "person": "Gegenruf des Abg. Florian Oßner",
+   "party": "CDU/CSU",
+   "to_speaker": "Paula Piechotta",
+   "to_party": "Grüne",
+   "date": "2026-11-27"
+  },
+  {
+   "quote": "Das machen die Deutschen unter der AfD!",
+   "person": "Cem Ince",
+   "party": "Linke",
+   "to_speaker": "René Springer",
+   "to_party": "AfD",
+   "date": "2026-11-27"
+  },
+  {
+   "quote": "Gilt das auch für Sie?",
+   "person": "Kathrin Michel",
+   "party": "SPD",
+   "to_speaker": "René Springer",
+   "to_party": "AfD",
+   "date": "2026-11-27"
+  },
+  {
+   "quote": "Gilt das auch für die AfD?",
+   "person": "Isabel Cademartori",
+   "party": "SPD",
+   "to_speaker": "René Springer",
+   "to_party": "AfD",
+   "date": "2026-11-27"
+  },
+  {
+   "quote": "Sie lügen!",
+   "person": "Leon Eckert",
+   "party": "Grüne",
+   "to_speaker": "René Springer",
+   "to_party": "AfD",
+   "date": "2026-11-27"
+  },
+  {
+   "quote": "Die AfD sammelt doch auch Flaschen!",
+   "person": "Dr. Ralf Stegner",
+   "party": "SPD",
+   "to_speaker": "René Springer",
+   "to_party": "AfD",
+   "date": "2026-11-27"
+  },
+  {
+   "quote": "Sie fahren doch selbst mit dem Dienstwagen durch Berlin!",
+   "person": "Pascal Reddig",
+   "party": "CDU/CSU",
+   "to_speaker": "René Springer",
+   "to_party": "AfD",
+   "date": "2026-11-27"
   }
  ]
 }

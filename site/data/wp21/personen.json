@@ -55,12 +55,6 @@
    "rate": 22.3
   },
   {
-   "name": "Marc Biadacz",
-   "party": "CDU/CSU",
-   "reden": 14,
-   "rate": 22.2
-  },
-  {
    "name": "Jasmina Hostert",
    "party": "SPD",
    "reden": 30,
@@ -139,6 +133,12 @@
    "rate": 20.1
   },
   {
+   "name": "Marc Biadacz",
+   "party": "CDU/CSU",
+   "reden": 17,
+   "rate": 19.6
+  },
+  {
    "name": "Philipp Amthor",
    "party": "CDU/CSU",
    "reden": 5,
@@ -193,6 +193,12 @@
    "rate": 18.7
   },
   {
+   "name": "Florian Oßner",
+   "party": "CDU/CSU",
+   "reden": 21,
+   "rate": 18.7
+  },
+  {
    "name": "Andreas Bleck",
    "party": "AfD",
    "reden": 16,
@@ -217,12 +223,6 @@
    "rate": 18.4
   },
   {
-   "name": "Carsten Körber",
-   "party": "CDU/CSU",
-   "reden": 8,
-   "rate": 18.4
-  },
-  {
    "name": "Daniela Rump",
    "party": "SPD",
    "reden": 18,
@@ -241,12 +241,6 @@
    "rate": 18.3
   },
   {
-   "name": "Florian Oßner",
-   "party": "CDU/CSU",
-   "reden": 19,
-   "rate": 18.2
-  },
-  {
    "name": "Norbert Röttgen",
    "party": "CDU/CSU",
    "reden": 19,
@@ -261,7 +255,7 @@
   {
    "name": "Wolfgang Wiehle",
    "party": "AfD",
-   "reden": 40,
+   "reden": 41,
    "rate": 18.0
   },
   {
@@ -301,21 +295,15 @@
    "rate": 17.7
   },
   {
+   "name": "Carsten Körber",
+   "party": "CDU/CSU",
+   "reden": 9,
+   "rate": 17.6
+  },
+  {
    "name": "Jochen Haug",
    "party": "AfD",
    "reden": 8,
-   "rate": 17.4
-  },
-  {
-   "name": "Florian Oest",
-   "party": "CDU/CSU",
-   "reden": 22,
-   "rate": 17.4
-  },
-  {
-   "name": "Timon Dzienus",
-   "party": "Grüne",
-   "reden": 29,
    "rate": 17.4
   },
   {
@@ -343,6 +331,12 @@
    "rate": 17.3
   },
   {
+   "name": "Timon Dzienus",
+   "party": "Grüne",
+   "reden": 30,
+   "rate": 17.2
+  },
+  {
    "name": "Tim Klüssendorf",
    "party": "SPD",
    "reden": 7,
@@ -367,9 +361,9 @@
    "rate": 17.0
   },
   {
-   "name": "Reza Asghari",
+   "name": "Florian Oest",
    "party": "CDU/CSU",
-   "reden": 15,
+   "reden": 23,
    "rate": 17.0
   },
   {
@@ -415,15 +409,15 @@
    "rate": 16.7
   },
   {
-   "name": "Kathrin Michel",
-   "party": "SPD",
-   "reden": 13,
-   "rate": 16.7
-  },
-  {
    "name": "Ruppert Stüwe",
    "party": "SPD",
    "reden": 15,
+   "rate": 16.6
+  },
+  {
+   "name": "Annika Klose",
+   "party": "SPD",
+   "reden": 14,
    "rate": 16.6
   },
   {
@@ -433,21 +427,27 @@
    "rate": 16.6
   },
   {
+   "name": "Reza Asghari",
+   "party": "CDU/CSU",
+   "reden": 16,
+   "rate": 16.5
+  },
+  {
    "name": "Corinna Rüffer",
    "party": "Grüne",
    "reden": 10,
    "rate": 16.5
   },
   {
-   "name": "Annika Klose",
-   "party": "SPD",
-   "reden": 13,
-   "rate": 16.5
-  },
-  {
    "name": "Martin Rabanus",
    "party": "SPD",
    "reden": 27,
+   "rate": 16.4
+  },
+  {
+   "name": "Stefan Seidler",
+   "party": "fraktionslos",
+   "reden": 68,
    "rate": 16.4
   },
   {
@@ -478,12 +478,6 @@
    "name": "Cornell-Anette Babendererde",
    "party": "CDU/CSU",
    "reden": 19,
-   "rate": 16.2
-  },
-  {
-   "name": "Stefan Seidler",
-   "party": "fraktionslos",
-   "reden": 67,
    "rate": 16.2
   },
   {
@@ -533,6 +527,12 @@
    "party": "Linke",
    "reden": 25,
    "rate": 15.9
+  },
+  {
+   "name": "Kathrin Michel",
+   "party": "SPD",
+   "reden": 15,
+   "rate": 15.8
   },
   {
    "name": "Claudia Müller",
@@ -625,12 +625,6 @@
    "rate": 15.4
   },
   {
-   "name": "Cansin Köktürk",
-   "party": "Linke",
-   "reden": 22,
-   "rate": 15.4
-  },
-  {
    "name": "Martin Gerster",
    "party": "SPD",
    "reden": 15,
@@ -646,12 +640,6 @@
    "name": "Nils Schmid",
    "party": "Parl. Staatssekretär BMVg",
    "reden": 5,
-   "rate": 15.3
-  },
-  {
-   "name": "Johannes Winkel",
-   "party": "CDU/CSU",
-   "reden": 9,
    "rate": 15.3
   },
   {
@@ -689,12 +677,6 @@
    "party": "CDU/CSU",
    "reden": 6,
    "rate": 15.3
-  },
-  {
-   "name": "Sylvia Rietenberg",
-   "party": "Grüne",
-   "reden": 29,
-   "rate": 15.2
   },
   {
    "name": "Jeanne Dillschneider",
@@ -739,15 +721,15 @@
    "rate": 15.2
   },
   {
-   "name": "Micha Fehre",
-   "party": "AfD",
-   "reden": 8,
+   "name": "Sylvia Rietenberg",
+   "party": "Grüne",
+   "reden": 30,
    "rate": 15.1
   },
   {
-   "name": "Sandra Carstensen",
-   "party": "CDU/CSU",
-   "reden": 17,
+   "name": "Micha Fehre",
+   "party": "AfD",
+   "reden": 8,
    "rate": 15.1
   },
   {
@@ -803,6 +785,18 @@
    "party": "CDU/CSU",
    "reden": 17,
    "rate": 14.9
+  },
+  {
+   "name": "Thorsten Rudolph",
+   "party": "SPD",
+   "reden": 26,
+   "rate": 14.9
+  },
+  {
+   "name": "Lars Haise",
+   "party": "AfD",
+   "reden": 23,
+   "rate": 14.8
   },
   {
    "name": "Helge Limburg",
@@ -883,12 +877,6 @@
    "rate": 14.6
   },
   {
-   "name": "Lars Haise",
-   "party": "AfD",
-   "reden": 22,
-   "rate": 14.6
-  },
-  {
    "name": "Lena Gumnior",
    "party": "Grüne",
    "reden": 28,
@@ -907,9 +895,9 @@
    "rate": 14.6
   },
   {
-   "name": "Johannes Volkmann",
+   "name": "Sandra Carstensen",
    "party": "CDU/CSU",
-   "reden": 36,
+   "reden": 18,
    "rate": 14.6
   },
   {
@@ -937,6 +925,18 @@
    "rate": 14.5
   },
   {
+   "name": "Cansin Köktürk",
+   "party": "Linke",
+   "reden": 24,
+   "rate": 14.5
+  },
+  {
+   "name": "Doris Achelwilm",
+   "party": "Linke",
+   "reden": 39,
+   "rate": 14.5
+  },
+  {
    "name": "Nadine Heselhaus",
    "party": "SPD",
    "reden": 19,
@@ -955,21 +955,9 @@
    "rate": 14.5
   },
   {
-   "name": "Doris Achelwilm",
-   "party": "Linke",
-   "reden": 38,
-   "rate": 14.5
-  },
-  {
    "name": "Julia-Christina Stange",
    "party": "Linke",
    "reden": 22,
-   "rate": 14.4
-  },
-  {
-   "name": "Katrin Uhlig",
-   "party": "Grüne",
-   "reden": 25,
    "rate": 14.4
   },
   {
@@ -982,6 +970,12 @@
    "name": "Jamila Schäfer",
    "party": "Grüne",
    "reden": 24,
+   "rate": 14.4
+  },
+  {
+   "name": "Katrin Uhlig",
+   "party": "Grüne",
+   "reden": 26,
    "rate": 14.4
   },
   {
@@ -1015,9 +1009,9 @@
    "rate": 14.4
   },
   {
-   "name": "Thorsten Rudolph",
-   "party": "SPD",
-   "reden": 25,
+   "name": "Johannes Volkmann",
+   "party": "CDU/CSU",
+   "reden": 37,
    "rate": 14.3
   },
   {
@@ -1117,6 +1111,12 @@
    "rate": 14.1
   },
   {
+   "name": "Daniel Walter",
+   "party": "SPD",
+   "reden": 17,
+   "rate": 14.1
+  },
+  {
    "name": "Christiane Schenderlein",
    "party": "Staatsministerin BK",
    "reden": 9,
@@ -1126,12 +1126,6 @@
    "name": "Ina Latendorf",
    "party": "Linke",
    "reden": 43,
-   "rate": 14.0
-  },
-  {
-   "name": "Daniel Walter",
-   "party": "SPD",
-   "reden": 16,
    "rate": 14.0
   },
   {
@@ -1159,12 +1153,6 @@
    "rate": 14.0
   },
   {
-   "name": "Ricarda Lang",
-   "party": "Grüne",
-   "reden": 31,
-   "rate": 14.0
-  },
-  {
    "name": "Johann David Wadephul",
    "party": "Bundesminister AA",
    "reden": 151,
@@ -1183,9 +1171,9 @@
    "rate": 13.9
   },
   {
-   "name": "Julia Verlinden",
+   "name": "Ricarda Lang",
    "party": "Grüne",
-   "reden": 35,
+   "reden": 33,
    "rate": 13.9
   },
   {
@@ -1243,6 +1231,12 @@
    "rate": 13.8
   },
   {
+   "name": "Julia Verlinden",
+   "party": "Grüne",
+   "reden": 36,
+   "rate": 13.8
+  },
+  {
    "name": "Gunther Krichbaum",
    "party": "Staatsminister AA",
    "reden": 6,
@@ -1258,6 +1252,12 @@
    "name": "Anja Weisgerber",
    "party": "CDU/CSU",
    "reden": 23,
+   "rate": 13.7
+  },
+  {
+   "name": "Johannes Winkel",
+   "party": "CDU/CSU",
+   "reden": 11,
    "rate": 13.7
   },
   {
@@ -1287,7 +1287,7 @@
   {
    "name": "Jörn König",
    "party": "AfD",
-   "reden": 31,
+   "reden": 32,
    "rate": 13.6
   },
   {
@@ -1306,12 +1306,6 @@
    "name": "Linda Heitmann",
    "party": "Grüne",
    "reden": 22,
-   "rate": 13.6
-  },
-  {
-   "name": "Jonas Geissler",
-   "party": "CDU/CSU",
-   "reden": 18,
    "rate": 13.6
   },
   {
@@ -1441,6 +1435,18 @@
    "rate": 13.3
   },
   {
+   "name": "Thomas Stephan",
+   "party": "AfD",
+   "reden": 22,
+   "rate": 13.3
+  },
+  {
+   "name": "René Springer",
+   "party": "AfD",
+   "reden": 24,
+   "rate": 13.3
+  },
+  {
    "name": "Susanne Hierl",
    "party": "CDU/CSU",
    "reden": 35,
@@ -1465,9 +1471,9 @@
    "rate": 13.3
   },
   {
-   "name": "René Springer",
-   "party": "AfD",
-   "reden": 23,
+   "name": "Lisa Paus",
+   "party": "Grüne",
+   "reden": 17,
    "rate": 13.3
   },
   {
@@ -1498,12 +1504,6 @@
    "name": "Joachim Bloch",
    "party": "AfD",
    "reden": 24,
-   "rate": 13.2
-  },
-  {
-   "name": "Ines Schwerdtner",
-   "party": "Linke",
-   "reden": 27,
    "rate": 13.2
   },
   {
@@ -1543,6 +1543,12 @@
    "rate": 13.1
   },
   {
+   "name": "Marcus Bühl",
+   "party": "AfD",
+   "reden": 14,
+   "rate": 13.1
+  },
+  {
    "name": "Lina Seitzl",
    "party": "SPD",
    "reden": 32,
@@ -1555,33 +1561,15 @@
    "rate": 13.1
   },
   {
-   "name": "Thomas Stephan",
-   "party": "AfD",
-   "reden": 21,
-   "rate": 13.1
-  },
-  {
    "name": "Marc Bernhard",
    "party": "AfD",
    "reden": 53,
    "rate": 13.1
   },
   {
-   "name": "Daniel Kölbl",
-   "party": "CDU/CSU",
-   "reden": 9,
-   "rate": 13.1
-  },
-  {
-   "name": "Marcus Bühl",
-   "party": "AfD",
-   "reden": 13,
-   "rate": 13.0
-  },
-  {
-   "name": "Swantje Henrike Michaelsen",
-   "party": "Grüne",
-   "reden": 24,
+   "name": "Ines Schwerdtner",
+   "party": "Linke",
+   "reden": 28,
    "rate": 13.0
   },
   {
@@ -1603,15 +1591,15 @@
    "rate": 13.0
   },
   {
+   "name": "Daniel Kölbl",
+   "party": "CDU/CSU",
+   "reden": 10,
+   "rate": 13.0
+  },
+  {
    "name": "Sebastian Fiedler",
    "party": "SPD",
    "reden": 47,
-   "rate": 12.9
-  },
-  {
-   "name": "Hans Koller",
-   "party": "CDU/CSU",
-   "reden": 56,
    "rate": 12.9
   },
   {
@@ -1627,21 +1615,27 @@
    "rate": 12.9
   },
   {
-   "name": "Sebastian Schäfer",
-   "party": "Grüne",
-   "reden": 22,
-   "rate": 12.9
-  },
-  {
    "name": "Lisa Schubert",
    "party": "Linke",
    "reden": 11,
    "rate": 12.9
   },
   {
-   "name": "Ulrich von Zons",
-   "party": "AfD",
-   "reden": 24,
+   "name": "Jonas Geissler",
+   "party": "CDU/CSU",
+   "reden": 20,
+   "rate": 12.9
+  },
+  {
+   "name": "Hans Koller",
+   "party": "CDU/CSU",
+   "reden": 57,
+   "rate": 12.9
+  },
+  {
+   "name": "Sebastian Schäfer",
+   "party": "Grüne",
+   "reden": 23,
    "rate": 12.8
   },
   {
@@ -1654,6 +1648,12 @@
    "name": "Falko Droßmann",
    "party": "SPD",
    "reden": 20,
+   "rate": 12.8
+  },
+  {
+   "name": "Swantje Henrike Michaelsen",
+   "party": "Grüne",
+   "reden": 25,
    "rate": 12.8
   },
   {
@@ -1729,9 +1729,9 @@
    "rate": 12.6
   },
   {
-   "name": "Nora Seitz",
-   "party": "CDU/CSU",
-   "reden": 21,
+   "name": "Ulrich von Zons",
+   "party": "AfD",
+   "reden": 25,
    "rate": 12.6
   },
   {
@@ -1759,15 +1759,9 @@
    "rate": 12.6
   },
   {
-   "name": "Armand Zorn",
-   "party": "SPD",
-   "reden": 28,
-   "rate": 12.6
-  },
-  {
-   "name": "Lisa Paus",
-   "party": "Grüne",
-   "reden": 16,
+   "name": "Carl-Philipp Sassenrath",
+   "party": "CDU/CSU",
+   "reden": 36,
    "rate": 12.6
   },
   {
@@ -1801,9 +1795,9 @@
    "rate": 12.5
   },
   {
-   "name": "Heiko Hain",
-   "party": "CDU/CSU",
-   "reden": 35,
+   "name": "Armand Zorn",
+   "party": "SPD",
+   "reden": 29,
    "rate": 12.5
   },
   {
@@ -1849,12 +1843,6 @@
    "rate": 12.5
   },
   {
-   "name": "Carl-Philipp Sassenrath",
-   "party": "CDU/CSU",
-   "reden": 35,
-   "rate": 12.5
-  },
-  {
    "name": "Simone Borchardt",
    "party": "CDU/CSU",
    "reden": 32,
@@ -1882,12 +1870,6 @@
    "name": "Janosch Dahmen",
    "party": "Grüne",
    "reden": 38,
-   "rate": 12.4
-  },
-  {
-   "name": "Vanessa Zobel",
-   "party": "CDU/CSU",
-   "reden": 13,
    "rate": 12.4
   },
   {
@@ -1945,6 +1927,12 @@
    "rate": 12.3
   },
   {
+   "name": "Heiko Hain",
+   "party": "CDU/CSU",
+   "reden": 36,
+   "rate": 12.3
+  },
+  {
    "name": "Luise Amtsberg",
    "party": "Grüne",
    "reden": 30,
@@ -1957,15 +1945,15 @@
    "rate": 12.2
   },
   {
-   "name": "Leon Eckert",
-   "party": "Grüne",
-   "reden": 37,
-   "rate": 12.2
-  },
-  {
    "name": "Reinhard Mixl",
    "party": "AfD",
    "reden": 11,
+   "rate": 12.2
+  },
+  {
+   "name": "Leon Eckert",
+   "party": "Grüne",
+   "reden": 38,
    "rate": 12.2
   },
   {
@@ -1973,6 +1961,12 @@
    "party": "AfD",
    "reden": 13,
    "rate": 12.2
+  },
+  {
+   "name": "Sascha Wagner",
+   "party": "Linke",
+   "reden": 39,
+   "rate": 12.1
   },
   {
    "name": "Harald Orthey",
@@ -1984,12 +1978,6 @@
    "name": "Michael Thews",
    "party": "SPD",
    "reden": 26,
-   "rate": 12.1
-  },
-  {
-   "name": "Christina Stumpp",
-   "party": "CDU/CSU",
-   "reden": 16,
    "rate": 12.1
   },
   {
@@ -2011,18 +1999,6 @@
    "rate": 12.1
   },
   {
-   "name": "Sascha Wagner",
-   "party": "Linke",
-   "reden": 38,
-   "rate": 12.1
-  },
-  {
-   "name": "Karoline Otte",
-   "party": "Grüne",
-   "reden": 33,
-   "rate": 12.1
-  },
-  {
    "name": "Gökay Akbulut",
    "party": "Linke",
    "reden": 13,
@@ -2038,6 +2014,12 @@
    "name": "Boris Pistorius",
    "party": "Bundesminister BMVg",
    "reden": 111,
+   "rate": 12.0
+  },
+  {
+   "name": "Nora Seitz",
+   "party": "CDU/CSU",
+   "reden": 22,
    "rate": 12.0
   },
   {
@@ -2059,9 +2041,9 @@
    "rate": 12.0
   },
   {
-   "name": "Johannes Rothenberger",
-   "party": "CDU/CSU",
-   "reden": 9,
+   "name": "Karoline Otte",
+   "party": "Grüne",
+   "reden": 34,
    "rate": 12.0
   },
   {
@@ -2095,9 +2077,15 @@
    "rate": 12.0
   },
   {
-   "name": "Peter Bohnhof",
-   "party": "AfD",
-   "reden": 27,
+   "name": "Isabel Cademartori",
+   "party": "SPD",
+   "reden": 31,
+   "rate": 12.0
+  },
+  {
+   "name": "Vanessa Zobel",
+   "party": "CDU/CSU",
+   "reden": 14,
    "rate": 11.9
   },
   {
@@ -2127,7 +2115,7 @@
   {
    "name": "Tamara Mazzi",
    "party": "Linke",
-   "reden": 28,
+   "reden": 29,
    "rate": 11.9
   },
   {
@@ -2146,6 +2134,12 @@
    "name": "Truels Reichardt",
    "party": "SPD",
    "reden": 34,
+   "rate": 11.9
+  },
+  {
+   "name": "Peter Bohnhof",
+   "party": "AfD",
+   "reden": 28,
    "rate": 11.9
   },
   {
@@ -2185,9 +2179,9 @@
    "rate": 11.8
   },
   {
-   "name": "Isabel Cademartori",
-   "party": "SPD",
-   "reden": 30,
+   "name": "Yannick Bury",
+   "party": "CDU/CSU",
+   "reden": 13,
    "rate": 11.8
   },
   {
@@ -2239,9 +2233,27 @@
    "rate": 11.7
   },
   {
+   "name": "Vinzenz Glaser",
+   "party": "Linke",
+   "reden": 10,
+   "rate": 11.7
+  },
+  {
    "name": "Andreas Mayer",
    "party": "AfD",
    "reden": 14,
+   "rate": 11.7
+  },
+  {
+   "name": "Johannes Rothenberger",
+   "party": "CDU/CSU",
+   "reden": 10,
+   "rate": 11.7
+  },
+  {
+   "name": "Christina Stumpp",
+   "party": "CDU/CSU",
+   "reden": 17,
    "rate": 11.7
   },
   {
@@ -2260,6 +2272,12 @@
    "name": "Jens Lehmann",
    "party": "CDU/CSU",
    "reden": 8,
+   "rate": 11.6
+  },
+  {
+   "name": "Steffen Bilger",
+   "party": "Bundesminister BMV",
+   "reden": 24,
    "rate": 11.6
   },
   {
@@ -2395,6 +2413,12 @@
    "rate": 11.3
   },
   {
+   "name": "Anja Troff-Schaffarzyk",
+   "party": "SPD",
+   "reden": 21,
+   "rate": 11.3
+  },
+  {
    "name": "Zoe Mayer",
    "party": "Grüne",
    "reden": 31,
@@ -2407,15 +2431,9 @@
    "rate": 11.2
   },
   {
-   "name": "Vinzenz Glaser",
-   "party": "Linke",
-   "reden": 9,
-   "rate": 11.2
-  },
-  {
-   "name": "Steffen Bilger",
-   "party": "Bundesminister BMV",
-   "reden": 23,
+   "name": "Peter Boehringer",
+   "party": "AfD",
+   "reden": 14,
    "rate": 11.2
   },
   {
@@ -2428,12 +2446,6 @@
    "name": "Alexander Arpaschi",
    "party": "AfD",
    "reden": 19,
-   "rate": 11.2
-  },
-  {
-   "name": "Anja Troff-Schaffarzyk",
-   "party": "SPD",
-   "reden": 20,
    "rate": 11.2
   },
   {
@@ -2467,12 +2479,6 @@
    "rate": 11.1
   },
   {
-   "name": "Yannick Bury",
-   "party": "CDU/CSU",
-   "reden": 11,
-   "rate": 11.1
-  },
-  {
    "name": "Verena Hubertz",
    "party": "Bundesministerin BMWSB",
    "reden": 117,
@@ -2485,34 +2491,10 @@
    "rate": 11.0
   },
   {
-   "name": "Peter Boehringer",
-   "party": "AfD",
-   "reden": 13,
-   "rate": 11.0
-  },
-  {
    "name": "Stefan Keuter",
    "party": "AfD",
    "reden": 26,
    "rate": 11.0
-  },
-  {
-   "name": "Georg Günther",
-   "party": "CDU/CSU",
-   "reden": 11,
-   "rate": 11.0
-  },
-  {
-   "name": "Axel Knoerig",
-   "party": "CDU/CSU",
-   "reden": 9,
-   "rate": 11.0
-  },
-  {
-   "name": "Lukas Krieger",
-   "party": "CDU/CSU",
-   "reden": 26,
-   "rate": 10.9
   },
   {
    "name": "Diana Zimmer",
@@ -2563,12 +2545,6 @@
    "rate": 10.8
   },
   {
-   "name": "Melanie Bernstein",
-   "party": "CDU/CSU",
-   "reden": 8,
-   "rate": 10.8
-  },
-  {
    "name": "Karsten Wildberger",
    "party": "Bundesminister BMDS",
    "reden": 89,
@@ -2605,15 +2581,21 @@
    "rate": 10.8
   },
   {
-   "name": "Maximilian Kneller",
-   "party": "AfD",
-   "reden": 34,
-   "rate": 10.8
+   "name": "Lukas Krieger",
+   "party": "CDU/CSU",
+   "reden": 27,
+   "rate": 10.7
   },
   {
    "name": "Stefan Korbach",
    "party": "CDU/CSU",
    "reden": 14,
+   "rate": 10.7
+  },
+  {
+   "name": "Maximilian Kneller",
+   "party": "AfD",
+   "reden": 35,
    "rate": 10.7
   },
   {
@@ -2659,12 +2641,6 @@
    "rate": 10.7
   },
   {
-   "name": "Michael Donth",
-   "party": "CDU/CSU",
-   "reden": 24,
-   "rate": 10.7
-  },
-  {
    "name": "Dario Seifert",
    "party": "AfD",
    "reden": 12,
@@ -2695,6 +2671,12 @@
    "rate": 10.6
   },
   {
+   "name": "Axel Knoerig",
+   "party": "CDU/CSU",
+   "reden": 10,
+   "rate": 10.6
+  },
+  {
    "name": "Mahmut Özdemir",
    "party": "SPD",
    "reden": 35,
@@ -2710,6 +2692,12 @@
    "name": "Carsten Brodesser",
    "party": "CDU/CSU",
    "reden": 15,
+   "rate": 10.5
+  },
+  {
+   "name": "Pascal Reddig",
+   "party": "CDU/CSU",
+   "reden": 25,
    "rate": 10.5
   },
   {
@@ -2839,33 +2827,27 @@
    "rate": 10.2
   },
   {
-   "name": "Peter Aumer",
-   "party": "CDU/CSU",
-   "reden": 31,
-   "rate": 10.2
-  },
-  {
    "name": "Jan Köstering",
    "party": "Linke",
    "reden": 38,
    "rate": 10.2
   },
   {
-   "name": "Pascal Reddig",
+   "name": "Michael Donth",
    "party": "CDU/CSU",
-   "reden": 23,
+   "reden": 25,
    "rate": 10.2
-  },
-  {
-   "name": "Anna Aeikens",
-   "party": "CDU/CSU",
-   "reden": 30,
-   "rate": 10.1
   },
   {
    "name": "Lars Klingbeil",
    "party": "Bundesminister BMF",
-   "reden": 126,
+   "reden": 127,
+   "rate": 10.1
+  },
+  {
+   "name": "Peter Aumer",
+   "party": "CDU/CSU",
+   "reden": 32,
    "rate": 10.1
   },
   {
@@ -2899,12 +2881,6 @@
    "rate": 10.0
   },
   {
-   "name": "Stefan Glaser",
-   "party": "CDU/CSU",
-   "reden": 7,
-   "rate": 10.0
-  },
-  {
    "name": "Nicole Hess",
    "party": "AfD",
    "reden": 34,
@@ -2935,12 +2911,6 @@
    "rate": 9.9
   },
   {
-   "name": "Gerrit Huy",
-   "party": "AfD",
-   "reden": 23,
-   "rate": 9.9
-  },
-  {
    "name": "Stefanie Hubig",
    "party": "Bundesministerin BMJV",
    "reden": 115,
@@ -2951,6 +2921,12 @@
    "party": "AfD",
    "reden": 11,
    "rate": 9.9
+  },
+  {
+   "name": "Anna Aeikens",
+   "party": "CDU/CSU",
+   "reden": 31,
+   "rate": 9.8
   },
   {
    "name": "Kurt Kleinschmidt",
@@ -2965,15 +2941,15 @@
    "rate": 9.8
   },
   {
-   "name": "Alexander Engelhard",
-   "party": "CDU/CSU",
-   "reden": 30,
-   "rate": 9.8
-  },
-  {
    "name": "Kay-Uwe Ziegler",
    "party": "AfD",
    "reden": 7,
+   "rate": 9.8
+  },
+  {
+   "name": "Melanie Bernstein",
+   "party": "CDU/CSU",
+   "reden": 9,
    "rate": 9.8
   },
   {
@@ -2986,6 +2962,12 @@
    "name": "Dunja Kreiser",
    "party": "SPD",
    "reden": 53,
+   "rate": 9.8
+  },
+  {
+   "name": "Gerrit Huy",
+   "party": "AfD",
+   "reden": 24,
    "rate": 9.8
   },
   {
@@ -3043,6 +3025,18 @@
    "rate": 9.7
   },
   {
+   "name": "Oliver Pöpsel",
+   "party": "CDU/CSU",
+   "reden": 26,
+   "rate": 9.6
+  },
+  {
+   "name": "Alexander Engelhard",
+   "party": "CDU/CSU",
+   "reden": 31,
+   "rate": 9.6
+  },
+  {
    "name": "Sebastian Roloff",
    "party": "SPD",
    "reden": 47,
@@ -3070,12 +3064,6 @@
    "name": "Steffen Janich",
    "party": "AfD",
    "reden": 26,
-   "rate": 9.5
-  },
-  {
-   "name": "Oliver Pöpsel",
-   "party": "CDU/CSU",
-   "reden": 25,
    "rate": 9.5
   },
   {
@@ -3169,12 +3157,6 @@
    "rate": 9.1
   },
   {
-   "name": "Klaus Wiener",
-   "party": "CDU/CSU",
-   "reden": 58,
-   "rate": 9.1
-  },
-  {
    "name": "Rüdiger Lucassen",
    "party": "AfD",
    "reden": 18,
@@ -3191,6 +3173,12 @@
    "party": "CDU/CSU",
    "reden": 21,
    "rate": 9.1
+  },
+  {
+   "name": "Klaus Wiener",
+   "party": "CDU/CSU",
+   "reden": 59,
+   "rate": 9.0
   },
   {
    "name": "Michael Kießling",
@@ -3225,32 +3213,14 @@
   {
    "name": "Jan Feser",
    "party": "AfD",
-   "reden": 17,
-   "rate": 8.9
-  },
-  {
-   "name": "Uwe Schmidt",
-   "party": "SPD",
-   "reden": 5,
-   "rate": 8.9
+   "reden": 18,
+   "rate": 9.0
   },
   {
    "name": "Stephan Protschka",
    "party": "AfD",
    "reden": 21,
    "rate": 8.9
-  },
-  {
-   "name": "Michael Espendiller",
-   "party": "AfD",
-   "reden": 26,
-   "rate": 8.9
-  },
-  {
-   "name": "Caroline Bosbach",
-   "party": "CDU/CSU",
-   "reden": 15,
-   "rate": 8.8
   },
   {
    "name": "Johannes Wiegelmann",
@@ -3268,6 +3238,12 @@
    "name": "Beatrix von Storch",
    "party": "AfD",
    "reden": 43,
+   "rate": 8.8
+  },
+  {
+   "name": "Michael Espendiller",
+   "party": "AfD",
+   "reden": 27,
    "rate": 8.8
   },
   {
@@ -3301,12 +3277,6 @@
    "rate": 8.7
   },
   {
-   "name": "Saskia Ludwig",
-   "party": "CDU/CSU",
-   "reden": 19,
-   "rate": 8.7
-  },
-  {
    "name": "Uwe Feiler",
    "party": "CDU/CSU",
    "reden": 12,
@@ -3316,6 +3286,12 @@
    "name": "Manfred Schiller",
    "party": "AfD",
    "reden": 8,
+   "rate": 8.6
+  },
+  {
+   "name": "Caroline Bosbach",
+   "party": "CDU/CSU",
+   "reden": 16,
    "rate": 8.6
   },
   {
@@ -3337,6 +3313,12 @@
    "rate": 8.5
   },
   {
+   "name": "Uwe Schmidt",
+   "party": "SPD",
+   "reden": 6,
+   "rate": 8.5
+  },
+  {
    "name": "Anette Kramme",
    "party": "Parl. Staatssekretärin BMJV",
    "reden": 6,
@@ -3355,6 +3337,12 @@
    "rate": 8.5
   },
   {
+   "name": "Saskia Ludwig",
+   "party": "CDU/CSU",
+   "reden": 20,
+   "rate": 8.5
+  },
+  {
    "name": "Maximilian Krah",
    "party": "AfD",
    "reden": 7,
@@ -3364,6 +3352,12 @@
    "name": "Andreas Mattfeldt",
    "party": "CDU/CSU",
    "reden": 8,
+   "rate": 8.5
+  },
+  {
+   "name": "Georg Günther",
+   "party": "CDU/CSU",
+   "reden": 12,
    "rate": 8.5
   },
   {
@@ -3403,21 +3397,21 @@
    "rate": 8.2
   },
   {
+   "name": "Stephan Brandner",
+   "party": "AfD",
+   "reden": 103,
+   "rate": 8.2
+  },
+  {
    "name": "Martina Kempf",
    "party": "AfD",
    "reden": 9,
    "rate": 8.1
   },
   {
-   "name": "Stephan Brandner",
-   "party": "AfD",
-   "reden": 102,
-   "rate": 8.1
-  },
-  {
-   "name": "Paula Piechotta",
-   "party": "Grüne",
-   "reden": 44,
+   "name": "Stefan Glaser",
+   "party": "CDU/CSU",
+   "reden": 8,
    "rate": 8.1
   },
   {
@@ -3427,9 +3421,9 @@
    "rate": 8.1
   },
   {
-   "name": "Dieter Stier",
-   "party": "CDU/CSU",
-   "reden": 5,
+   "name": "Paula Piechotta",
+   "party": "Grüne",
+   "reden": 45,
    "rate": 8.1
   },
   {
@@ -3455,12 +3449,6 @@
    "party": "CDU/CSU",
    "reden": 10,
    "rate": 7.9
-  },
-  {
-   "name": "Klaus-Peter Willsch",
-   "party": "CDU/CSU",
-   "reden": 13,
-   "rate": 7.8
   },
   {
    "name": "Frank Schwabe",
@@ -3499,15 +3487,21 @@
    "rate": 7.6
   },
   {
-   "name": "Florian Dorn",
+   "name": "Klaus-Peter Willsch",
    "party": "CDU/CSU",
-   "reden": 41,
+   "reden": 14,
    "rate": 7.6
   },
   {
    "name": "Alexander Jordan",
    "party": "CDU/CSU",
    "reden": 24,
+   "rate": 7.5
+  },
+  {
+   "name": "Florian Dorn",
+   "party": "CDU/CSU",
+   "reden": 42,
    "rate": 7.5
   },
   {
@@ -3547,6 +3541,12 @@
    "rate": 6.7
   },
   {
+   "name": "Dieter Stier",
+   "party": "CDU/CSU",
+   "reden": 6,
+   "rate": 6.6
+  },
+  {
    "name": "Axel Müller",
    "party": "CDU/CSU",
    "reden": 38,
@@ -3580,7 +3580,7 @@
   {
    "person": "Dr. Götz Frömming",
    "party": "AfD",
-   "n": 1357
+   "n": 1364
   },
   {
    "person": "Martin Reichardt",
@@ -3595,7 +3595,7 @@
   {
    "person": "Jörn König",
    "party": "AfD",
-   "n": 1000
+   "n": 1017
   },
   {
    "person": "Beatrix von Storch",
@@ -3610,7 +3610,7 @@
   {
    "person": "Britta Haßelmann",
    "party": "Grüne",
-   "n": 864
+   "n": 867
   },
   {
    "person": "Lisa Badum",
@@ -3640,7 +3640,7 @@
   {
    "person": "Filiz Polat",
    "party": "Grüne",
-   "n": 609
+   "n": 611
   },
   {
    "person": "Claudia Roth",
@@ -3663,19 +3663,19 @@
    "n": 511
   },
   {
-   "person": "Sara Nanni",
-   "party": "Grüne",
-   "n": 499
-  },
-  {
    "person": "Dr. Paula Piechotta",
    "party": "Grüne",
-   "n": 492
+   "n": 510
   },
   {
    "person": "Dr. Ralf Stegner",
    "party": "SPD",
-   "n": 489
+   "n": 501
+  },
+  {
+   "person": "Sara Nanni",
+   "party": "Grüne",
+   "n": 499
   },
   {
    "person": "Lamya Kaddor",
@@ -3695,7 +3695,7 @@
   {
    "person": "Tino Chrupalla",
    "party": "AfD",
-   "n": 420
+   "n": 421
   },
   {
    "person": "Marcel Queckemeyer",
@@ -3703,13 +3703,13 @@
    "n": 417
   },
   {
-   "person": "Luigi Pantisano",
-   "party": "Linke",
+   "person": "Derya Türk-Nachbaur",
+   "party": "SPD",
    "n": 373
   },
   {
-   "person": "Derya Türk-Nachbaur",
-   "party": "SPD",
+   "person": "Luigi Pantisano",
+   "party": "Linke",
    "n": 373
   },
   {
@@ -3725,22 +3725,22 @@
   {
    "person": "Maximilian Kneller",
    "party": "AfD",
-   "n": 355
+   "n": 357
   },
   {
    "person": "Dr. Fabian Fahl",
    "party": "Linke",
-   "n": 350
+   "n": 354
+  },
+  {
+   "person": "Dr. Michael Espendiller",
+   "party": "AfD",
+   "n": 353
   },
   {
    "person": "Raimond Scheirich",
    "party": "AfD",
    "n": 346
-  },
-  {
-   "person": "Dr. Michael Espendiller",
-   "party": "AfD",
-   "n": 338
   },
   {
    "person": "Florian Müller",
@@ -3755,7 +3755,12 @@
   {
    "person": "Helge Limburg",
    "party": "Grüne",
-   "n": 328
+   "n": 329
+  },
+  {
+   "person": "Dr. Julia Verlinden",
+   "party": "Grüne",
+   "n": 323
   },
   {
    "person": "Dr. Christoph Birghan",
@@ -3763,22 +3768,17 @@
    "n": 317
   },
   {
-   "person": "Dr. Julia Verlinden",
-   "party": "Grüne",
-   "n": 316
-  },
-  {
    "person": "Harald Ebner",
    "party": "Grüne",
    "n": 310
   },
   {
-   "person": "Sonja Lemke",
+   "person": "Ates Gürpinar",
    "party": "Linke",
    "n": 307
   },
   {
-   "person": "Ates Gürpinar",
+   "person": "Sonja Lemke",
    "party": "Linke",
    "n": 307
   },
@@ -3800,7 +3800,7 @@
   {
    "person": "Mirze Edis",
    "party": "Linke",
-   "n": 276
+   "n": 277
   },
   {
    "person": "Leif-Erik Holm",
@@ -3820,7 +3820,7 @@
   {
    "person": "Rasha Nasr",
    "party": "SPD",
-   "n": 268
+   "n": 269
   },
   {
    "person": "Alexander Hoffmann",
@@ -3835,7 +3835,7 @@
   {
    "person": "Dr. Hendrik Hoppenstedt",
    "party": "CDU/CSU",
-   "n": 260
+   "n": 261
   },
   {
    "person": "Mayra Vriesema",
@@ -3850,12 +3850,12 @@
   {
    "person": "Felix Schreiner",
    "party": "CDU/CSU",
-   "n": 244
+   "n": 246
   },
   {
    "person": "Frauke Heiligenstadt",
    "party": "SPD",
-   "n": 242
+   "n": 243
   },
   {
    "person": "Christian Görke",
@@ -3880,15 +3880,15 @@
   {
    "person": "Dr. Klaus Wiener",
    "party": "CDU/CSU",
-   "n": 227
+   "n": 229
   },
   {
-   "person": "Dr. Paul Schmidt",
+   "person": "Dr. Malte Kaufmann",
    "party": "AfD",
    "n": 224
   },
   {
-   "person": "Dr. Malte Kaufmann",
+   "person": "Dr. Paul Schmidt",
    "party": "AfD",
    "n": 224
   },
@@ -3903,23 +3903,23 @@
    "n": 218
   },
   {
+   "person": "Heidi Reichinnek",
+   "party": "Linke",
+   "n": 206
+  },
+  {
    "person": "Agnieszka Brugger",
    "party": "Grüne",
    "n": 206
   },
   {
-   "person": "Heidi Reichinnek",
-   "party": "Linke",
-   "n": 205
+   "person": "Leon Eckert",
+   "party": "Grüne",
+   "n": 206
   },
   {
    "person": "Sören Pellmann",
    "party": "Linke",
-   "n": 201
-  },
-  {
-   "person": "Leon Eckert",
-   "party": "Grüne",
    "n": 201
   },
   {
@@ -3928,24 +3928,24 @@
    "n": 200
   },
   {
+   "person": "Katalin Gennburg",
+   "party": "Linke",
+   "n": 198
+  },
+  {
    "person": "Marcel Emmerich",
    "party": "Grüne",
    "n": 197
   },
   {
-   "person": "Dr. Konstantin von Notz",
-   "party": "Grüne",
+   "person": "Georg Schroeter",
+   "party": "AfD",
    "n": 196
   },
   {
-   "person": "Georg Schroeter",
-   "party": "AfD",
-   "n": 195
-  },
-  {
-   "person": "Katalin Gennburg",
-   "party": "Linke",
-   "n": 195
+   "person": "Dr. Konstantin von Notz",
+   "party": "Grüne",
+   "n": 196
   },
   {
    "person": "Dr. Konrad Körner",
@@ -3966,6 +3966,11 @@
    "person": "Gerold Otten",
    "party": "AfD",
    "n": 189
+  },
+  {
+   "person": "Andreas Mattfeldt",
+   "party": "CDU/CSU",
+   "n": 188
   },
   {
    "person": "Dr. Anja Weisgerber",
@@ -3993,13 +3998,8 @@
    "n": 180
   },
   {
-   "person": "Andreas Mattfeldt",
-   "party": "CDU/CSU",
-   "n": 177
-  },
-  {
-   "person": "Steffen Janich",
-   "party": "AfD",
+   "person": "Kathrin Gebel",
+   "party": "Linke",
    "n": 177
   },
   {
@@ -4008,8 +4008,8 @@
    "n": 177
   },
   {
-   "person": "Kathrin Gebel",
-   "party": "Linke",
+   "person": "Steffen Janich",
+   "party": "AfD",
    "n": 177
   },
   {
@@ -4063,6 +4063,11 @@
    "n": 164
   },
   {
+   "person": "Janine Wissler",
+   "party": "Linke",
+   "n": 163
+  },
+  {
    "person": "Birgit Bessin",
    "party": "AfD",
    "n": 163
@@ -4073,23 +4078,18 @@
    "n": 162
   },
   {
-   "person": "Janine Wissler",
-   "party": "Linke",
-   "n": 162
-  },
-  {
    "person": "Timon Dzienus",
    "party": "Grüne",
    "n": 159
   },
   {
-   "person": "Steffen Bilger",
-   "party": "CDU/CSU",
-   "n": 156
-  },
-  {
    "person": "Lisa Paus",
    "party": "Grüne",
+   "n": 157
+  },
+  {
+   "person": "Steffen Bilger",
+   "party": "CDU/CSU",
    "n": 156
   },
   {
@@ -4118,23 +4118,23 @@
    "n": 153
   },
   {
+   "person": "Peter Boehringer",
+   "party": "AfD",
+   "n": 149
+  },
+  {
    "person": "Julian Joswig",
    "party": "Grüne",
    "n": 149
   },
   {
-   "person": "Tarek Al-Wazir",
-   "party": "Grüne",
-   "n": 148
-  },
-  {
-   "person": "Peter Boehringer",
-   "party": "AfD",
-   "n": 148
-  },
-  {
    "person": "Saskia Esken",
    "party": "SPD",
+   "n": 148
+  },
+  {
+   "person": "Tarek Al-Wazir",
+   "party": "Grüne",
    "n": 148
   },
   {
@@ -4146,6 +4146,11 @@
    "person": "Dr. Christian Wirth",
    "party": "AfD",
    "n": 146
+  },
+  {
+   "person": "Ines Schwerdtner",
+   "party": "Linke",
+   "n": 144
   },
   {
    "person": "Fritz Güntzler",
@@ -4163,23 +4168,18 @@
    "n": 139
   },
   {
-   "person": "Ines Schwerdtner",
-   "party": "Linke",
+   "person": "Dr. Anja Reinalter",
+   "party": "Grüne",
+   "n": 139
+  },
+  {
+   "person": "Dirk Wiese",
+   "party": "SPD",
    "n": 138
   },
   {
    "person": "Thomas Rachel",
    "party": "CDU/CSU",
-   "n": 137
-  },
-  {
-   "person": "Dr. Anja Reinalter",
-   "party": "Grüne",
-   "n": 137
-  },
-  {
-   "person": "Dirk Wiese",
-   "party": "SPD",
    "n": 137
   },
   {
@@ -4190,7 +4190,7 @@
   {
    "person": "Matthias Gastel",
    "party": "Grüne",
-   "n": 134
+   "n": 135
   },
   {
    "person": "Claudia Müller",
@@ -4208,22 +4208,22 @@
    "n": 127
   },
   {
+   "person": "Michael Donth",
+   "party": "CDU/CSU",
+   "n": 125
+  },
+  {
    "person": "Caren Lay",
    "party": "Linke",
    "n": 125
   },
   {
-   "person": "Michael Donth",
-   "party": "CDU/CSU",
-   "n": 124
-  },
-  {
-   "person": "Dr. Kirsten Kappert-Gonther",
+   "person": "Sven Lehmann",
    "party": "Grüne",
    "n": 124
   },
   {
-   "person": "Sven Lehmann",
+   "person": "Dr. Kirsten Kappert-Gonther",
    "party": "Grüne",
    "n": 124
   },
@@ -4243,9 +4243,9 @@
    "n": 123
   },
   {
-   "person": "Dr. Till Steffen",
-   "party": "Grüne",
-   "n": 118
+   "person": "Cansin Köktürk",
+   "party": "Linke",
+   "n": 119
   },
   {
    "person": "Falko Droßmann",
@@ -4253,9 +4253,9 @@
    "n": 118
   },
   {
-   "person": "Cansin Köktürk",
-   "party": "Linke",
-   "n": 117
+   "person": "Dr. Till Steffen",
+   "party": "Grüne",
+   "n": 118
   },
   {
    "person": "Reinhard Mixl",
@@ -4263,12 +4263,22 @@
    "n": 117
   },
   {
-   "person": "Kai Whittaker",
+   "person": "Vinzenz Glaser",
+   "party": "Linke",
+   "n": 116
+  },
+  {
+   "person": "Henning Rehbaum",
    "party": "CDU/CSU",
    "n": 114
   },
   {
    "person": "Axel Müller",
+   "party": "CDU/CSU",
+   "n": 114
+  },
+  {
+   "person": "Kai Whittaker",
    "party": "CDU/CSU",
    "n": 114
   },
@@ -4283,8 +4293,13 @@
    "n": 113
   },
   {
-   "person": "Vinzenz Glaser",
-   "party": "Linke",
+   "person": "Siegfried Walch",
+   "party": "CDU/CSU",
+   "n": 111
+  },
+  {
+   "person": "Dr. Inge Gräßle",
+   "party": "CDU/CSU",
    "n": 111
   },
   {
@@ -4298,11 +4313,6 @@
    "n": 110
   },
   {
-   "person": "Siegfried Walch",
-   "party": "CDU/CSU",
-   "n": 110
-  },
-  {
    "person": "Kassem Taher Saleh",
    "party": "Grüne",
    "n": 109
@@ -4313,14 +4323,19 @@
    "n": 109
   },
   {
-   "person": "Dr. Inge Gräßle",
-   "party": "CDU/CSU",
-   "n": 109
+   "person": "Cem Ince",
+   "party": "Linke",
+   "n": 108
   },
   {
    "person": "Dr. Carolin Wagner",
    "party": "SPD",
    "n": 108
+  },
+  {
+   "person": "Dr. Gottfried Curio",
+   "party": "AfD",
+   "n": 107
   },
   {
    "person": "Daniel Rinkert",
@@ -4333,28 +4348,23 @@
    "n": 107
   },
   {
-   "person": "Dr. Gottfried Curio",
-   "party": "AfD",
-   "n": 107
-  },
-  {
    "person": "Jamila Schäfer",
    "party": "Grüne",
    "n": 106
   },
   {
-   "person": "Cem Ince",
-   "party": "Linke",
+   "person": "Udo Theodor Hemmelgarn",
+   "party": "AfD",
    "n": 105
-  },
-  {
-   "person": "Dr. Lena Gumnior",
-   "party": "Grüne",
-   "n": 104
   },
   {
    "person": "Catarina dos Santos-Wintz",
    "party": "CDU/CSU",
+   "n": 104
+  },
+  {
+   "person": "Sebastian Münzenmaier",
+   "party": "AfD",
    "n": 104
   },
   {
@@ -4363,18 +4373,8 @@
    "n": 104
   },
   {
-   "person": "Udo Theodor Hemmelgarn",
-   "party": "AfD",
-   "n": 104
-  },
-  {
-   "person": "Henning Rehbaum",
-   "party": "CDU/CSU",
-   "n": 104
-  },
-  {
-   "person": "Sebastian Münzenmaier",
-   "party": "AfD",
+   "person": "Dr. Lena Gumnior",
+   "party": "Grüne",
    "n": 104
   },
   {
@@ -4400,7 +4400,7 @@
   {
    "person": "Peter Aumer",
    "party": "CDU/CSU",
-   "n": 97
+   "n": 98
   },
   {
    "person": "Jorrit Bosch",
@@ -4410,7 +4410,7 @@
   {
    "person": "Marc Biadacz",
    "party": "CDU/CSU",
-   "n": 95
+   "n": 96
   },
   {
    "person": "Uwe Schulz",
@@ -4423,8 +4423,8 @@
    "n": 94
   },
   {
-   "person": "Maja Wallstein",
-   "party": "SPD",
+   "person": "Dr. Oliver Vogt",
+   "party": "CDU/CSU",
    "n": 93
   },
   {
@@ -4433,14 +4433,9 @@
    "n": 93
   },
   {
-   "person": "Dr. Oliver Vogt",
-   "party": "CDU/CSU",
+   "person": "Maja Wallstein",
+   "party": "SPD",
    "n": 93
-  },
-  {
-   "person": "Sascha Wagner",
-   "party": "Linke",
-   "n": 92
   },
   {
    "person": "Alexander Throm",
@@ -4448,9 +4443,9 @@
    "n": 92
   },
   {
-   "person": "Diana Zimmer",
-   "party": "AfD",
-   "n": 91
+   "person": "Sascha Wagner",
+   "party": "Linke",
+   "n": 92
   },
   {
    "person": "Mechthilde Wittmann",
@@ -4458,8 +4453,13 @@
    "n": 91
   },
   {
-   "person": "Karl Bär",
-   "party": "Grüne",
+   "person": "Diana Zimmer",
+   "party": "AfD",
+   "n": 91
+  },
+  {
+   "person": "Dr. Rainer Rothfuß",
+   "party": "AfD",
    "n": 90
   },
   {
@@ -4468,8 +4468,8 @@
    "n": 90
   },
   {
-   "person": "Dr. Rainer Rothfuß",
-   "party": "AfD",
+   "person": "Karl Bär",
+   "party": "Grüne",
    "n": 90
   },
   {
@@ -4503,23 +4503,43 @@
    "n": 85
   },
   {
+   "person": "Dr. Sebastian Schäfer",
+   "party": "Grüne",
+   "n": 85
+  },
+  {
+   "person": "Thomas Stephan",
+   "party": "AfD",
+   "n": 84
+  },
+  {
    "person": "Stephan Protschka",
    "party": "AfD",
    "n": 82
   },
   {
-   "person": "Thomas Stephan",
-   "party": "AfD",
+   "person": "Johannes Winkel",
+   "party": "CDU/CSU",
+   "n": 82
+  },
+  {
+   "person": "Björn Simon",
+   "party": "CDU/CSU",
    "n": 81
   },
   {
-   "person": "Alexander Arpaschi",
-   "party": "AfD",
+   "person": "Dr. Wiebke Esdar",
+   "party": "SPD",
    "n": 79
   },
   {
    "person": "Luise Amtsberg",
    "party": "Grüne",
+   "n": 79
+  },
+  {
+   "person": "Alexander Arpaschi",
+   "party": "AfD",
    "n": 79
   },
   {
@@ -4533,18 +4553,13 @@
    "n": 78
   },
   {
-   "person": "Björn Simon",
-   "party": "CDU/CSU",
-   "n": 77
-  },
-  {
    "person": "Dr. Martin Plum",
    "party": "CDU/CSU",
    "n": 77
   },
   {
-   "person": "Dr. Wiebke Esdar",
-   "party": "SPD",
+   "person": "Florian Oßner",
+   "party": "CDU/CSU",
    "n": 76
   },
   {
@@ -4553,23 +4568,8 @@
    "n": 75
   },
   {
-   "person": "Johannes Winkel",
-   "party": "CDU/CSU",
-   "n": 74
-  },
-  {
-   "person": "Dr. Sebastian Schäfer",
-   "party": "Grüne",
-   "n": 74
-  },
-  {
    "person": "Dr. Christos Pantazis",
    "party": "SPD",
-   "n": 73
-  },
-  {
-   "person": "Florian Oßner",
-   "party": "CDU/CSU",
    "n": 73
   },
   {
@@ -4588,13 +4588,13 @@
    "n": 64
   },
   {
-   "person": "Felix Banaszak",
-   "party": "Grüne",
+   "person": "Johannes Volkmann",
+   "party": "CDU/CSU",
    "n": 63
   },
   {
-   "person": "Johannes Volkmann",
-   "party": "CDU/CSU",
+   "person": "Felix Banaszak",
+   "party": "Grüne",
    "n": 63
   },
   {
@@ -4613,23 +4613,23 @@
    "n": 60
   },
   {
-   "person": "Dr. Zoe Mayer",
-   "party": "Grüne",
-   "n": 58
-  },
-  {
    "person": "Denis Pauli",
    "party": "AfD",
    "n": 58
   },
   {
-   "person": "Katrin Uhlig",
-   "party": "Grüne",
-   "n": 57
-  },
-  {
    "person": "Franziska Hoppermann",
    "party": "CDU/CSU",
+   "n": 58
+  },
+  {
+   "person": "Dr. Zoe Mayer",
+   "party": "Grüne",
+   "n": 58
+  },
+  {
+   "person": "Katrin Uhlig",
+   "party": "Grüne",
    "n": 57
   },
   {
@@ -4648,6 +4648,11 @@
    "n": 54
   },
   {
+   "person": "Violetta Bock",
+   "party": "Linke",
+   "n": 53
+  },
+  {
    "person": "Nadine Heselhaus",
    "party": "SPD",
    "n": 53
@@ -4655,11 +4660,6 @@
   {
    "person": "Michael Brand",
    "party": "CDU/CSU",
-   "n": 53
-  },
-  {
-   "person": "Violetta Bock",
-   "party": "Linke",
    "n": 53
   },
   {
@@ -4678,13 +4678,23 @@
    "n": 51
   },
   {
+   "person": "Luke Hoß",
+   "party": "Linke",
+   "n": 51
+  },
+  {
+   "person": "Knut Abraham",
+   "party": "CDU/CSU",
+   "n": 51
+  },
+  {
    "person": "Tijen Ataoğlu",
    "party": "CDU/CSU",
    "n": 51
   },
   {
-   "person": "Luke Hoß",
-   "party": "Linke",
+   "person": "Pascal Reddig",
+   "party": "CDU/CSU",
    "n": 51
   },
   {
@@ -4698,8 +4708,8 @@
    "n": 50
   },
   {
-   "person": "Pascal Reddig",
-   "party": "CDU/CSU",
+   "person": "Martin Erwin Renner",
+   "party": "AfD",
    "n": 49
   },
   {
@@ -4708,24 +4718,9 @@
    "n": 49
   },
   {
-   "person": "Martin Erwin Renner",
-   "party": "AfD",
-   "n": 49
-  },
-  {
-   "person": "Knut Abraham",
-   "party": "CDU/CSU",
-   "n": 48
-  },
-  {
    "person": "Julia Schneider",
    "party": "Grüne",
    "n": 48
-  },
-  {
-   "person": "Bernd Rützel",
-   "party": "SPD",
-   "n": 47
   },
   {
    "person": "Adis Ahmetovic",
@@ -4738,18 +4733,23 @@
    "n": 47
   },
   {
+   "person": "Bernd Rützel",
+   "party": "SPD",
+   "n": 47
+  },
+  {
    "person": "Jakob Blankenburg",
    "party": "SPD",
    "n": 47
   },
   {
-   "person": "Arne Raue",
-   "party": "AfD",
+   "person": "Gökay Akbulut",
+   "party": "Linke",
    "n": 46
   },
   {
-   "person": "Gökay Akbulut",
-   "party": "Linke",
+   "person": "Arne Raue",
+   "party": "AfD",
    "n": 46
   },
   {
@@ -4763,14 +4763,19 @@
    "n": 45
   },
   {
+   "person": "Stephan Stracke",
+   "party": "CDU/CSU",
+   "n": 45
+  },
+  {
    "person": "Emmi Zeulner",
    "party": "CDU/CSU",
    "n": 45
   },
   {
-   "person": "Stephan Stracke",
+   "person": "Dr. Katja Strauss-Köster",
    "party": "CDU/CSU",
-   "n": 45
+   "n": 44
   },
   {
    "person": "Anja Karliczek",
@@ -4778,7 +4783,7 @@
    "n": 44
   },
   {
-   "person": "Dr. Katja Strauss-Köster",
+   "person": "Wolfgang Dahler",
    "party": "CDU/CSU",
    "n": 44
   },
@@ -4788,9 +4793,9 @@
    "n": 44
   },
   {
-   "person": "Wolfgang Dahler",
-   "party": "CDU/CSU",
-   "n": 44
+   "person": "Rocco Kever",
+   "party": "AfD",
+   "n": 43
   },
   {
    "person": "Sebastian Steineke",
@@ -4798,8 +4803,8 @@
    "n": 43
   },
   {
-   "person": "Rocco Kever",
-   "party": "AfD",
+   "person": "Kathrin Michel",
+   "party": "SPD",
    "n": 43
   },
   {
@@ -4823,11 +4828,6 @@
    "n": 39
   },
   {
-   "person": "Robin Wagener",
-   "party": "Grüne",
-   "n": 39
-  },
-  {
    "person": "Sebastian Roloff",
    "party": "SPD",
    "n": 39
@@ -4838,9 +4838,9 @@
    "n": 39
   },
   {
-   "person": "Dr. Christoph Ploß",
-   "party": "CDU/CSU",
-   "n": 38
+   "person": "Robin Wagener",
+   "party": "Grüne",
+   "n": 39
   },
   {
    "person": "Robin Jünger",
@@ -4848,14 +4848,14 @@
    "n": 38
   },
   {
-   "person": "Klaus-Peter Willsch",
+   "person": "Dr. Christoph Ploß",
    "party": "CDU/CSU",
-   "n": 37
+   "n": 38
   },
   {
-   "person": "Jan Feser",
+   "person": "Lars Haise",
    "party": "AfD",
-   "n": 37
+   "n": 38
   },
   {
    "person": "Victoria Broßart",
@@ -4863,12 +4863,7 @@
    "n": 37
   },
   {
-   "person": "Dieter Stier",
-   "party": "CDU/CSU",
-   "n": 37
-  },
-  {
-   "person": "Dr. Alexander Wolf",
+   "person": "Jan Feser",
    "party": "AfD",
    "n": 37
   },
@@ -4878,17 +4873,27 @@
    "n": 37
   },
   {
-   "person": "Linda Heitmann",
-   "party": "Grüne",
-   "n": 36
+   "person": "Dieter Stier",
+   "party": "CDU/CSU",
+   "n": 37
+  },
+  {
+   "person": "Klaus-Peter Willsch",
+   "party": "CDU/CSU",
+   "n": 37
   },
   {
    "person": "Sylvia Rietenberg",
    "party": "Grüne",
-   "n": 36
+   "n": 37
   },
   {
-   "person": "Sascha Müller",
+   "person": "Dr. Alexander Wolf",
+   "party": "AfD",
+   "n": 37
+  },
+  {
+   "person": "Linda Heitmann",
    "party": "Grüne",
    "n": 36
   },
@@ -4898,9 +4903,9 @@
    "n": 36
   },
   {
-   "person": "Kathrin Michel",
-   "party": "SPD",
-   "n": 35
+   "person": "Sascha Müller",
+   "party": "Grüne",
+   "n": 36
   },
   {
    "person": "Jörg Cezanne",
@@ -4908,9 +4913,9 @@
    "n": 35
   },
   {
-   "person": "Gegenruf des Abg. Marcel Queckemeyer",
-   "party": "AfD",
-   "n": 34
+   "person": "Karoline Otte",
+   "party": "Grüne",
+   "n": 35
   },
   {
    "person": "Esther Dilcher",
@@ -4918,8 +4923,23 @@
    "n": 34
   },
   {
+   "person": "Gegenruf des Abg. Marcel Queckemeyer",
+   "party": "AfD",
+   "n": 34
+  },
+  {
+   "person": "Dr. Michael Kaufmann",
+   "party": "AfD",
+   "n": 33
+  },
+  {
    "person": "Dr. Nina Scheer",
    "party": "SPD",
+   "n": 33
+  },
+  {
+   "person": "Dr. Jonas Geissler",
+   "party": "CDU/CSU",
    "n": 33
   },
   {
@@ -4928,23 +4948,13 @@
    "n": 33
   },
   {
-   "person": "Dr. Michael Kaufmann",
-   "party": "AfD",
-   "n": 33
-  },
-  {
-   "person": "Lars Haise",
-   "party": "AfD",
-   "n": 33
-  },
-  {
    "person": "Dr. Anna Rathert",
    "party": "AfD",
    "n": 33
   },
   {
-   "person": "Omid Nouripour",
-   "party": "Grüne",
+   "person": "Svenja Schulze",
+   "party": "SPD",
    "n": 32
   },
   {
@@ -4953,22 +4963,12 @@
    "n": 32
   },
   {
-   "person": "Svenja Schulze",
-   "party": "SPD",
-   "n": 32
-  },
-  {
-   "person": "Dr. Jonas Geissler",
-   "party": "CDU/CSU",
-   "n": 32
-  },
-  {
    "person": "Sonja Eichwede",
    "party": "SPD",
    "n": 32
   },
   {
-   "person": "Karoline Otte",
+   "person": "Omid Nouripour",
    "party": "Grüne",
    "n": 32
   },
@@ -4983,16 +4983,6 @@
    "n": 31
   },
   {
-   "person": "Ronald Gläser",
-   "party": "AfD",
-   "n": 30
-  },
-  {
-   "person": "René Bochmann",
-   "party": "AfD",
-   "n": 30
-  },
-  {
    "person": "Jeanne Dillschneider",
    "party": "Grüne",
    "n": 30
@@ -5003,13 +4993,28 @@
    "n": 30
   },
   {
-   "person": "Rebecca Lenhard",
-   "party": "Grüne",
-   "n": 29
+   "person": "René Springer",
+   "party": "AfD",
+   "n": 30
   },
   {
-   "person": "Josef Oster",
-   "party": "CDU/CSU",
+   "person": "Ronald Gläser",
+   "party": "AfD",
+   "n": 30
+  },
+  {
+   "person": "René Bochmann",
+   "party": "AfD",
+   "n": 30
+  },
+  {
+   "person": "Hans-Jürgen Goßner",
+   "party": "AfD",
+   "n": 30
+  },
+  {
+   "person": "Rebecca Lenhard",
+   "party": "Grüne",
    "n": 29
   },
   {
@@ -5018,14 +5023,19 @@
    "n": 29
   },
   {
+   "person": "Josef Oster",
+   "party": "CDU/CSU",
+   "n": 29
+  },
+  {
    "person": "Gereon Bollmann",
    "party": "AfD",
    "n": 29
   },
   {
-   "person": "Hans-Jürgen Goßner",
+   "person": "Kerstin Przygodda",
    "party": "AfD",
-   "n": 29
+   "n": 28
   },
   {
    "person": "Gegenruf des Abg. Martin Reichardt",
@@ -5043,18 +5053,13 @@
    "n": 28
   },
   {
-   "person": "Kerstin Przygodda",
-   "party": "AfD",
-   "n": 28
-  },
-  {
-   "person": "René Springer",
-   "party": "AfD",
+   "person": "Hubertus Heil",
+   "party": "SPD",
    "n": 27
   },
   {
-   "person": "Hubertus Heil",
-   "party": "SPD",
+   "person": "Thorsten Frei",
+   "party": "CDU/CSU",
    "n": 27
   },
   {
@@ -5068,16 +5073,6 @@
    "n": 26
   },
   {
-   "person": "Sascha van Beek",
-   "party": "CDU/CSU",
-   "n": 26
-  },
-  {
-   "person": "Stella Merendino",
-   "party": "Linke",
-   "n": 26
-  },
-  {
    "person": "Lukas Benner",
    "party": "Grüne",
    "n": 26
@@ -5088,9 +5083,14 @@
    "n": 26
   },
   {
-   "person": "Thorsten Frei",
+   "person": "Sascha van Beek",
    "party": "CDU/CSU",
-   "n": 25
+   "n": 26
+  },
+  {
+   "person": "Stella Merendino",
+   "party": "Linke",
+   "n": 26
   },
   {
    "person": "Katrin Göring-Eckardt",
@@ -5098,8 +5098,8 @@
    "n": 25
   },
   {
-   "person": "Artur Auernhammer",
-   "party": "CDU/CSU",
+   "person": "Sarah Vollath",
+   "party": "Linke",
    "n": 25
   },
   {
@@ -5113,8 +5113,8 @@
    "n": 25
   },
   {
-   "person": "Sarah Vollath",
-   "party": "Linke",
+   "person": "Artur Auernhammer",
+   "party": "CDU/CSU",
    "n": 25
   },
   {
@@ -5123,13 +5123,13 @@
    "n": 24
   },
   {
-   "person": "Gegenruf der Abg. Beatrix von Storch",
+   "person": "Gegenruf des Abg. Kay Gottschalk",
    "party": "AfD",
    "n": 24
   },
   {
-   "person": "Thomas Bareiß",
-   "party": "CDU/CSU",
+   "person": "Gegenruf der Abg. Beatrix von Storch",
+   "party": "AfD",
    "n": 24
   },
   {
@@ -5143,14 +5143,29 @@
    "n": 24
   },
   {
-   "person": "Gegenruf des Abg. Kay Gottschalk",
+   "person": "Gegenruf des Abg. Dr. Götz Frömming",
    "party": "AfD",
    "n": 24
   },
   {
-   "person": "Gegenruf des Abg. Dr. Götz Frömming",
-   "party": "AfD",
+   "person": "Thomas Bareiß",
+   "party": "CDU/CSU",
    "n": 24
+  },
+  {
+   "person": "Ralph Brinkhaus",
+   "party": "CDU/CSU",
+   "n": 23
+  },
+  {
+   "person": "Hermann Färber",
+   "party": "CDU/CSU",
+   "n": 23
+  },
+  {
+   "person": "Aydan Özoğuz",
+   "party": "SPD",
+   "n": 23
   },
   {
    "person": "Julia-Christina Stange",
@@ -5158,23 +5173,8 @@
    "n": 23
   },
   {
-   "person": "Johannes Schätzl",
-   "party": "SPD",
-   "n": 23
-  },
-  {
    "person": "Sandra Stein",
    "party": "Grüne",
-   "n": 23
-  },
-  {
-   "person": "Christina Stumpp",
-   "party": "CDU/CSU",
-   "n": 23
-  },
-  {
-   "person": "Charlotte Antonia Neuhäuser",
-   "party": "Linke",
    "n": 23
   },
   {
@@ -5193,18 +5193,18 @@
    "n": 23
   },
   {
-   "person": "Aydan Özoğuz",
+   "person": "Johannes Schätzl",
    "party": "SPD",
    "n": 23
   },
   {
-   "person": "Ralph Brinkhaus",
+   "person": "Christina Stumpp",
    "party": "CDU/CSU",
    "n": 23
   },
   {
-   "person": "Hermann Färber",
-   "party": "CDU/CSU",
+   "person": "Charlotte Antonia Neuhäuser",
+   "party": "Linke",
    "n": 23
   },
   {
@@ -5218,23 +5218,13 @@
    "n": 22
   },
   {
-   "person": "Dagmar Schmidt",
-   "party": "SPD",
-   "n": 22
-  },
-  {
-   "person": "Lea Reisner",
-   "party": "Linke",
-   "n": 22
-  },
-  {
    "person": "Stefan Zierke",
    "party": "SPD",
    "n": 22
   },
   {
-   "person": "Mathias Weiser",
-   "party": "AfD",
+   "person": "Ricarda Lang",
+   "party": "Grüne",
    "n": 22
   },
   {
@@ -5243,9 +5233,19 @@
    "n": 22
   },
   {
-   "person": "Dr. Tanja Machalet",
+   "person": "Mathias Weiser",
+   "party": "AfD",
+   "n": 22
+  },
+  {
+   "person": "Lea Reisner",
+   "party": "Linke",
+   "n": 22
+  },
+  {
+   "person": "Dagmar Schmidt",
    "party": "SPD",
-   "n": 21
+   "n": 22
   },
   {
    "person": "Dirk Brandes",
@@ -5258,13 +5258,28 @@
    "n": 21
   },
   {
-   "person": "Andreas Paul",
-   "party": "AfD",
-   "n": 20
+   "person": "Dr. Tanja Machalet",
+   "party": "SPD",
+   "n": 21
+  },
+  {
+   "person": "Dr. Hülya Düber",
+   "party": "CDU/CSU",
+   "n": 21
   },
   {
    "person": "Armin Laschet",
    "party": "CDU/CSU",
+   "n": 20
+  },
+  {
+   "person": "Kurt Kleinschmidt",
+   "party": "AfD",
+   "n": 20
+  },
+  {
+   "person": "Andreas Paul",
+   "party": "AfD",
    "n": 20
   },
   {
@@ -5278,27 +5293,17 @@
    "n": 20
   },
   {
-   "person": "Ricarda Lang",
-   "party": "Grüne",
-   "n": 20
-  },
-  {
    "person": "Jochen Haug",
    "party": "AfD",
    "n": 20
   },
   {
-   "person": "Kurt Kleinschmidt",
-   "party": "AfD",
-   "n": 20
-  },
-  {
-   "person": "Sebastian Maack",
+   "person": "Rainer Galla",
    "party": "AfD",
    "n": 19
   },
   {
-   "person": "Rainer Galla",
+   "person": "Gegenruf des Abg. Markus Frohnmaier",
    "party": "AfD",
    "n": 19
   },
@@ -5308,7 +5313,12 @@
    "n": 19
   },
   {
-   "person": "Gegenruf des Abg. Markus Frohnmaier",
+   "person": "David Schliesing",
+   "party": "Linke",
+   "n": 19
+  },
+  {
+   "person": "Sebastian Maack",
    "party": "AfD",
    "n": 19
   },
@@ -5318,27 +5328,12 @@
    "n": 19
   },
   {
-   "person": "David Schliesing",
-   "party": "Linke",
-   "n": 19
+   "person": "Gegenruf der Abg. Claudia Roth",
+   "party": "Grüne",
+   "n": 18
   },
   {
    "person": "Johannes Wiegelmann",
-   "party": "CDU/CSU",
-   "n": 18
-  },
-  {
-   "person": "Ulrich Thoden",
-   "party": "Linke",
-   "n": 18
-  },
-  {
-   "person": "Christian Freiherr von Stetten",
-   "party": "CDU/CSU",
-   "n": 18
-  },
-  {
-   "person": "Dr. Saskia Ludwig",
    "party": "CDU/CSU",
    "n": 18
   },
@@ -5353,9 +5348,29 @@
    "n": 18
   },
   {
-   "person": "Gegenruf der Abg. Claudia Roth",
-   "party": "Grüne",
+   "person": "Dr. Yannick Bury",
+   "party": "CDU/CSU",
    "n": 18
+  },
+  {
+   "person": "Christian Freiherr von Stetten",
+   "party": "CDU/CSU",
+   "n": 18
+  },
+  {
+   "person": "Ulrich Thoden",
+   "party": "Linke",
+   "n": 18
+  },
+  {
+   "person": "Dr. Saskia Ludwig",
+   "party": "CDU/CSU",
+   "n": 18
+  },
+  {
+   "person": "Alexis L. Giersch",
+   "party": "AfD",
+   "n": 17
   },
   {
    "person": "Donata Vogtschmidt",
@@ -5363,12 +5378,12 @@
    "n": 17
   },
   {
-   "person": "Dr. Franziska Brantner",
-   "party": "Grüne",
+   "person": "Sascha Lensing",
+   "party": "AfD",
    "n": 17
   },
   {
-   "person": "Daniela Ludwig",
+   "person": "Paul Ziemiak",
    "party": "CDU/CSU",
    "n": 17
   },
@@ -5383,12 +5398,7 @@
    "n": 17
   },
   {
-   "person": "Sascha Lensing",
-   "party": "AfD",
-   "n": 17
-  },
-  {
-   "person": "Andrea Lindholz",
+   "person": "Daniela Ludwig",
    "party": "CDU/CSU",
    "n": 17
   },
@@ -5398,17 +5408,17 @@
    "n": 17
   },
   {
-   "person": "Alexis L. Giersch",
-   "party": "AfD",
-   "n": 17
-  },
-  {
-   "person": "Paul Ziemiak",
+   "person": "Andrea Lindholz",
    "party": "CDU/CSU",
    "n": 17
   },
   {
-   "person": "Florian Oest",
+   "person": "Dr. Franziska Brantner",
+   "party": "Grüne",
+   "n": 17
+  },
+  {
+   "person": "Christian Haase",
    "party": "CDU/CSU",
    "n": 16
   },
@@ -5418,38 +5428,28 @@
    "n": 16
   },
   {
-   "person": "Dr. Hülya Düber",
-   "party": "CDU/CSU",
-   "n": 16
-  },
-  {
    "person": "Michael Schrodi",
    "party": "SPD",
    "n": 16
   },
   {
-   "person": "Gegenruf der Abg. Simone Borchardt",
-   "party": "CDU/CSU",
-   "n": 15
+   "person": "Dr. Matthias Miersch",
+   "party": "SPD",
+   "n": 16
   },
   {
-   "person": "Hendrik Bollmann",
-   "party": "SPD",
-   "n": 15
+   "person": "Florian Oest",
+   "party": "CDU/CSU",
+   "n": 16
   },
   {
    "person": "Tamara Mazzi",
    "party": "Linke",
-   "n": 15
+   "n": 16
   },
   {
-   "person": "Anne Zerr",
-   "party": "Linke",
-   "n": 15
-  },
-  {
-   "person": "Dr. Yannick Bury",
-   "party": "CDU/CSU",
+   "person": "Dr. Anna Lührmann",
+   "party": "Grüne",
    "n": 15
   },
   {
@@ -5458,17 +5458,27 @@
    "n": 15
   },
   {
+   "person": "Stephan Mayer",
+   "party": "CDU/CSU",
+   "n": 15
+  },
+  {
    "person": "Andreas Mayer",
    "party": "AfD",
    "n": 15
   },
   {
-   "person": "Dr. Anna Lührmann",
-   "party": "Grüne",
+   "person": "Hendrik Bollmann",
+   "party": "SPD",
    "n": 15
   },
   {
-   "person": "Stephan Mayer",
+   "person": "Anne Zerr",
+   "party": "Linke",
+   "n": 15
+  },
+  {
+   "person": "Gegenruf der Abg. Simone Borchardt",
    "party": "CDU/CSU",
    "n": 15
   },
@@ -5478,33 +5488,8 @@
    "n": 15
   },
   {
-   "person": "Christian Haase",
-   "party": "CDU/CSU",
-   "n": 15
-  },
-  {
-   "person": "Jan Wenzel Schmidt",
-   "party": "AfD",
-   "n": 14
-  },
-  {
-   "person": "Johann Saathoff",
-   "party": "SPD",
-   "n": 14
-  },
-  {
    "person": "Lisa Schubert",
    "party": "Linke",
-   "n": 14
-  },
-  {
-   "person": "Steffi Lemke",
-   "party": "Grüne",
-   "n": 14
-  },
-  {
-   "person": "Gegenruf des Abg. Enrico Komning",
-   "party": "AfD",
    "n": 14
   },
   {
@@ -5513,8 +5498,8 @@
    "n": 14
   },
   {
-   "person": "Dr. Armin Grau",
-   "party": "Grüne",
+   "person": "Johann Saathoff",
+   "party": "SPD",
    "n": 14
   },
   {
@@ -5523,7 +5508,32 @@
    "n": 14
   },
   {
+   "person": "Gegenruf des Abg. Bernd Schattner",
+   "party": "AfD",
+   "n": 14
+  },
+  {
+   "person": "Dr. Armin Grau",
+   "party": "Grüne",
+   "n": 14
+  },
+  {
+   "person": "Isabel Cademartori",
+   "party": "SPD",
+   "n": 14
+  },
+  {
+   "person": "Steffi Lemke",
+   "party": "Grüne",
+   "n": 14
+  },
+  {
    "person": "Olaf Hilmer",
+   "party": "AfD",
+   "n": 14
+  },
+  {
+   "person": "Gegenruf des Abg. Enrico Komning",
    "party": "AfD",
    "n": 14
   },
@@ -5533,27 +5543,17 @@
    "n": 14
   },
   {
-   "person": "Gegenruf des Abg. Bernd Schattner",
+   "person": "Jan Wenzel Schmidt",
    "party": "AfD",
    "n": 14
   },
   {
-   "person": "Dr. Norbert Röttgen",
+   "person": "Gegenruf des Abg. Alexander Hoffmann",
    "party": "CDU/CSU",
    "n": 13
   },
   {
-   "person": "Dr. Franziska Kersten",
-   "party": "SPD",
-   "n": 13
-  },
-  {
-   "person": "Bernd Schuhmann",
-   "party": "AfD",
-   "n": 13
-  },
-  {
-   "person": "Gegenruf des Abg. Dr. Christoph Birghan",
+   "person": "Matthias Helferich",
    "party": "AfD",
    "n": 13
   },
@@ -5563,7 +5563,37 @@
    "n": 13
   },
   {
-   "person": "Dr. Thorsten Rudolph",
+   "person": "Bernd Schuhmann",
+   "party": "AfD",
+   "n": 13
+  },
+  {
+   "person": "Joachim Bloch",
+   "party": "AfD",
+   "n": 13
+  },
+  {
+   "person": "Dr. Norbert Röttgen",
+   "party": "CDU/CSU",
+   "n": 13
+  },
+  {
+   "person": "Gegenruf des Abg. Dr. Christoph Birghan",
+   "party": "AfD",
+   "n": 13
+  },
+  {
+   "person": "Misbah Khan",
+   "party": "Grüne",
+   "n": 13
+  },
+  {
+   "person": "Dr. Franziska Kersten",
+   "party": "SPD",
+   "n": 13
+  },
+  {
+   "person": "Annika Klose",
    "party": "SPD",
    "n": 13
   },
@@ -5573,39 +5603,9 @@
    "n": 13
   },
   {
-   "person": "Joachim Bloch",
-   "party": "AfD",
-   "n": 13
-  },
-  {
-   "person": "Annika Klose",
+   "person": "Dr. Thorsten Rudolph",
    "party": "SPD",
    "n": 13
-  },
-  {
-   "person": "Gegenruf des Abg. Alexander Hoffmann",
-   "party": "CDU/CSU",
-   "n": 13
-  },
-  {
-   "person": "Misbah Khan",
-   "party": "Grüne",
-   "n": 13
-  },
-  {
-   "person": "Matthias Helferich",
-   "party": "AfD",
-   "n": 13
-  },
-  {
-   "person": "Wolfgang Wiehle",
-   "party": "AfD",
-   "n": 12
-  },
-  {
-   "person": "Gegenruf der Abg. Dr. Paula Piechotta",
-   "party": "Grüne",
-   "n": 12
   },
   {
    "person": "Klaus Mack",
@@ -5613,8 +5613,13 @@
    "n": 12
   },
   {
-   "person": "Isabel Cademartori",
-   "party": "SPD",
+   "person": "Wolfgang Wiehle",
+   "party": "AfD",
+   "n": 12
+  },
+  {
+   "person": "Gegenruf der Abg. Diana Zimmer",
+   "party": "AfD",
    "n": 12
   },
   {
@@ -5623,8 +5628,8 @@
    "n": 12
   },
   {
-   "person": "Nicole Hess",
-   "party": "AfD",
+   "person": "Gegenruf der Abg. Dr. Paula Piechotta",
+   "party": "Grüne",
    "n": 12
   },
   {
@@ -5638,19 +5643,9 @@
    "n": 12
   },
   {
-   "person": "Gegenruf der Abg. Diana Zimmer",
+   "person": "Nicole Hess",
    "party": "AfD",
    "n": 12
-  },
-  {
-   "person": "Gegenruf des Abg. Dr. Bernd Baumann",
-   "party": "AfD",
-   "n": 11
-  },
-  {
-   "person": "Frederik Bouffier",
-   "party": "CDU/CSU",
-   "n": 11
   },
   {
    "person": "Christian Douglas",
@@ -5658,32 +5653,22 @@
    "n": 11
   },
   {
-   "person": "Christoph de Vries",
-   "party": "CDU/CSU",
-   "n": 11
-  },
-  {
-   "person": "Katrin Staffler",
-   "party": "CDU/CSU",
-   "n": 11
-  },
-  {
-   "person": "Kerstin Vieregge",
-   "party": "CDU/CSU",
-   "n": 11
-  },
-  {
-   "person": "Mirco Hanker",
+   "person": "Gegenruf des Abg. Tino Chrupalla",
    "party": "AfD",
    "n": 11
   },
   {
-   "person": "Gegenruf der Abg. Rasha Nasr",
-   "party": "SPD",
+   "person": "Gegenruf des Abg. Marc Bernhard",
+   "party": "AfD",
    "n": 11
   },
   {
-   "person": "Philipp Amthor",
+   "person": "Gegenruf des Abg. Michael Kellner",
+   "party": "Grüne",
+   "n": 11
+  },
+  {
+   "person": "Gegenruf des Abg. Sepp Müller",
    "party": "CDU/CSU",
    "n": 11
   },
@@ -5693,33 +5678,38 @@
    "n": 11
   },
   {
-   "person": "Dr. Matthias Miersch",
+   "person": "Gegenruf der Abg. Rasha Nasr",
    "party": "SPD",
    "n": 11
   },
   {
-   "person": "Gegenruf des Abg. Michael Kellner",
-   "party": "Grüne",
-   "n": 11
-  },
-  {
-   "person": "Anne-Mieke Bremer",
-   "party": "Linke",
-   "n": 11
-  },
-  {
-   "person": "Gegenruf des Abg. Tino Chrupalla",
-   "party": "AfD",
-   "n": 11
-  },
-  {
-   "person": "Gegenruf des Abg. Sepp Müller",
+   "person": "Christoph de Vries",
    "party": "CDU/CSU",
    "n": 11
   },
   {
-   "person": "Gegenruf des Abg. Marc Bernhard",
+   "person": "Philipp Amthor",
+   "party": "CDU/CSU",
+   "n": 11
+  },
+  {
+   "person": "Frederik Bouffier",
+   "party": "CDU/CSU",
+   "n": 11
+  },
+  {
+   "person": "Katrin Staffler",
+   "party": "CDU/CSU",
+   "n": 11
+  },
+  {
+   "person": "Mirco Hanker",
    "party": "AfD",
+   "n": 11
+  },
+  {
+   "person": "Kerstin Vieregge",
+   "party": "CDU/CSU",
    "n": 11
   },
   {
@@ -5728,14 +5718,14 @@
    "n": 11
   },
   {
-   "person": "Carsten Körber",
-   "party": "CDU/CSU",
-   "n": 10
+   "person": "Gegenruf des Abg. Dr. Bernd Baumann",
+   "party": "AfD",
+   "n": 11
   },
   {
-   "person": "Truels Reichardt",
-   "party": "SPD",
-   "n": 10
+   "person": "Anne-Mieke Bremer",
+   "party": "Linke",
+   "n": 11
   },
   {
    "person": "Jan Krampe",
@@ -5743,18 +5733,8 @@
    "n": 10
   },
   {
-   "person": "Zada Salihović",
-   "party": "Linke",
-   "n": 10
-  },
-  {
-   "person": "Gegenruf des Abg. Maximilian Kneller",
-   "party": "AfD",
-   "n": 10
-  },
-  {
-   "person": "Gegenruf des Abg. Karsten Hilse",
-   "party": "AfD",
+   "person": "Carsten Körber",
+   "party": "CDU/CSU",
    "n": 10
   },
   {
@@ -5763,8 +5743,28 @@
    "n": 10
   },
   {
-   "person": "Uwe Feiler",
-   "party": "CDU/CSU",
+   "person": "Gegenruf der Abg. Frauke Heiligenstadt",
+   "party": "SPD",
+   "n": 10
+  },
+  {
+   "person": "Gegenruf des Abg. Maximilian Kneller",
+   "party": "AfD",
+   "n": 10
+  },
+  {
+   "person": "Truels Reichardt",
+   "party": "SPD",
+   "n": 10
+  },
+  {
+   "person": "Zada Salihović",
+   "party": "Linke",
+   "n": 10
+  },
+  {
+   "person": "Gegenruf des Abg. Karsten Hilse",
+   "party": "AfD",
    "n": 10
   },
   {
@@ -5773,33 +5773,13 @@
    "n": 10
   },
   {
-   "person": "Gegenruf der Abg. Frauke Heiligenstadt",
-   "party": "SPD",
+   "person": "Uwe Feiler",
+   "party": "CDU/CSU",
    "n": 10
-  },
-  {
-   "person": "Gegenruf des Abg. Boris Mijatović",
-   "party": "Grüne",
-   "n": 9
-  },
-  {
-   "person": "Markus Töns",
-   "party": "SPD",
-   "n": 9
   },
   {
    "person": "Gitta Connemann",
    "party": "CDU/CSU",
-   "n": 9
-  },
-  {
-   "person": "Nicklas Kappe",
-   "party": "CDU/CSU",
-   "n": 9
-  },
-  {
-   "person": "Dr. Alexander Gauland",
-   "party": "AfD",
    "n": 9
   },
   {
@@ -5808,8 +5788,13 @@
    "n": 9
   },
   {
-   "person": "Christin Willnat",
-   "party": "Linke",
+   "person": "Gegenruf des Abg. Kassem Taher Saleh",
+   "party": "Grüne",
+   "n": 9
+  },
+  {
+   "person": "Gegenruf des Abg. Stefan Keuter",
+   "party": "AfD",
    "n": 9
   },
   {
@@ -5818,17 +5803,27 @@
    "n": 9
   },
   {
-   "person": "Gegenruf des Abg. Steffen Bilger",
+   "person": "Gegenruf des Abg. Martin Hess",
+   "party": "AfD",
+   "n": 9
+  },
+  {
+   "person": "Carl-Philipp Sassenrath",
    "party": "CDU/CSU",
    "n": 9
   },
   {
-   "person": "Gegenruf des Abg. Dr. Johannes Fechner",
-   "party": "SPD",
+   "person": "Christin Willnat",
+   "party": "Linke",
    "n": 9
   },
   {
-   "person": "Gegenruf des Abg. Kassem Taher Saleh",
+   "person": "Nicklas Kappe",
+   "party": "CDU/CSU",
+   "n": 9
+  },
+  {
+   "person": "Gegenruf des Abg. Boris Mijatović",
    "party": "Grüne",
    "n": 9
   },
@@ -5838,29 +5833,24 @@
    "n": 9
   },
   {
-   "person": "Gegenruf des Abg. Stefan Keuter",
+   "person": "Markus Töns",
+   "party": "SPD",
+   "n": 9
+  },
+  {
+   "person": "Gegenruf des Abg. Dr. Johannes Fechner",
+   "party": "SPD",
+   "n": 9
+  },
+  {
+   "person": "Dr. Alexander Gauland",
    "party": "AfD",
    "n": 9
   },
   {
-   "person": "Gegenruf des Abg. Martin Hess",
-   "party": "AfD",
-   "n": 9
-  },
-  {
-   "person": "Christian Zaum",
-   "party": "AfD",
-   "n": 8
-  },
-  {
-   "person": "Fabian Gramling",
+   "person": "Gegenruf des Abg. Steffen Bilger",
    "party": "CDU/CSU",
-   "n": 8
-  },
-  {
-   "person": "Gegenruf der Abg. Sara Nanni",
-   "party": "Grüne",
-   "n": 8
+   "n": 9
   },
   {
    "person": "Thomas Korell",
@@ -5873,42 +5863,7 @@
    "n": 8
   },
   {
-   "person": "Gegenruf der Abg. Dr. Alice Weidel",
-   "party": "AfD",
-   "n": 8
-  },
-  {
-   "person": "Gegenruf des Abg. Jürgen Coße",
-   "party": "SPD",
-   "n": 8
-  },
-  {
-   "person": "Serap Güler",
-   "party": "CDU/CSU",
-   "n": 8
-  },
-  {
-   "person": "Gegenruf des Abg. Dr. Michael Blos",
-   "party": "AfD",
-   "n": 8
-  },
-  {
-   "person": "Carl-Philipp Sassenrath",
-   "party": "CDU/CSU",
-   "n": 8
-  },
-  {
-   "person": "Gegenruf der Abg. Derya Türk-Nachbaur",
-   "party": "SPD",
-   "n": 8
-  },
-  {
-   "person": "Philip M. A. Hoffmann",
-   "party": "CDU/CSU",
-   "n": 8
-  },
-  {
-   "person": "Dr. Markus Reichel",
+   "person": "Fabian Gramling",
    "party": "CDU/CSU",
    "n": 8
   },
@@ -5918,17 +5873,87 @@
    "n": 8
   },
   {
+   "person": "Gegenruf der Abg. Dr. Alice Weidel",
+   "party": "AfD",
+   "n": 8
+  },
+  {
+   "person": "Dr. Markus Reichel",
+   "party": "CDU/CSU",
+   "n": 8
+  },
+  {
+   "person": "Gegenruf des Abg. Dr. Michael Blos",
+   "party": "AfD",
+   "n": 8
+  },
+  {
+   "person": "Gegenruf des Abg. Jürgen Coße",
+   "party": "SPD",
+   "n": 8
+  },
+  {
+   "person": "Gegenruf der Abg. Derya Türk-Nachbaur",
+   "party": "SPD",
+   "n": 8
+  },
+  {
+   "person": "Christian Zaum",
+   "party": "AfD",
+   "n": 8
+  },
+  {
+   "person": "Philip M. A. Hoffmann",
+   "party": "CDU/CSU",
+   "n": 8
+  },
+  {
+   "person": "Gegenruf der Abg. Sara Nanni",
+   "party": "Grüne",
+   "n": 8
+  },
+  {
+   "person": "Serap Güler",
+   "party": "CDU/CSU",
+   "n": 8
+  },
+  {
+   "person": "Martin Kröber",
+   "party": "SPD",
+   "n": 7
+  },
+  {
    "person": "Gegenruf des Abg. Dr. Klaus Wiener",
    "party": "CDU/CSU",
    "n": 7
   },
   {
-   "person": "Maren Kaminski",
-   "party": "Linke",
+   "person": "Oliver Kaczmarek",
+   "party": "SPD",
    "n": 7
   },
   {
-   "person": "Ellen Demuth",
+   "person": "Gegenruf des Abg. Marc Biadacz",
+   "party": "CDU/CSU",
+   "n": 7
+  },
+  {
+   "person": "Kay-Uwe Ziegler",
+   "party": "AfD",
+   "n": 7
+  },
+  {
+   "person": "Roderich Kiesewetter",
+   "party": "CDU/CSU",
+   "n": 7
+  },
+  {
+   "person": "Gegenruf der Abg. Swantje Henrike Michaelsen",
+   "party": "Grüne",
+   "n": 7
+  },
+  {
+   "person": "Dr. Florian Dorn",
    "party": "CDU/CSU",
    "n": 7
   },
@@ -5938,23 +5963,33 @@
    "n": 7
   },
   {
-   "person": "Dr. Florian Dorn",
-   "party": "CDU/CSU",
-   "n": 7
-  },
-  {
-   "person": "Gegenruf des Abg. Stefan Schmidt",
-   "party": "Grüne",
-   "n": 7
-  },
-  {
-   "person": "Kay-Uwe Ziegler",
-   "party": "AfD",
+   "person": "Maren Kaminski",
+   "party": "Linke",
    "n": 7
   },
   {
    "person": "Cansu Özdemir",
    "party": "Linke",
+   "n": 7
+  },
+  {
+   "person": "Ellen Demuth",
+   "party": "CDU/CSU",
+   "n": 7
+  },
+  {
+   "person": "Niklas Wagener",
+   "party": "Grüne",
+   "n": 7
+  },
+  {
+   "person": "Gegenruf des Abg. Alexander Arpaschi",
+   "party": "AfD",
+   "n": 7
+  },
+  {
+   "person": "Gegenruf der Abg. Luise Amtsberg",
+   "party": "Grüne",
    "n": 7
   },
   {
@@ -5968,92 +6003,17 @@
    "n": 7
   },
   {
-   "person": "Niklas Wagener",
-   "party": "Grüne",
-   "n": 7
-  },
-  {
    "person": "Gegenruf der Abg. Lisa Badum",
    "party": "Grüne",
    "n": 7
   },
   {
-   "person": "Roderich Kiesewetter",
-   "party": "CDU/CSU",
-   "n": 7
-  },
-  {
-   "person": "Gegenruf des Abg. Alexander Arpaschi",
-   "party": "AfD",
-   "n": 7
-  },
-  {
-   "person": "Oliver Kaczmarek",
-   "party": "SPD",
-   "n": 7
-  },
-  {
-   "person": "Martin Kröber",
-   "party": "SPD",
-   "n": 7
-  },
-  {
-   "person": "Gegenruf der Abg. Luise Amtsberg",
+   "person": "Gegenruf des Abg. Stefan Schmidt",
    "party": "Grüne",
    "n": 7
   },
   {
-   "person": "Tim Klüssendorf",
-   "party": "SPD",
-   "n": 6
-  },
-  {
-   "person": "Martina Kempf",
-   "party": "AfD",
-   "n": 6
-  },
-  {
-   "person": "Anja Troff-Schaffarzyk",
-   "party": "SPD",
-   "n": 6
-  },
-  {
-   "person": "Gegenruf des Abg. Florian Müller",
-   "party": "CDU/CSU",
-   "n": 6
-  },
-  {
-   "person": "Gegenruf des Abg. Mirze Edis",
-   "party": "Linke",
-   "n": 6
-  },
-  {
-   "person": "Gegenruf des Abg. Knuth Meyer-Soltau",
-   "party": "AfD",
-   "n": 6
-  },
-  {
-   "person": "Gegenruf des Abg. Harald Ebner",
-   "party": "Grüne",
-   "n": 6
-  },
-  {
-   "person": "Isabel Mackensen-Geis",
-   "party": "SPD",
-   "n": 6
-  },
-  {
-   "person": "Gegenruf des Abg. Marc Biadacz",
-   "party": "CDU/CSU",
-   "n": 6
-  },
-  {
-   "person": "Leif Erik Bodin",
-   "party": "CDU/CSU",
-   "n": 6
-  },
-  {
-   "person": "Gegenruf des Abg. Jens Spahn",
+   "person": "Sandra Carstensen",
    "party": "CDU/CSU",
    "n": 6
   },
@@ -6063,22 +6023,37 @@
    "n": 6
   },
   {
-   "person": "Sandra Carstensen",
-   "party": "CDU/CSU",
+   "person": "Gegenruf des Abg. Knuth Meyer-Soltau",
+   "party": "AfD",
    "n": 6
   },
   {
-   "person": "Dr. Hendrik Streeck",
-   "party": "CDU/CSU",
+   "person": "Gegenruf der Abg. Dunja Kreiser",
+   "party": "SPD",
    "n": 6
   },
   {
-   "person": "Henri Schmidt",
-   "party": "CDU/CSU",
+   "person": "Tim Klüssendorf",
+   "party": "SPD",
    "n": 6
   },
   {
-   "person": "Nicolas Zippelius",
+   "person": "Gegenruf des Abg. Mahmut Özdemir",
+   "party": "SPD",
+   "n": 6
+  },
+  {
+   "person": "Rainer Groß",
+   "party": "AfD",
+   "n": 6
+  },
+  {
+   "person": "Pierre Lamely",
+   "party": "AfD",
+   "n": 6
+  },
+  {
+   "person": "Gegenruf des Abg. Florian Müller",
    "party": "CDU/CSU",
    "n": 6
   },
@@ -6088,8 +6063,58 @@
    "n": 6
   },
   {
+   "person": "Martina Kempf",
+   "party": "AfD",
+   "n": 6
+  },
+  {
+   "person": "Leif Erik Bodin",
+   "party": "CDU/CSU",
+   "n": 6
+  },
+  {
+   "person": "Nicolas Zippelius",
+   "party": "CDU/CSU",
+   "n": 6
+  },
+  {
+   "person": "Anja Troff-Schaffarzyk",
+   "party": "SPD",
+   "n": 6
+  },
+  {
+   "person": "Gegenruf des Abg. Jens Spahn",
+   "party": "CDU/CSU",
+   "n": 6
+  },
+  {
+   "person": "Gegenruf des Abg. Harald Ebner",
+   "party": "Grüne",
+   "n": 6
+  },
+  {
+   "person": "Henri Schmidt",
+   "party": "CDU/CSU",
+   "n": 6
+  },
+  {
    "person": "Dorothee Bär",
    "party": "CDU/CSU",
+   "n": 6
+  },
+  {
+   "person": "Isabel Mackensen-Geis",
+   "party": "SPD",
+   "n": 6
+  },
+  {
+   "person": "Gegenruf des Abg. Mirze Edis",
+   "party": "Linke",
+   "n": 6
+  },
+  {
+   "person": "Hauke Finger",
+   "party": "AfD",
    "n": 6
   },
   {
@@ -6103,34 +6128,14 @@
    "n": 6
   },
   {
-   "person": "Gegenruf der Abg. Dunja Kreiser",
-   "party": "SPD",
+   "person": "Dr. Hendrik Streeck",
+   "party": "CDU/CSU",
    "n": 6
   },
   {
-   "person": "Pierre Lamely",
-   "party": "AfD",
-   "n": 6
-  },
-  {
-   "person": "Rainer Groß",
-   "party": "AfD",
-   "n": 6
-  },
-  {
-   "person": "Hauke Finger",
-   "party": "AfD",
-   "n": 6
-  },
-  {
-   "person": "Gegenruf der Abg. Swantje Henrike Michaelsen",
-   "party": "Grüne",
-   "n": 6
-  },
-  {
-   "person": "Gegenruf des Abg. Mahmut Özdemir",
-   "party": "SPD",
-   "n": 6
+   "person": "Gegenruf des Abg. Dr. Hendrik Hoppenstedt",
+   "party": "CDU/CSU",
+   "n": 5
   },
   {
    "person": "Iris Nieland",
@@ -6143,13 +6148,68 @@
    "n": 5
   },
   {
+   "person": "Ingo Vogel",
+   "party": "SPD",
+   "n": 5
+  },
+  {
+   "person": "Christoph Frauenpreiß",
+   "party": "CDU/CSU",
+   "n": 5
+  },
+  {
+   "person": "Parsa Marvi",
+   "party": "SPD",
+   "n": 5
+  },
+  {
+   "person": "Gegenruf der Abg. Deborah Düring",
+   "party": "Grüne",
+   "n": 5
+  },
+  {
    "person": "Gegenruf des Abg. Marcel Emmerich",
    "party": "Grüne",
    "n": 5
   },
   {
+   "person": "Gegenruf der Abg. Birgit Bessin",
+   "party": "AfD",
+   "n": 5
+  },
+  {
+   "person": "Gegenruf des Abg. Fritz Güntzler",
+   "party": "CDU/CSU",
+   "n": 5
+  },
+  {
    "person": "Sabine Dittmar",
    "party": "SPD",
+   "n": 5
+  },
+  {
+   "person": "Stefan Möller",
+   "party": "AfD",
+   "n": 5
+  },
+  {
+   "person": "Gegenruf der Abg. Saskia Esken",
+   "party": "SPD",
+   "n": 5
+  },
+  {
+   "person": "Gegenruf der Abg. Dr. Anna Rathert",
+   "party": "AfD",
+   "n": 5
+  },
+  {
+   "person": "Serdar Yüksel",
+   "party": "SPD",
+   "n": 5
+  },
+  {
+   "person": "Gegenruf des Abg. Helge Limburg",
+   "party": "Grüne",
    "n": 5
   },
   {
@@ -6163,78 +6223,8 @@
    "n": 5
   },
   {
-   "person": "Gegenruf des Abg. Fritz Güntzler",
-   "party": "CDU/CSU",
-   "n": 5
-  },
-  {
-   "person": "Serdar Yüksel",
-   "party": "SPD",
-   "n": 5
-  },
-  {
-   "person": "Elisabeth Winkelmeier-Becker",
-   "party": "CDU/CSU",
-   "n": 5
-  },
-  {
-   "person": "Gegenruf der Abg. Birgit Bessin",
-   "party": "AfD",
-   "n": 5
-  },
-  {
-   "person": "Christoph Frauenpreiß",
-   "party": "CDU/CSU",
-   "n": 5
-  },
-  {
-   "person": "Gegenruf der Abg. Dr. Anna Rathert",
-   "party": "AfD",
-   "n": 5
-  },
-  {
-   "person": "Gegenruf des Abg. Dr. Hendrik Hoppenstedt",
-   "party": "CDU/CSU",
-   "n": 5
-  },
-  {
-   "person": "Gegenruf des Abg. Felix Schreiner",
-   "party": "CDU/CSU",
-   "n": 5
-  },
-  {
-   "person": "Gegenruf des Abg. Helge Limburg",
-   "party": "Grüne",
-   "n": 5
-  },
-  {
-   "person": "Parsa Marvi",
-   "party": "SPD",
-   "n": 5
-  },
-  {
-   "person": "Ingo Vogel",
-   "party": "SPD",
-   "n": 5
-  },
-  {
-   "person": "Gegenruf der Abg. Saskia Esken",
-   "party": "SPD",
-   "n": 5
-  },
-  {
-   "person": "Stefan Möller",
-   "party": "AfD",
-   "n": 5
-  },
-  {
-   "person": "Jan van Aken",
+   "person": "Gegenruf des Abg. Dr. Fabian Fahl",
    "party": "Linke",
-   "n": 5
-  },
-  {
-   "person": "Thomas Silberhorn",
-   "party": "CDU/CSU",
    "n": 5
   },
   {
@@ -6243,117 +6233,37 @@
    "n": 5
   },
   {
-   "person": "Gegenruf des Abg. Dr. Fabian Fahl",
+   "person": "Jan van Aken",
    "party": "Linke",
    "n": 5
   },
   {
-   "person": "Gegenruf der Abg. Deborah Düring",
-   "party": "Grüne",
+   "person": "Gegenruf des Abg. Felix Schreiner",
+   "party": "CDU/CSU",
    "n": 5
   },
   {
-   "person": "(Britta Haßelmann",
-   "party": "Grüne",
-   "n": 4
-  },
-  {
-   "person": "Wilhelm Gebhard",
+   "person": "Thomas Silberhorn",
    "party": "CDU/CSU",
-   "n": 4
+   "n": 5
   },
   {
-   "person": "Josephine Ortleb",
+   "person": "Elisabeth Winkelmeier-Becker",
+   "party": "CDU/CSU",
+   "n": 5
+  },
+  {
+   "person": "Uwe Schmidt",
    "party": "SPD",
    "n": 4
   },
   {
-   "person": "Gegenruf der Abg. Sanae Abdi",
-   "party": "SPD",
-   "n": 4
-  },
-  {
-   "person": "Gegenruf der Abg. Mareike Hermeier",
-   "party": "Linke",
-   "n": 4
-  },
-  {
-   "person": "Thomas Röwekamp",
+   "person": "Gegenruf des Abg. Pascal Reddig",
    "party": "CDU/CSU",
    "n": 4
   },
   {
-   "person": "Anne König",
-   "party": "CDU/CSU",
-   "n": 4
-  },
-  {
-   "person": "Gegenruf der Abg. Katalin Gennburg",
-   "party": "Linke",
-   "n": 4
-  },
-  {
-   "person": "Gegenruf der Abg. Carmen Wegge",
-   "party": "SPD",
-   "n": 4
-  },
-  {
-   "person": "Gegenruf des Abg. Christian Görke",
-   "party": "Linke",
-   "n": 4
-  },
-  {
-   "person": "Norbert Maria Altenkamp",
-   "party": "CDU/CSU",
-   "n": 4
-  },
-  {
-   "person": "Gegenruf des Abg. Dirk Wiese",
-   "party": "SPD",
-   "n": 4
-  },
-  {
-   "person": "Gegenruf des Abg. Detlef Seif",
-   "party": "CDU/CSU",
-   "n": 4
-  },
-  {
-   "person": "Gegenruf des Abg. Andreas Mattfeldt",
-   "party": "CDU/CSU",
-   "n": 4
-  },
-  {
-   "person": "Gegenruf der Abg. Nicole Hess",
-   "party": "AfD",
-   "n": 4
-  },
-  {
-   "person": "Gegenruf der Abg. Mechthilde Wittmann",
-   "party": "CDU/CSU",
-   "n": 4
-  },
-  {
-   "person": "Ralph Edelhäußer",
-   "party": "CDU/CSU",
-   "n": 4
-  },
-  {
-   "person": "Gegenruf des Abg. Dr. Christian Wirth",
-   "party": "AfD",
-   "n": 4
-  },
-  {
-   "person": "Peter Felser",
-   "party": "AfD",
-   "n": 4
-  },
-  {
-   "person": "Gegenruf der Abg. Claudia Moll",
-   "party": "SPD",
-   "n": 4
-  },
-  {
-   "person": "Gegenruf des Abg. Dr. Ingo Hahn",
+   "person": "Gegenruf des Abg. Raimond Scheirich",
    "party": "AfD",
    "n": 4
   },
@@ -6363,8 +6273,8 @@
    "n": 4
   },
   {
-   "person": "Chantal Kopf",
-   "party": "Grüne",
+   "person": "Gegenruf des Abg. Dr. Christian Wirth",
+   "party": "AfD",
    "n": 4
   },
   {
@@ -6373,18 +6283,13 @@
    "n": 4
   },
   {
-   "person": "Danny Meiners",
-   "party": "AfD",
+   "person": "Josephine Ortleb",
+   "party": "SPD",
    "n": 4
   },
   {
-   "person": "Gegenruf des Abg. Julian Joswig",
-   "party": "Grüne",
-   "n": 4
-  },
-  {
-   "person": "Lars Schieske",
-   "party": "AfD",
+   "person": "Gegenruf des Abg. Andreas Mattfeldt",
+   "party": "CDU/CSU",
    "n": 4
   },
   {
@@ -6393,27 +6298,37 @@
    "n": 4
   },
   {
+   "person": "Gegenruf des Abg. Julian Joswig",
+   "party": "Grüne",
+   "n": 4
+  },
+  {
+   "person": "Gegenruf des Abg. Detlef Seif",
+   "party": "CDU/CSU",
+   "n": 4
+  },
+  {
+   "person": "Gegenruf des Abg. Dirk Wiese",
+   "party": "SPD",
+   "n": 4
+  },
+  {
+   "person": "Gegenruf des Abg. Christian Görke",
+   "party": "Linke",
+   "n": 4
+  },
+  {
+   "person": "Lars Schieske",
+   "party": "AfD",
+   "n": 4
+  },
+  {
    "person": "Dr. Silke Launert",
    "party": "CDU/CSU",
    "n": 4
   },
   {
-   "person": "Gegenruf des Abg. Holger Mann",
-   "party": "SPD",
-   "n": 4
-  },
-  {
-   "person": "Gegenruf des Abg. Frederik Bouffier",
-   "party": "CDU/CSU",
-   "n": 4
-  },
-  {
-   "person": "Gegenruf des Abg. Tobias Ebenberger",
-   "party": "AfD",
-   "n": 4
-  },
-  {
-   "person": "Katrin Zschau",
+   "person": "Daniel Bettermann",
    "party": "SPD",
    "n": 4
   },
@@ -6423,8 +6338,103 @@
    "n": 4
   },
   {
-   "person": "Daniel Bettermann",
+   "person": "Danny Meiners",
+   "party": "AfD",
+   "n": 4
+  },
+  {
+   "person": "Gegenruf des Abg. Dr. Ingo Hahn",
+   "party": "AfD",
+   "n": 4
+  },
+  {
+   "person": "Gegenruf des Abg. Frederik Bouffier",
+   "party": "CDU/CSU",
+   "n": 4
+  },
+  {
+   "person": "Gegenruf der Abg. Nicole Hess",
+   "party": "AfD",
+   "n": 4
+  },
+  {
+   "person": "Gegenruf der Abg. Sanae Abdi",
    "party": "SPD",
+   "n": 4
+  },
+  {
+   "person": "Gegenruf des Abg. Holger Mann",
+   "party": "SPD",
+   "n": 4
+  },
+  {
+   "person": "Anne König",
+   "party": "CDU/CSU",
+   "n": 4
+  },
+  {
+   "person": "Katrin Zschau",
+   "party": "SPD",
+   "n": 4
+  },
+  {
+   "person": "Norbert Maria Altenkamp",
+   "party": "CDU/CSU",
+   "n": 4
+  },
+  {
+   "person": "Gegenruf der Abg. Mareike Hermeier",
+   "party": "Linke",
+   "n": 4
+  },
+  {
+   "person": "Gegenruf der Abg. Mechthilde Wittmann",
+   "party": "CDU/CSU",
+   "n": 4
+  },
+  {
+   "person": "Peter Felser",
+   "party": "AfD",
+   "n": 4
+  },
+  {
+   "person": "Gegenruf der Abg. Carmen Wegge",
+   "party": "SPD",
+   "n": 4
+  },
+  {
+   "person": "Gegenruf der Abg. Claudia Moll",
+   "party": "SPD",
+   "n": 4
+  },
+  {
+   "person": "Gegenruf der Abg. Katalin Gennburg",
+   "party": "Linke",
+   "n": 4
+  },
+  {
+   "person": "Gegenruf der Abg. Cansin Köktürk",
+   "party": "Linke",
+   "n": 4
+  },
+  {
+   "person": "Ralph Edelhäußer",
+   "party": "CDU/CSU",
+   "n": 4
+  },
+  {
+   "person": "Chantal Kopf",
+   "party": "Grüne",
+   "n": 4
+  },
+  {
+   "person": "Thomas Röwekamp",
+   "party": "CDU/CSU",
+   "n": 4
+  },
+  {
+   "person": "(Britta Haßelmann",
+   "party": "Grüne",
    "n": 4
   },
   {
@@ -6433,12 +6443,12 @@
    "n": 4
   },
   {
-   "person": "Gegenruf des Abg. Raimond Scheirich",
+   "person": "Gegenruf des Abg. Tobias Ebenberger",
    "party": "AfD",
    "n": 4
   },
   {
-   "person": "Gegenruf des Abg. Pascal Reddig",
+   "person": "Wilhelm Gebhard",
    "party": "CDU/CSU",
    "n": 4
   },
@@ -6453,12 +6463,12 @@
    "n": 3
   },
   {
-   "person": "Uwe Schmidt",
-   "party": "SPD",
+   "person": "Dr. Stephan Pilsinger",
+   "party": "CDU/CSU",
    "n": 3
   },
   {
-   "person": "Florian Bilic",
+   "person": "Dr. Mathias Middelberg",
    "party": "CDU/CSU",
    "n": 3
   },
@@ -6468,23 +6478,33 @@
    "n": 3
   },
   {
+   "person": "Florian Bilic",
+   "party": "CDU/CSU",
+   "n": 3
+  },
+  {
    "person": "Sebastian Schmidt",
    "party": "CDU/CSU",
    "n": 3
   },
   {
-   "person": "Dr. Wolfgang Stefinger",
-   "party": "CDU/CSU",
-   "n": 3
-  },
-  {
-   "person": "Gegenruf des Abg. Timon Dzienus",
+   "person": "Boris Mijatovic",
    "party": "Grüne",
    "n": 3
   },
   {
-   "person": "Dirk Vöpel",
+   "person": "Christopher Drößler",
+   "party": "AfD",
+   "n": 3
+  },
+  {
+   "person": "Bettina Lugk",
    "party": "SPD",
+   "n": 3
+  },
+  {
+   "person": "Christian Moser",
+   "party": "CDU/CSU",
    "n": 3
   },
   {
@@ -6493,8 +6513,18 @@
    "n": 3
   },
   {
-   "person": "Christian Moser",
-   "party": "CDU/CSU",
+   "person": "Dirk Vöpel",
+   "party": "SPD",
+   "n": 3
+  },
+  {
+   "person": "Gegenruf des Abg. Timon Dzienus",
+   "party": "Grüne",
+   "n": 3
+  },
+  {
+   "person": "Gegenruf der Abg. Heidi Reichinnek",
+   "party": "Linke",
    "n": 3
   },
   {
@@ -6508,28 +6538,8 @@
    "n": 3
   },
   {
-   "person": "Bastian Ernst",
+   "person": "Dr. Wolfgang Stefinger",
    "party": "CDU/CSU",
-   "n": 3
-  },
-  {
-   "person": "Bettina Lugk",
-   "party": "SPD",
-   "n": 3
-  },
-  {
-   "person": "Dr. Carsten Linnemann",
-   "party": "CDU/CSU",
-   "n": 3
-  },
-  {
-   "person": "Dr. Stephan Pilsinger",
-   "party": "CDU/CSU",
-   "n": 3
-  },
-  {
-   "person": "Gegenruf der Abg. Heidi Reichinnek",
-   "party": "Linke",
    "n": 3
   },
   {
@@ -6538,8 +6548,48 @@
    "n": 3
   },
   {
-   "person": "Dr. Mathias Middelberg",
+   "person": "Dr. Carsten Linnemann",
    "party": "CDU/CSU",
+   "n": 3
+  },
+  {
+   "person": "Gegenruf der Abg. Nyke Slawik",
+   "party": "Grüne",
+   "n": 3
+  },
+  {
+   "person": "Gegenruf der Abg. Dr. Anja Reinalter",
+   "party": "Grüne",
+   "n": 3
+  },
+  {
+   "person": "Gegenruf des Abg. Stephan Albani",
+   "party": "CDU/CSU",
+   "n": 3
+  },
+  {
+   "person": "Gegenruf des Abg. Sascha Müller",
+   "party": "Grüne",
+   "n": 3
+  },
+  {
+   "person": "Gegenruf des Abg. Udo Theodor Hemmelgarn",
+   "party": "AfD",
+   "n": 3
+  },
+  {
+   "person": "Gegenruf des Abg. Thomas Rachel",
+   "party": "CDU/CSU",
+   "n": 3
+  },
+  {
+   "person": "Gegenruf der Abg. Catarina dos Santos-Wintz",
+   "party": "CDU/CSU",
+   "n": 3
+  },
+  {
+   "person": "Gegenruf der Abg. Clara Bünger",
+   "party": "Linke",
    "n": 3
   },
   {
@@ -6553,27 +6603,7 @@
    "n": 3
   },
   {
-   "person": "Gegenruf der Abg. Dr. Sandra Detzer",
-   "party": "Grüne",
-   "n": 3
-  },
-  {
-   "person": "Gegenruf der Abg. Cansin Köktürk",
-   "party": "Linke",
-   "n": 3
-  },
-  {
-   "person": "Gegenruf der Abg. Catarina dos Santos-Wintz",
-   "party": "CDU/CSU",
-   "n": 3
-  },
-  {
-   "person": "Gegenruf der Abg. Dr. Anja Reinalter",
-   "party": "Grüne",
-   "n": 3
-  },
-  {
-   "person": "Gegenruf der Abg. Nyke Slawik",
+   "person": "Gegenruf des Abg. Sven Lehmann",
    "party": "Grüne",
    "n": 3
   },
@@ -6583,102 +6613,12 @@
    "n": 3
   },
   {
-   "person": "Gegenruf der Abg. Clara Bünger",
-   "party": "Linke",
-   "n": 3
-  },
-  {
-   "person": "Gegenruf der Abg. Nadine Heselhaus",
-   "party": "SPD",
+   "person": "Gegenruf der Abg. Dr. Sandra Detzer",
+   "party": "Grüne",
    "n": 3
   },
   {
    "person": "Gegenruf der Abg. Dr. Ottilie Klein",
-   "party": "CDU/CSU",
-   "n": 3
-  },
-  {
-   "person": "Gegenruf des Abg. Andreas Bleck",
-   "party": "AfD",
-   "n": 3
-  },
-  {
-   "person": "Gegenruf des Abg. Cem Ince",
-   "party": "Linke",
-   "n": 3
-  },
-  {
-   "person": "Gegenruf des Abg. Denis Pauli",
-   "party": "AfD",
-   "n": 3
-  },
-  {
-   "person": "Michael Breilmann",
-   "party": "CDU/CSU",
-   "n": 3
-  },
-  {
-   "person": "Michael Kießling",
-   "party": "CDU/CSU",
-   "n": 3
-  },
-  {
-   "person": "Oliver Pöpsel",
-   "party": "CDU/CSU",
-   "n": 3
-  },
-  {
-   "person": "Mahmut Özdemir",
-   "party": "Duisburg",
-   "n": 3
-  },
-  {
-   "person": "Gegenruf des Abg. Dr. Andreas Lenz",
-   "party": "CDU/CSU",
-   "n": 3
-  },
-  {
-   "person": "Gegenruf des Abg. Dr. Konstantin von Notz",
-   "party": "Grüne",
-   "n": 3
-  },
-  {
-   "person": "Gegenruf des Abg. Dr. Malte Kaufmann",
-   "party": "AfD",
-   "n": 3
-  },
-  {
-   "person": "Gegenruf des Abg. Jürgen Hardt",
-   "party": "CDU/CSU",
-   "n": 3
-  },
-  {
-   "person": "Gegenruf des Abg. Dr. Rainer Kraft",
-   "party": "AfD",
-   "n": 3
-  },
-  {
-   "person": "Gegenruf des Abg. Fabian Jacobi",
-   "party": "AfD",
-   "n": 3
-  },
-  {
-   "person": "Gegenruf des Abg. Sascha Müller",
-   "party": "Grüne",
-   "n": 3
-  },
-  {
-   "person": "Gegenruf des Abg. Thomas Rachel",
-   "party": "CDU/CSU",
-   "n": 3
-  },
-  {
-   "person": "Gegenruf des Abg. Udo Theodor Hemmelgarn",
-   "party": "AfD",
-   "n": 3
-  },
-  {
-   "person": "Gegenruf des Abg. Stephan Albani",
    "party": "CDU/CSU",
    "n": 3
   },
@@ -6688,13 +6628,28 @@
    "n": 3
   },
   {
-   "person": "Gegenruf des Abg. Sven Lehmann",
-   "party": "Grüne",
+   "person": "Gegenruf des Abg. Dr. Rainer Kraft",
+   "party": "AfD",
    "n": 3
   },
   {
-   "person": "Gegenruf des Abg. Falko Droßmann",
+   "person": "Andreas Schwarz",
    "party": "SPD",
+   "n": 3
+  },
+  {
+   "person": "Thomas Fetsch",
+   "party": "AfD",
+   "n": 3
+  },
+  {
+   "person": "Achim Köhler",
+   "party": "AfD",
+   "n": 3
+  },
+  {
+   "person": "Bastian Ernst",
+   "party": "CDU/CSU",
    "n": 3
   },
   {
@@ -6709,6 +6664,61 @@
   },
   {
    "person": "Gegenruf des Abg. Michael Donth",
+   "party": "CDU/CSU",
+   "n": 3
+  },
+  {
+   "person": "Tina Winklmann",
+   "party": "Grüne",
+   "n": 3
+  },
+  {
+   "person": "Gegenruf des Abg. Jürgen Hardt",
+   "party": "CDU/CSU",
+   "n": 3
+  },
+  {
+   "person": "Michael Breilmann",
+   "party": "CDU/CSU",
+   "n": 3
+  },
+  {
+   "person": "Gegenruf der Abg. Nadine Heselhaus",
+   "party": "SPD",
+   "n": 3
+  },
+  {
+   "person": "Mahmut Özdemir",
+   "party": "Duisburg",
+   "n": 3
+  },
+  {
+   "person": "Gegenruf des Abg. Dr. Konstantin von Notz",
+   "party": "Grüne",
+   "n": 3
+  },
+  {
+   "person": "Gegenruf des Abg. Fabian Jacobi",
+   "party": "AfD",
+   "n": 3
+  },
+  {
+   "person": "Gegenruf des Abg. Dr. Malte Kaufmann",
+   "party": "AfD",
+   "n": 3
+  },
+  {
+   "person": "Gegenruf des Abg. Peter Bohnhof",
+   "party": "AfD",
+   "n": 3
+  },
+  {
+   "person": "Michael Kießling",
+   "party": "CDU/CSU",
+   "n": 3
+  },
+  {
+   "person": "Oliver Pöpsel",
    "party": "CDU/CSU",
    "n": 3
   },
@@ -6728,53 +6738,38 @@
    "n": 3
   },
   {
-   "person": "Gegenruf des Abg. Peter Bohnhof",
+   "person": "Gegenruf des Abg. Jorrit Bosch",
+   "party": "Linke",
+   "n": 3
+  },
+  {
+   "person": "Gegenruf des Abg. Denis Pauli",
    "party": "AfD",
    "n": 3
   },
   {
-   "person": "Andreas Schwarz",
+   "person": "Gegenruf des Abg. Dr. Andreas Lenz",
+   "party": "CDU/CSU",
+   "n": 3
+  },
+  {
+   "person": "Gegenruf des Abg. Cem Ince",
+   "party": "Linke",
+   "n": 3
+  },
+  {
+   "person": "Gegenruf des Abg. Andreas Bleck",
+   "party": "AfD",
+   "n": 3
+  },
+  {
+   "person": "Gegenruf des Abg. Falko Droßmann",
    "party": "SPD",
    "n": 3
   },
   {
-   "person": "Tina Winklmann",
-   "party": "Grüne",
-   "n": 3
-  },
-  {
-   "person": "Thomas Fetsch",
+   "person": "Gegenruf des Abg. Arne Raue",
    "party": "AfD",
-   "n": 3
-  },
-  {
-   "person": "Achim Köhler",
-   "party": "AfD",
-   "n": 3
-  },
-  {
-   "person": "Christopher Drößler",
-   "party": "AfD",
-   "n": 3
-  },
-  {
-   "person": "Boris Mijatovic",
-   "party": "Grüne",
-   "n": 3
-  },
-  {
-   "person": "Weiterer Gegenruf der Abg. Beatrix von Storch",
-   "party": "AfD",
-   "n": 2
-  },
-  {
-   "person": "Gegenruf der Abg. Carolin Bachmann",
-   "party": "AfD",
-   "n": 2
-  },
-  {
-   "person": "Gegenruf der Abg. Jamila Schäfer",
-   "party": "Grüne",
    "n": 2
   },
   {
@@ -6783,107 +6778,22 @@
    "n": 2
   },
   {
-   "person": "Gegenruf der Abg. Franziska Hoppermann",
-   "party": "CDU/CSU",
-   "n": 2
-  },
-  {
-   "person": "Dr. Lars Castellucci",
-   "party": "SPD",
-   "n": 2
-  },
-  {
-   "person": "Gegenruf der Abg. Awet Tesfaiesus",
-   "party": "Grüne",
-   "n": 2
-  },
-  {
-   "person": "Dr. Andrea Lübcke",
-   "party": "Grüne",
-   "n": 2
-  },
-  {
-   "person": "Dr. Thomas Gebhart",
-   "party": "CDU/CSU",
-   "n": 2
-  },
-  {
-   "person": "Gegenruf des Abg. Jorrit Bosch",
-   "party": "Linke",
-   "n": 2
-  },
-  {
-   "person": "Gegenruf des Abg. Florian Oest",
-   "party": "CDU/CSU",
-   "n": 2
-  },
-  {
-   "person": "Gegenruf des Abg. Hannes Gnauck",
-   "party": "AfD",
-   "n": 2
-  },
-  {
-   "person": "Adrian Grasse",
-   "party": "CDU/CSU",
-   "n": 2
-  },
-  {
-   "person": "Agnes Conrad",
-   "party": "Linke",
-   "n": 2
-  },
-  {
-   "person": "Weiterer Gegenruf des Abg. Martin Reichardt",
-   "party": "AfD",
-   "n": 2
-  },
-  {
-   "person": "Thomas Dietz",
-   "party": "AfD",
-   "n": 2
-  },
-  {
-   "person": "Thomas Ladzinski",
-   "party": "AfD",
-   "n": 2
-  },
-  {
-   "person": "Tobias Teich",
-   "party": "AfD",
-   "n": 2
-  },
-  {
-   "person": "Andreas Jung",
-   "party": "CDU/CSU",
-   "n": 2
-  },
-  {
-   "person": "Anna Aeikens",
-   "party": "CDU/CSU",
-   "n": 2
-  },
-  {
-   "person": "Weiterer Gegenruf des Abg. Stephan Brandner",
-   "party": "AfD",
-   "n": 2
-  },
-  {
-   "person": "Svenja Stadler",
-   "party": "SPD",
-   "n": 2
-  },
-  {
-   "person": "Gegenruf der Abg. Dr. Lina Seitzl",
-   "party": "SPD",
-   "n": 2
-  },
-  {
    "person": "Gegenruf des Abg. Albert Stegemann",
    "party": "CDU/CSU",
    "n": 2
   },
   {
-   "person": "Gegenruf der Abg. Mayra Vriesema",
+   "person": "Gegenruf der Abg. Ulrike Schielke-Ziesing",
+   "party": "AfD",
+   "n": 2
+  },
+  {
+   "person": "Gegenruf des Abg. Tarek Al-Wazir",
+   "party": "Grüne",
+   "n": 2
+  },
+  {
+   "person": "Gegenruf der Abg. Awet Tesfaiesus",
    "party": "Grüne",
    "n": 2
   },
@@ -6898,47 +6808,102 @@
    "n": 2
   },
   {
-   "person": "Gegenruf der Abg. Ulrike Schielke-Ziesing",
+   "person": "Gegenruf der Abg. Kathrin Michel",
+   "party": "SPD",
+   "n": 2
+  },
+  {
+   "person": "Gegenruf der Abg. Franziska Hoppermann",
+   "party": "CDU/CSU",
+   "n": 2
+  },
+  {
+   "person": "Gegenruf der Abg. Dr. Lina Seitzl",
+   "party": "SPD",
+   "n": 2
+  },
+  {
+   "person": "Gegenruf des Abg. Rocco Kever",
    "party": "AfD",
    "n": 2
   },
   {
-   "person": "Macit Karaahmetoğlu",
-   "party": "SPD",
-   "n": 2
-  },
-  {
-   "person": "Manfred Schiller",
+   "person": "Gegenruf des Abg. Ruben Rupp",
    "party": "AfD",
    "n": 2
   },
   {
-   "person": "Michael Brand",
-   "party": "Fulda",
+   "person": "Gegenruf des Abg. Thomas Korell",
+   "party": "AfD",
    "n": 2
   },
   {
-   "person": "Gegenruf des Abg. Daniel Walter",
-   "party": "SPD",
+   "person": "Heinrich Koch",
+   "party": "AfD",
    "n": 2
   },
   {
-   "person": "Gegenruf des Abg. David Mandrella",
-   "party": "SPD",
-   "n": 2
-  },
-  {
-   "person": "Gegenruf des Abg. Ates Gürpinar",
+   "person": "Gegenruf des Abg. Maik Brückner",
    "party": "Linke",
    "n": 2
   },
   {
-   "person": "Matthias David Mieves",
+   "person": "Jasmina Hostert",
    "party": "SPD",
    "n": 2
   },
   {
-   "person": "Gegenruf des Abg. Tarek Al-Wazir",
+   "person": "Dr. Moritz Heuberger",
+   "party": "Grüne",
+   "n": 2
+  },
+  {
+   "person": "Dr. Lars Castellucci",
+   "party": "SPD",
+   "n": 2
+  },
+  {
+   "person": "Gegenruf der Abg. Agnieszka Brugger",
+   "party": "Grüne",
+   "n": 2
+  },
+  {
+   "person": "Svenja Stadler",
+   "party": "SPD",
+   "n": 2
+  },
+  {
+   "person": "Dr. Thomas Gebhart",
+   "party": "CDU/CSU",
+   "n": 2
+  },
+  {
+   "person": "Weiterer Gegenruf der Abg. Beatrix von Storch",
+   "party": "AfD",
+   "n": 2
+  },
+  {
+   "person": "Johann Martel",
+   "party": "AfD",
+   "n": 2
+  },
+  {
+   "person": "Dr. Andrea Lübcke",
+   "party": "Grüne",
+   "n": 2
+  },
+  {
+   "person": "Gegenruf der Abg. Jamila Schäfer",
+   "party": "Grüne",
+   "n": 2
+  },
+  {
+   "person": "Gegenruf der Abg. Carolin Bachmann",
+   "party": "AfD",
+   "n": 2
+  },
+  {
+   "person": "Gegenruf der Abg. Dr. Kirsten Kappert-Gonther",
    "party": "Grüne",
    "n": 2
   },
@@ -6953,67 +6918,7 @@
    "n": 2
   },
   {
-   "person": "Gegenruf des Abg. Dr. Michael Espendiller",
-   "party": "AfD",
-   "n": 2
-  },
-  {
-   "person": "Johann Martel",
-   "party": "AfD",
-   "n": 2
-  },
-  {
    "person": "Gegenruf des Abg. Nicklas Kappe",
-   "party": "CDU/CSU",
-   "n": 2
-  },
-  {
-   "person": "Gegenruf des Abg. Arne Raue",
-   "party": "AfD",
-   "n": 2
-  },
-  {
-   "person": "Gegenruf der Abg. Dr. Kirsten Kappert-Gonther",
-   "party": "Grüne",
-   "n": 2
-  },
-  {
-   "person": "Gegenruf des Abg. Thomas Korell",
-   "party": "AfD",
-   "n": 2
-  },
-  {
-   "person": "Weiterer Gegenruf des Abg. Jörn König",
-   "party": "AfD",
-   "n": 2
-  },
-  {
-   "person": "Heinrich Koch",
-   "party": "AfD",
-   "n": 2
-  },
-  {
-   "person": "Gegenruf des Abg. Rocco Kever",
-   "party": "AfD",
-   "n": 2
-  },
-  {
-   "person": "Gegenruf des Abg. Ruben Rupp",
-   "party": "AfD",
-   "n": 2
-  },
-  {
-   "person": "Gegenruf des Abg. Dr. Christoph Ploß",
-   "party": "CDU/CSU",
-   "n": 2
-  },
-  {
-   "person": "Gegenruf des Abg. Dr. Dietmar Bartsch",
-   "party": "Linke",
-   "n": 2
-  },
-  {
-   "person": "Gegenruf des Abg. Dr. Konrad Körner",
    "party": "CDU/CSU",
    "n": 2
   },
@@ -7023,18 +6928,58 @@
    "n": 2
   },
   {
-   "person": "Gegenruf des Abg. Jan Feser",
+   "person": "Gegenruf des Abg. Dr. Konrad Körner",
+   "party": "CDU/CSU",
+   "n": 2
+  },
+  {
+   "person": "Michael Brand",
+   "party": "Fulda",
+   "n": 2
+  },
+  {
+   "person": "Gegenruf der Abg. Mayra Vriesema",
+   "party": "Grüne",
+   "n": 2
+  },
+  {
+   "person": "Gegenruf des Abg. David Mandrella",
+   "party": "SPD",
+   "n": 2
+  },
+  {
+   "person": "Macit Karaahmetoğlu",
+   "party": "SPD",
+   "n": 2
+  },
+  {
+   "person": "Manfred Schiller",
    "party": "AfD",
    "n": 2
   },
   {
-   "person": "Gegenruf des Abg. Maik Brückner",
+   "person": "Gegenruf des Abg. Dr. Christoph Ploß",
+   "party": "CDU/CSU",
+   "n": 2
+  },
+  {
+   "person": "Gegenruf des Abg. Daniel Walter",
+   "party": "SPD",
+   "n": 2
+  },
+  {
+   "person": "Gegenruf des Abg. Ates Gürpinar",
    "party": "Linke",
    "n": 2
   },
   {
-   "person": "Gegenruf des Abg. Marc Henrichmann",
+   "person": "Gegenruf des Abg. Florian Oest",
    "party": "CDU/CSU",
+   "n": 2
+  },
+  {
+   "person": "Gegenruf des Abg. Dr. Michael Espendiller",
+   "party": "AfD",
    "n": 2
   },
   {
@@ -7043,28 +6988,18 @@
    "n": 2
   },
   {
-   "person": "Gegenruf des Abg. Ferat Koçak",
-   "party": "Linke",
-   "n": 2
-  },
-  {
    "person": "Mareike Lotte Wulf",
    "party": "CDU/CSU",
    "n": 2
   },
   {
-   "person": "Jasmina Hostert",
+   "person": "Matthias David Mieves",
    "party": "SPD",
    "n": 2
   },
   {
-   "person": "Gegenruf der Abg. Agnieszka Brugger",
-   "party": "Grüne",
-   "n": 2
-  },
-  {
-   "person": "Dr. Moritz Heuberger",
-   "party": "Grüne",
+   "person": "Gegenruf des Abg. Dr. Dietmar Bartsch",
+   "party": "Linke",
    "n": 2
   },
   {
@@ -7073,19 +7008,79 @@
    "n": 2
   },
   {
-   "person": "(Dr. Götz Frömming",
+   "person": "Gegenruf des Abg. Jan Feser",
    "party": "AfD",
    "n": 2
   },
   {
-   "person": "Weiterer Gegenruf des Abg. Sebastian Münzenmaier",
+   "person": "Gegenruf des Abg. Hannes Gnauck",
    "party": "AfD",
-   "n": 1
+   "n": 2
   },
   {
-   "person": "Abg. Dr. Rainer Rothfuß",
+   "person": "Gegenruf des Abg. Marc Henrichmann",
+   "party": "CDU/CSU",
+   "n": 2
+  },
+  {
+   "person": "Gegenruf des Abg. Ferat Koçak",
+   "party": "Linke",
+   "n": 2
+  },
+  {
+   "person": "Tobias Teich",
    "party": "AfD",
-   "n": 1
+   "n": 2
+  },
+  {
+   "person": "Thomas Dietz",
+   "party": "AfD",
+   "n": 2
+  },
+  {
+   "person": "Anna Aeikens",
+   "party": "CDU/CSU",
+   "n": 2
+  },
+  {
+   "person": "Weiterer Gegenruf des Abg. Martin Reichardt",
+   "party": "AfD",
+   "n": 2
+  },
+  {
+   "person": "Andreas Jung",
+   "party": "CDU/CSU",
+   "n": 2
+  },
+  {
+   "person": "Weiterer Gegenruf des Abg. Jörn König",
+   "party": "AfD",
+   "n": 2
+  },
+  {
+   "person": "Thomas Ladzinski",
+   "party": "AfD",
+   "n": 2
+  },
+  {
+   "person": "Weiterer Gegenruf des Abg. Stephan Brandner",
+   "party": "AfD",
+   "n": 2
+  },
+  {
+   "person": "Adrian Grasse",
+   "party": "CDU/CSU",
+   "n": 2
+  },
+  {
+   "person": "Agnes Conrad",
+   "party": "Linke",
+   "n": 2
+  },
+  {
+   "person": "(Dr. Götz Frömming",
+   "party": "AfD",
+   "n": 2
   },
   {
    "person": "(Dr. Anja Reinalter",
@@ -7104,6 +7099,11 @@
   },
   {
    "person": "(Dr. Jan-Niclas Gesenhues",
+   "party": "Grüne",
+   "n": 1
+  },
+  {
+   "person": "(Dr. Paula Piechotta",
    "party": "Grüne",
    "n": 1
   },
@@ -7183,8 +7183,88 @@
    "n": 1
   },
   {
-   "person": "(Schahina Gambir",
+   "person": "Abg. Markus Frohnmaier",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Abg. Michael Frieser",
+   "party": "CDU/CSU",
+   "n": 1
+  },
+  {
+   "person": "Abg. Rasha Nasr",
+   "party": "SPD",
+   "n": 1
+  },
+  {
+   "person": "Alexander Jordan",
+   "party": "CDU/CSU",
+   "n": 1
+  },
+  {
+   "person": "Alexander Radwan",
+   "party": "CDU/CSU",
+   "n": 1
+  },
+  {
+   "person": "Bastian Treuheit",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Benedikt Büdenbender",
+   "party": "CDU/CSU",
+   "n": 1
+  },
+  {
+   "person": "Weiterer Gegenruf des Abg. Martin Rabanus",
+   "party": "SPD",
+   "n": 1
+  },
+  {
+   "person": "Weiterer Gegenruf des Abg. Sebastian Münzenmaier",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Weiterer Zuruf des Abg. Dr. Till Steffen",
    "party": "Grüne",
+   "n": 1
+  },
+  {
+   "person": "Tino Sorge",
+   "party": "CDU/CSU",
+   "n": 1
+  },
+  {
+   "person": "Türk-Nachbaur",
+   "party": "SPD",
+   "n": 1
+  },
+  {
+   "person": "Ulrich Lange",
+   "party": "CDU/CSU",
+   "n": 1
+  },
+  {
+   "person": "Weiterer Gegenruf des Abg. Kay Gottschalk",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Angela Rudzka",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Anne Janssen",
+   "party": "CDU/CSU",
+   "n": 1
+  },
+  {
+   "person": "Theodor Hemmelgarn",
+   "party": "AfD",
    "n": 1
   },
   {
@@ -7218,183 +7298,53 @@
    "n": 1
   },
   {
-   "person": "Weiterer Gegenruf der Abg. Dr. Alice Weidel",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Alexander Jordan",
+   "person": "Weiterer Gegenruf des Abg. Felix Schreiner",
    "party": "CDU/CSU",
    "n": 1
   },
   {
-   "person": "Dr. Karl Lauterbach",
+   "person": "Weiterer Gegenruf der Abg. Dr. Anja Reinalter",
+   "party": "Grüne",
+   "n": 1
+  },
+  {
+   "person": "Weiterer Gegenruf der Abg. Dr. Carolin Wagner",
    "party": "SPD",
    "n": 1
   },
   {
-   "person": "Dr. Kirsten Kappert-Gother",
-   "party": "Grüne",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf Dr. Anja Weisgerber",
-   "party": "CDU/CSU",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf der Abg. Andrea Lindholz",
-   "party": "CDU/CSU",
-   "n": 1
-  },
-  {
-   "person": "Schmidt",
-   "party": "Grüne",
-   "n": 1
-  },
-  {
-   "person": "Georg Günther",
-   "party": "CDU/CSU",
-   "n": 1
-  },
-  {
-   "person": "Gerrit Huy",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Götz Frömming",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Janosch Dahmen",
-   "party": "Grüne",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Thomas Stephan",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Thorsten Frei",
-   "party": "CDU/CSU",
-   "n": 1
-  },
-  {
-   "person": "Dr. Thomas Pauls",
-   "party": "CDU/CSU",
-   "n": 1
-  },
-  {
-   "person": "Christoph Birghan",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Daniela Rump",
+   "person": "Weiterer Gegenruf der Abg. Dr. Franziska Kersten",
    "party": "SPD",
    "n": 1
   },
   {
-   "person": "Diana Herbstreuth",
+   "person": "Gegenruf des Abg. Heiko Hain",
    "party": "CDU/CSU",
    "n": 1
   },
   {
-   "person": "Dietmar Bartsch",
-   "party": "Linke",
-   "n": 1
-  },
-  {
-   "person": "Stefan Glaser",
-   "party": "CDU/CSU",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Wolfgang Dahler",
-   "party": "CDU/CSU",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Dr. Jan-Niclas Gesenhues",
-   "party": "Grüne",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Steffen Bilger",
-   "party": "CDU/CSU",
-   "n": 1
-  },
-  {
-   "person": "(Stephan Albani",
-   "party": "CDU/CSU",
-   "n": 1
-  },
-  {
-   "person": "(Stephan Brandner",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "(Sven Lehmann",
-   "party": "Grüne",
-   "n": 1
-  },
-  {
-   "person": "(Thomas Erndl",
-   "party": "CDU/CSU",
-   "n": 1
-  },
-  {
-   "person": "(Tobias Matthias Peterka",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Abg. Dr. Armin Grau",
-   "party": "Grüne",
-   "n": 1
-  },
-  {
-   "person": "(Adam Balten",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Abg. Michael Frieser",
-   "party": "CDU/CSU",
-   "n": 1
-  },
-  {
-   "person": "Abg. Johannes Schätzl",
+   "person": "Gegenruf des Abg. Hendrik Bollmann",
    "party": "SPD",
    "n": 1
   },
   {
-   "person": "Gegenruf des Abg. Felix Döring",
+   "person": "Gegenruf des Abg. Jakob Blankenburg",
    "party": "SPD",
    "n": 1
   },
   {
-   "person": "Marcus Bühl",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Marja-Liisa Völlers",
-   "party": "SPD",
-   "n": 1
-  },
-  {
-   "person": "Martin",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Dr. Martin Plum",
+   "person": "Gegenruf des Abg. Michael Frieser",
    "party": "CDU/CSU",
+   "n": 1
+  },
+  {
+   "person": "Jürgen Koegel",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Kassem Taher Saleh",
+   "party": "BÜNDNIS 90/DIE GÜNEN",
    "n": 1
   },
   {
@@ -7423,73 +7373,43 @@
    "n": 1
   },
   {
-   "person": "Gegenruf des Abg. Hendrik Bollmann",
-   "party": "SPD",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Jakob Blankenburg",
-   "party": "SPD",
-   "n": 1
-  },
-  {
    "person": "Gegenruf des Abg. Michael Brand",
    "party": "CDU/CSU",
    "n": 1
   },
   {
-   "person": "Gegenruf des Abg. Michael Frieser",
-   "party": "CDU/CSU",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Michael Thews",
-   "party": "SPD",
-   "n": 1
-  },
-  {
-   "person": "Jürgen Koegel",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Kassem Taher Saleh",
-   "party": "BÜNDNIS 90/DIE GÜNEN",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Dr. Daniel Zerbin",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Dr. Florian Dorn",
-   "party": "CDU/CSU",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Dr. Gottfried Curio",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Jörg Cezanne",
-   "party": "Linke",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Karl Bär",
+   "person": "Gegenruf des Abg. Felix Banaszak",
    "party": "Grüne",
    "n": 1
   },
   {
-   "person": "Gegenruf des Abg. Lorenz Gösta Beutin",
-   "party": "Linke",
+   "person": "Gegenruf des Abg. Felix Döring",
+   "party": "SPD",
    "n": 1
   },
   {
-   "person": "Gegenruf des Abg. Luigi Pantisano",
-   "party": "Linke",
+   "person": "Marcus Bühl",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Marja-Liisa Völlers",
+   "party": "SPD",
+   "n": 1
+  },
+  {
+   "person": "Martin",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Matthias Hauer",
+   "party": "CDU/CSU",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. Dr. Paul Schmidt",
+   "party": "AfD",
    "n": 1
   },
   {
@@ -7508,103 +7428,108 @@
    "n": 1
   },
   {
-   "person": "Ingo Hahn",
+   "person": "Gegenruf des Abg. Dr. Daniel Zerbin",
    "party": "AfD",
    "n": 1
   },
   {
-   "person": "Jan Dieren",
+   "person": "Gegenruf des Abg. Dr. Florian Dorn",
+   "party": "CDU/CSU",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. Dr. Gottfried Curio",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. Dr. Martin Plum",
+   "party": "CDU/CSU",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. Jörg Cezanne",
+   "party": "Linke",
+   "n": 1
+  },
+  {
+   "person": "Lutz Brinkmann",
+   "party": "CDU/CSU",
+   "n": 1
+  },
+  {
+   "person": "Michael Espendiller",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Michael Hose",
+   "party": "CDU/CSU",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. Daniel Baldy",
    "party": "SPD",
    "n": 1
   },
   {
-   "person": "Gegenruf des Abg. Steffen Janich",
+   "person": "Gegenruf des Abg. Sebastian Maack",
    "party": "AfD",
    "n": 1
   },
   {
-   "person": "Gegenruf des Abg. Steffen Kotré",
+   "person": "Gegenruf des Abg. Peter Boehringer",
    "party": "AfD",
    "n": 1
   },
   {
-   "person": "Gegenruf des Abg. Knut Abraham",
-   "party": "CDU/CSU",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Kurt Kleinschmidt",
+   "person": "Gegenruf des Abg. Rainer Galla",
    "party": "AfD",
    "n": 1
   },
   {
-   "person": "Gegenruf des Abg. Lamya Kaddor",
+   "person": "Gegenruf des Abg. Rainer Groß",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. Reinhard Mixl",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. René Bochmann",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. René Springer",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. Robin Wagener",
    "party": "Grüne",
    "n": 1
   },
   {
-   "person": "Gegenruf des Abg. Leon Eckert",
-   "party": "Grüne",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Thomas Fetsch",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Weiterer Gegenruf des Abg. Felix Schreiner",
+   "person": "Johannes Rothenberger",
    "party": "CDU/CSU",
    "n": 1
   },
   {
-   "person": "Weiterer Gegenruf des Abg. Frederik Bouffier",
-   "party": "CDU/CSU",
-   "n": 1
-  },
-  {
-   "person": "Weiterer Gegenruf des Abg. Kay Gottschalk",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Helmut Kleebank",
+   "person": "Gegenruf des Abg. Michael Thews",
    "party": "SPD",
    "n": 1
   },
   {
-   "person": "Gegenruf des Abg. Andreas Audretsch",
-   "party": "Grüne",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Andreas Paul",
+   "person": "Gegenruf des Abg. Olaf Hilmer",
    "party": "AfD",
    "n": 1
   },
   {
-   "person": "Gegenruf des Abg. Artur Auernhammer",
+   "person": "Gegenruf des Abg. Oliver Pöpsel",
    "party": "CDU/CSU",
-   "n": 1
-  },
-  {
-   "person": "Robert Teske",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf der Abg. Dr. Julia Verlinden",
-   "party": "Grüne",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf der Abg. Dr. Katja Strauss-Köster",
-   "party": "CDU/CSU",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Bernd Rützel",
-   "party": "SPD",
    "n": 1
   },
   {
@@ -7643,98 +7568,48 @@
    "n": 1
   },
   {
-   "person": "Gegenruf des Abg. Reinhard Mixl",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. René Bochmann",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. René Springer",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Robin Wagener",
-   "party": "Grüne",
-   "n": 1
-  },
-  {
-   "person": "Johannes Rothenberger",
+   "person": "Gegenruf des Abg. Johannes Volkmann",
    "party": "CDU/CSU",
    "n": 1
   },
   {
-   "person": "Gegenruf des Abg. Olaf Hilmer",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Weiterer Gegenruf der Abg. Dr. Anja Reinalter",
+   "person": "Gegenruf des Abg. Johannes Wagner",
    "party": "Grüne",
    "n": 1
   },
   {
-   "person": "Weiterer Gegenruf der Abg. Dr. Carolin Wagner",
+   "person": "Gegenruf des Abg. Florian Oßner",
+   "party": "CDU/CSU",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. Gerold Otten",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. Günter Baumgartner",
+   "party": "CDU/CSU",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. Dr. Alaa Alhamwi",
+   "party": "Grüne",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. Dr. Alexander Gauland",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Micha Fehre",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. Bernd Rützel",
    "party": "SPD",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Sebastian Maack",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Peter Boehringer",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Rainer Galla",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Rainer Groß",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Dr. Paul Schmidt",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Tobias Matthias Peterka",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Ulrich von Zons",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Uwe Schulz",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Vinzenz Glaser",
-   "party": "Linke",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Thomas Dietz",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Felix Banaszak",
-   "party": "Grüne",
    "n": 1
   },
   {
@@ -7758,7 +7633,12 @@
    "n": 1
   },
   {
-   "person": "Matthias Hauer",
+   "person": "Gegenruf des Abg. Christian Zaum",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. Christoph Frauenpreiß",
    "party": "CDU/CSU",
    "n": 1
   },
@@ -7768,23 +7648,18 @@
    "n": 1
   },
   {
-   "person": "Gegenruf des Abg. Christoph Frauenpreiß",
-   "party": "CDU/CSU",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Daniel Baldy",
-   "party": "SPD",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Dr. Alaa Alhamwi",
+   "person": "Gegenruf des Abg. Andreas Audretsch",
    "party": "Grüne",
    "n": 1
   },
   {
-   "person": "Gegenruf des Abg. Dr. Alexander Gauland",
+   "person": "Gegenruf des Abg. Andreas Paul",
    "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. Artur Auernhammer",
+   "party": "CDU/CSU",
    "n": 1
   },
   {
@@ -7793,58 +7668,68 @@
    "n": 1
   },
   {
-   "person": "Lutz Brinkmann",
+   "person": "Gegenruf der Abg. Dr. Katja Strauss-Köster",
    "party": "CDU/CSU",
    "n": 1
   },
   {
-   "person": "Micha Fehre",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Michael Espendiller",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Michael Hose",
-   "party": "CDU/CSU",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Christian Zaum",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf der Abg. Christina Stumpp",
-   "party": "CDU/CSU",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf der Abg. Corinna Rüffer",
+   "person": "Gegenruf der Abg. Dr. Lena Gumnior",
    "party": "Grüne",
    "n": 1
   },
   {
-   "person": "Gegenruf der Abg. Daniela Ludwig",
+   "person": "Gegenruf der Abg. Dr. Nina Scheer",
+   "party": "SPD",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. Adis Ahmetovic",
+   "party": "SPD",
+   "n": 1
+  },
+  {
+   "person": "Patricia Lips",
    "party": "CDU/CSU",
    "n": 1
   },
   {
-   "person": "Gegenruf der Abg. Dr. Andrea Lübcke",
-   "party": "Grüne",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf der Abg. Katrin Fey",
+   "person": "Reichinnek",
    "party": "Linke",
    "n": 1
   },
   {
-   "person": "Gegenruf der Abg. Annika Klose",
+   "person": "Reinhard Brandl",
+   "party": "CDU/CSU",
+   "n": 1
+  },
+  {
+   "person": "Rita Schwarzelühr-Sutter",
    "party": "SPD",
+   "n": 1
+  },
+  {
+   "person": "Robert Teske",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf der Abg. Dr. Julia Verlinden",
+   "party": "Grüne",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf der Abg. Svenja Schulze",
+   "party": "SPD",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf der Abg. Svenja Stadler",
+   "party": "SPD",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf der Abg. Tijen Ataoğlu",
+   "party": "CDU/CSU",
    "n": 1
   },
   {
@@ -7854,6 +7739,16 @@
   },
   {
    "person": "Gegenruf der Beatrix von Storch",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf der Dr. Wiebke Esdar",
+   "party": "SPD",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. Adam Balten",
    "party": "AfD",
    "n": 1
   },
@@ -7878,21 +7773,6 @@
    "n": 1
   },
   {
-   "person": "Reichinnek",
-   "party": "Linke",
-   "n": 1
-  },
-  {
-   "person": "Reinhard Brandl",
-   "party": "CDU/CSU",
-   "n": 1
-  },
-  {
-   "person": "Rita Schwarzelühr-Sutter",
-   "party": "SPD",
-   "n": 1
-  },
-  {
    "person": "Gegenruf der Abg. Siemtje Möller",
    "party": "SPD",
    "n": 1
@@ -7903,53 +7783,223 @@
    "n": 1
   },
   {
-   "person": "Gegenruf der Abg. Svenja Schulze",
-   "party": "SPD",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf der Abg. Svenja Stadler",
-   "party": "SPD",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf der Abg. Tijen Ataoğlu",
-   "party": "CDU/CSU",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf der Abg. Dr. Lena Gumnior",
+   "person": "Gegenruf der Abg. Corinna Rüffer",
    "party": "Grüne",
    "n": 1
   },
   {
-   "person": "Gegenruf der Abg. Dr. Nina Scheer",
+   "person": "Gegenruf der Abg. Daniela Ludwig",
+   "party": "CDU/CSU",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf der Abg. Dr. Andrea Lübcke",
+   "party": "Grüne",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf der Abg. Dr. Franziska Kersten",
    "party": "SPD",
    "n": 1
   },
   {
-   "person": "Gegenruf der Dr. Wiebke Esdar",
+   "person": "Gegenruf der Abg. Dr. Hülya Düber",
+   "party": "CDU/CSU",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf der Abg. Annika Klose",
    "party": "SPD",
    "n": 1
   },
   {
-   "person": "Gegenruf des Abg. Adam Balten",
+   "person": "Gegenruf der Abg. Caren Lay",
+   "party": "Linke",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. Ulrich von Zons",
    "party": "AfD",
    "n": 1
   },
   {
-   "person": "Gegenruf des Abg. Adis Ahmetovic",
+   "person": "Gegenruf des Abg. Uwe Schulz",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. Vinzenz Glaser",
+   "party": "Linke",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. Wolfgang Dahler",
+   "party": "CDU/CSU",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. Thomas Dietz",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. Thomas Fetsch",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. Thomas Stephan",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Weiterer Gegenruf des Abg. Frederik Bouffier",
+   "party": "CDU/CSU",
+   "n": 1
+  },
+  {
+   "person": "Götz Frömming",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Helmut Kleebank",
    "party": "SPD",
    "n": 1
   },
   {
-   "person": "Patricia Lips",
+   "person": "Ingo Hahn",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. Steffen Janich",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. Steffen Kotré",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. Karl Bär",
+   "party": "Grüne",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. Knut Abraham",
    "party": "CDU/CSU",
    "n": 1
   },
   {
-   "person": "Benedikt Büdenbender",
+   "person": "Gegenruf des Abg. Kurt Kleinschmidt",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. Lamya Kaddor",
+   "party": "Grüne",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. Leon Eckert",
+   "party": "Grüne",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. Lorenz Gösta Beutin",
+   "party": "Linke",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. Luigi Pantisano",
+   "party": "Linke",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf der Abg. Caroline Bosbach",
    "party": "CDU/CSU",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf der Abg. Christina Stumpp",
+   "party": "CDU/CSU",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf der Abg. Jasmina Hostert",
+   "party": "SPD",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf der Abg. Julia Schneider",
+   "party": "Grüne",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf der Abg. Kathrin Gebel",
+   "party": "Linke",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf der Abg. Katrin Fey",
+   "party": "Linke",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf der Abg. Andrea Lindholz",
+   "party": "CDU/CSU",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf der Abg. Dr. Wiebke Esdar",
+   "party": "SPD",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf der Abg. Hedi Reichinnek",
+   "party": "Linke",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf der Abg. Ines Schwerdtner",
+   "party": "Linke",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf der Abg. Janina Böttger",
+   "party": "Linke",
+   "n": 1
+  },
+  {
+   "person": "Dr. Matthias Hiller",
+   "party": "CDU/CSU",
+   "n": 1
+  },
+  {
+   "person": "Dr. Michael Arndt",
+   "party": "Linke",
+   "n": 1
+  },
+  {
+   "person": "Dr. Bärbel Kofler",
+   "party": "SPD",
+   "n": 1
+  },
+  {
+   "person": "Coinna Rüffer",
+   "party": "Grüne",
+   "n": 1
+  },
+  {
+   "person": "Dr. Thomas Pauls",
+   "party": "CDU/CSU",
+   "n": 1
+  },
+  {
+   "person": "Dr. Irene Mihalic",
+   "party": "BÜNDNIS 90/DIE GRÜEN",
    "n": 1
   },
   {
@@ -7958,7 +8008,12 @@
    "n": 1
   },
   {
-   "person": "Sören Bartol",
+   "person": "Brandner",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Abg. Johannes Schätzl",
    "party": "SPD",
    "n": 1
   },
@@ -7983,63 +8038,8 @@
    "n": 1
   },
   {
-   "person": "Dr. Marlon Bröhr",
-   "party": "CDU/CSU",
-   "n": 1
-  },
-  {
-   "person": "Alexander Radwan",
-   "party": "CDU/CSU",
-   "n": 1
-  },
-  {
-   "person": "Angela Rudzka",
+   "person": "Christoph Birghan",
    "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Anne Janssen",
-   "party": "CDU/CSU",
-   "n": 1
-  },
-  {
-   "person": "Theodor Hemmelgarn",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Weiterer Gegenruf der Abg. Sylvia Rietenberg",
-   "party": "Grüne",
-   "n": 1
-  },
-  {
-   "person": "Weiterer Zuruf des Abg. Dr. Till Steffen",
-   "party": "Grüne",
-   "n": 1
-  },
-  {
-   "person": "Tino Sorge",
-   "party": "CDU/CSU",
-   "n": 1
-  },
-  {
-   "person": "Türk-Nachbaur",
-   "party": "SPD",
-   "n": 1
-  },
-  {
-   "person": "Ulrich Lange",
-   "party": "CDU/CSU",
-   "n": 1
-  },
-  {
-   "person": "Abg. Rasha Nasr",
-   "party": "SPD",
-   "n": 1
-  },
-  {
-   "person": "Coinna Rüffer",
-   "party": "Grüne",
    "n": 1
   },
   {
@@ -8048,117 +8048,87 @@
    "n": 1
   },
   {
-   "person": "Weiterer Gegenruf des Abg. Martin Rabanus",
+   "person": "Daniela Rump",
    "party": "SPD",
    "n": 1
   },
   {
-   "person": "Abg. Markus Frohnmaier",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Johannes Volkmann",
+   "person": "Diana Herbstreuth",
    "party": "CDU/CSU",
    "n": 1
   },
   {
-   "person": "Gegenruf des Abg. Johannes Wagner",
+   "person": "Dietmar Bartsch",
+   "party": "Linke",
+   "n": 1
+  },
+  {
+   "person": "Stefan Glaser",
+   "party": "CDU/CSU",
+   "n": 1
+  },
+  {
+   "person": "Sören Bartol",
+   "party": "SPD",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Dr. Jan-Niclas Gesenhues",
    "party": "Grüne",
    "n": 1
   },
   {
-   "person": "Gegenruf des Abg. Gerold Otten",
+   "person": "Gegenruf des Steffen Bilger",
+   "party": "CDU/CSU",
+   "n": 1
+  },
+  {
+   "person": "Georg Günther",
+   "party": "CDU/CSU",
+   "n": 1
+  },
+  {
+   "person": "Gerrit Huy",
    "party": "AfD",
    "n": 1
   },
   {
-   "person": "Gegenruf des Abg. Günter Baumgartner",
-   "party": "CDU/CSU",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Heiko Hain",
-   "party": "CDU/CSU",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf des Abg. Oliver Pöpsel",
-   "party": "CDU/CSU",
-   "n": 1
-  },
-  {
-   "person": "Dr. Matthias Hiller",
-   "party": "CDU/CSU",
-   "n": 1
-  },
-  {
-   "person": "Dr. Michael Arndt",
-   "party": "Linke",
-   "n": 1
-  },
-  {
-   "person": "Dr. Bärbel Kofler",
+   "person": "Jan Dieren",
    "party": "SPD",
    "n": 1
   },
   {
-   "person": "Dr. Stefan Korbach",
+   "person": "Janosch Dahmen",
+   "party": "Grüne",
+   "n": 1
+  },
+  {
+   "person": "Gegenruf des Abg. Thorsten Frei",
    "party": "CDU/CSU",
    "n": 1
   },
   {
-   "person": "Bastian Treuheit",
+   "person": "Gegenruf des Abg. Tobias Matthias Peterka",
    "party": "AfD",
    "n": 1
   },
   {
-   "person": "Gegenruf der Abg. Kathrin Gebel",
-   "party": "Linke",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf der Abg. Kathrin Michel",
+   "person": "Dr. Karl Lauterbach",
    "party": "SPD",
    "n": 1
   },
   {
-   "person": "Gegenruf der Abg. Dr. Wiebke Esdar",
-   "party": "SPD",
+   "person": "Dr. Kirsten Kappert-Gother",
+   "party": "Grüne",
    "n": 1
   },
   {
-   "person": "Gegenruf der Abg. Hedi Reichinnek",
-   "party": "Linke",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf der Abg. Ines Schwerdtner",
-   "party": "Linke",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf der Abg. Caren Lay",
-   "party": "Linke",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf der Abg. Caroline Bosbach",
+   "person": "Dr. Marlon Bröhr",
    "party": "CDU/CSU",
    "n": 1
   },
   {
-   "person": "Gegenruf der Abg. Janina Böttger",
-   "party": "Linke",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf der Abg. Jasmina Hostert",
-   "party": "SPD",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf der Abg. Julia Schneider",
+   "person": "Schmidt",
    "party": "Grüne",
    "n": 1
   },
@@ -8173,12 +8143,7 @@
    "n": 1
   },
   {
-   "person": "Gegenruf der Abg. Dr. Franziska Kersten",
-   "party": "SPD",
-   "n": 1
-  },
-  {
-   "person": "Gegenruf der Abg. Dr. Hülya Düber",
+   "person": "Dr. Stefan Korbach",
    "party": "CDU/CSU",
    "n": 1
   },
@@ -8198,87 +8163,12 @@
    "n": 1
   },
   {
-   "person": "Brandner",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Dr. Irene Mihalic",
-   "party": "BÜNDNIS 90/DIE GRÜEN",
-   "n": 1
-  },
-  {
-   "person": "(Dr. Alice Weidel",
-   "party": "AfD",
-   "n": 1
-  },
-  {
    "person": "Friedrich Merz",
    "party": "CDU/CSU",
    "n": 1
   },
   {
-   "person": "Weiterer Gegenruf der Abg. Britta Haßelmann",
-   "party": "Grüne",
-   "n": 1
-  },
-  {
-   "person": "Weiterer Gegenruf der Abg. Clara Bünger",
-   "party": "Linke",
-   "n": 1
-  },
-  {
-   "person": "Weiterer Gegenruf der Abg. Claudia Moll",
-   "party": "SPD",
-   "n": 1
-  },
-  {
-   "person": "Weiterer Gegenruf der Abg. Claudia Roth",
-   "party": "Grüne",
-   "n": 1
-  },
-  {
-   "person": "Weiterer Gegenruf der Abg. Derya Türk-Nachbaur",
-   "party": "SPD",
-   "n": 1
-  },
-  {
-   "person": "Weiterer Gegenruf des Abg. Mahmut Özdemir",
-   "party": "SPD",
-   "n": 1
-  },
-  {
-   "person": "Weiterer Gegenruf des Abg. Marc Bernhard",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Weiterer Gegenruf des Abg. Marcel Queckemeyer",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Weiterer Gegenruf der Abg. Dr. Franziska Kersten",
-   "party": "SPD",
-   "n": 1
-  },
-  {
-   "person": "Weiterer Gegenruf der Abg. Dr. Irene Mihalic",
-   "party": "Grüne",
-   "n": 1
-  },
-  {
-   "person": "Weiterer Gegenruf der Abg. Kathrin Gebel",
-   "party": "Linke",
-   "n": 1
-  },
-  {
-   "person": "Weiterer Gegenruf der Abg. Sara Nanni",
-   "party": "Grüne",
-   "n": 1
-  },
-  {
-   "person": "Weiterer Gegenruf der Abg. Simone Borchardt",
+   "person": "Gegenruf Dr. Anja Weisgerber",
    "party": "CDU/CSU",
    "n": 1
   },
@@ -8318,8 +8208,128 @@
    "n": 1
   },
   {
+   "person": "(Schahina Gambir",
+   "party": "Grüne",
+   "n": 1
+  },
+  {
+   "person": "Weiterer Gegenruf des Abg. Mahmut Özdemir",
+   "party": "SPD",
+   "n": 1
+  },
+  {
+   "person": "Weiterer Gegenruf des Abg. Marc Bernhard",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Weiterer Gegenruf des Abg. Marcel Queckemeyer",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Weiterer Gegenruf der Abg. Dr. Irene Mihalic",
+   "party": "Grüne",
+   "n": 1
+  },
+  {
+   "person": "Weiterer Gegenruf der Abg. Kathrin Gebel",
+   "party": "Linke",
+   "n": 1
+  },
+  {
+   "person": "Weiterer Gegenruf der Abg. Sara Nanni",
+   "party": "Grüne",
+   "n": 1
+  },
+  {
+   "person": "Weiterer Gegenruf der Abg. Simone Borchardt",
+   "party": "CDU/CSU",
+   "n": 1
+  },
+  {
+   "person": "Weiterer Gegenruf der Abg. Sylvia Rietenberg",
+   "party": "Grüne",
+   "n": 1
+  },
+  {
+   "person": "Abg. Dr. Rainer Rothfuß",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "(Dr. Alice Weidel",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Weiterer Gegenruf der Abg. Britta Haßelmann",
+   "party": "Grüne",
+   "n": 1
+  },
+  {
+   "person": "Weiterer Gegenruf der Abg. Clara Bünger",
+   "party": "Linke",
+   "n": 1
+  },
+  {
+   "person": "Weiterer Gegenruf der Abg. Claudia Moll",
+   "party": "SPD",
+   "n": 1
+  },
+  {
+   "person": "Weiterer Gegenruf der Abg. Claudia Roth",
+   "party": "Grüne",
+   "n": 1
+  },
+  {
+   "person": "Weiterer Gegenruf der Abg. Derya Türk-Nachbaur",
+   "party": "SPD",
+   "n": 1
+  },
+  {
+   "person": "Weiterer Gegenruf der Abg. Dr. Alice Weidel",
+   "party": "AfD",
+   "n": 1
+  },
+  {
    "person": "(Stefan Schmidt",
    "party": "Grüne",
+   "n": 1
+  },
+  {
+   "person": "(Stephan Albani",
+   "party": "CDU/CSU",
+   "n": 1
+  },
+  {
+   "person": "(Stephan Brandner",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "(Sven Lehmann",
+   "party": "Grüne",
+   "n": 1
+  },
+  {
+   "person": "(Thomas Erndl",
+   "party": "CDU/CSU",
+   "n": 1
+  },
+  {
+   "person": "(Tobias Matthias Peterka",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Abg. Dr. Armin Grau",
+   "party": "Grüne",
+   "n": 1
+  },
+  {
+   "person": "(Adam Balten",
+   "party": "AfD",
    "n": 1
   }
  ]
