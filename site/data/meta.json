@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T22:14:25Z",
+ "generated_at": "2026-12-11T23:05:47Z",
  "wahlperioden": [
   {
    "wp": 19,
@@ -19,11 +19,11 @@
   },
   {
    "wp": 21,
-   "sitzungen": 114,
-   "reden": 15279,
-   "ereignisse": 180460,
+   "sitzungen": 115,
+   "reden": 15437,
+   "ereignisse": 183102,
    "von": "2025-03-25",
-   "bis": "2026-12-09"
+   "bis": "2026-12-10"
   }
  ]
 }

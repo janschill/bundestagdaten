@@ -1,5 +1,5 @@
 {
- "gesamt": 48027,
+ "gesamt": 48830,
  "jahre": [
   2025,
   2026
@@ -7,213 +7,213 @@
  "haeufig": [
   {
    "quote": "Ja!",
-   "n": 487
+   "n": 490
   },
   {
    "quote": "Genau!",
-   "n": 472
+   "n": 477
   },
   {
    "quote": "So ist es!",
-   "n": 424
+   "n": 428
   },
   {
    "quote": "Hört! Hört!",
-   "n": 305
+   "n": 307
   },
   {
    "quote": "Richtig!",
-   "n": 260
+   "n": 268
   },
   {
    "quote": "Nein!",
-   "n": 183
+   "n": 185
   },
   {
    "quote": "Sehr gut!",
-   "n": 157
+   "n": 163
   },
   {
    "quote": "Aha!",
-   "n": 149
+   "n": 151
   },
   {
    "quote": "Sehr richtig!",
-   "n": 139
+   "n": 141
   },
   {
    "quote": "Doch!",
-   "n": 131
+   "n": 133
   },
   {
    "quote": "Was?",
-   "n": 112
+   "n": 115
   },
   {
    "quote": "Quatsch!",
-   "n": 112
+   "n": 115
   }
  ],
  "zuletzt": [
   {
-   "quote": "Eine infame Unterstellung!",
-   "person": "Robin Jünger",
-   "party": "AfD",
-   "to_speaker": "Konrad Körner",
-   "to_party": "CDU/CSU",
-   "date": "2026-12-09"
-  },
-  {
-   "quote": "Da gibt es ja auch große Unterschiede!",
-   "person": "Janine Wissler",
-   "party": "Linke",
-   "to_speaker": "Friedrich Merz",
-   "to_party": "Bundeskanzler",
-   "date": "2026-12-09"
-  },
-  {
-   "quote": "Und die Entscheidung der Merkel-Regierung?",
-   "person": "Stephan Brandner",
-   "party": "AfD",
-   "to_speaker": "Friedrich Merz",
-   "to_party": "Bundeskanzler",
-   "date": "2026-12-09"
-  },
-  {
-   "quote": "Und die Gasspeicherbestände?",
-   "person": "Stephan Brandner",
-   "party": "AfD",
-   "to_speaker": "Friedrich Merz",
-   "to_party": "Bundeskanzler",
-   "date": "2026-12-09"
-  },
-  {
-   "quote": "Sagen Sie was zu Sachsen-Anhalt!",
-   "person": "Stephan Brandner",
-   "party": "AfD",
-   "to_speaker": "Julia Verlinden",
-   "to_party": "Grüne",
-   "date": "2026-12-09"
-  },
-  {
-   "quote": "Das ist wirklich unfassbar! 450 000 Stellen! Das ist wirklich unfassbar, Herr Merz! Viele Grüße an die fossile Lobby, an Shell und ExxonMobil! Die bedanken sich noch immer für den Tankrabatt!",
-   "person": "Katharina Dröge",
-   "party": "Grüne",
-   "to_speaker": "Friedrich Merz",
-   "to_party": "Bundeskanzler",
-   "date": "2026-12-09"
-  },
-  {
-   "quote": "Ja, wenn es um eine solche Dimension von 450 000 Arbeitsplätzen geht!",
-   "person": "Britta Haßelmann",
-   "party": "Grüne",
-   "to_speaker": "Friedrich Merz",
-   "to_party": "Bundeskanzler",
-   "date": "2026-12-09"
-  },
-  {
-   "quote": "Sie haben sich völlig davon verabschiedet, Wirtschaftspartei zu sein!",
-   "person": "Katharina Dröge",
-   "party": "Grüne",
-   "to_speaker": "Friedrich Merz",
-   "to_party": "Bundeskanzler",
-   "date": "2026-12-09"
-  },
-  {
-   "quote": "Uns auch!",
-   "person": "Stephan Brandner",
-   "party": "AfD",
-   "to_speaker": "Friedrich Merz",
-   "to_party": "Bundeskanzler",
-   "date": "2026-12-09"
-  },
-  {
-   "quote": "Hört! Hört!",
-   "person": "Dr. Fabian Fahl",
-   "party": "Linke",
-   "to_speaker": "Friedrich Merz",
-   "to_party": "Bundeskanzler",
-   "date": "2026-12-09"
-  },
-  {
-   "quote": "Ihr habt es doch abgelehnt!",
-   "person": "Dr. Fabian Fahl",
-   "party": "Linke",
-   "to_speaker": "Friedrich Merz",
-   "to_party": "Bundeskanzler",
-   "date": "2026-12-09"
-  },
-  {
-   "quote": "Ist doch überhaupt nicht!",
-   "person": "Stephan Brandner",
-   "party": "AfD",
-   "to_speaker": "Britta Haßelmann",
-   "to_party": "Grüne",
-   "date": "2026-12-09"
-  },
-  {
-   "quote": "Das fordern wir schon lange!",
-   "person": "Stephan Brandner",
-   "party": "AfD",
-   "to_speaker": "Janine Wissler",
+   "quote": "Linksradikaler Antisemitismus: Da muss man auch laut sein!",
+   "person": "Dr. Christoph Ploß",
+   "party": "CDU/CSU",
+   "to_speaker": "Vinzenz Glaser",
    "to_party": "Linke",
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   {
-   "quote": "Und in Ihrer Fraktion haben Sie nichts zu sagen?",
-   "person": "Janine Wissler",
+   "quote": "Es gibt keine Frage!",
+   "person": "Tijen Ataoğlu",
+   "party": "CDU/CSU",
+   "to_speaker": "Siegfried Walch",
+   "to_party": "CDU/CSU",
+   "date": "2026-12-10"
+  },
+  {
+   "quote": "Das steht Ihnen nicht zu!",
+   "person": "Detlef Seif",
+   "party": "CDU/CSU",
+   "to_speaker": "Siegfried Walch",
+   "to_party": "CDU/CSU",
+   "date": "2026-12-10"
+  },
+  {
+   "quote": "Das umfasst nicht Ihre Aufgaben!",
+   "person": "Tijen Ataoğlu",
+   "party": "CDU/CSU",
+   "to_speaker": "Siegfried Walch",
+   "to_party": "CDU/CSU",
+   "date": "2026-12-10"
+  },
+  {
+   "quote": "Das ist nicht Ihre Aufgabe!",
+   "person": "Detlef Seif",
+   "party": "CDU/CSU",
+   "to_speaker": "Siegfried Walch",
+   "to_party": "CDU/CSU",
+   "date": "2026-12-10"
+  },
+  {
+   "quote": "Oh, oh, oh!",
+   "person": "Tijen Ataoğlu",
+   "party": "CDU/CSU",
+   "to_speaker": "Siegfried Walch",
+   "to_party": "CDU/CSU",
+   "date": "2026-12-10"
+  },
+  {
+   "quote": "Ui, Herr Präsident!",
+   "person": "Tijen Ataoğlu",
+   "party": "CDU/CSU",
+   "to_speaker": "Siegfried Walch",
+   "to_party": "CDU/CSU",
+   "date": "2026-12-10"
+  },
+  {
+   "quote": "Na, na, na!",
+   "person": "Armin Laschet",
+   "party": "CDU/CSU",
+   "to_speaker": "Siegfried Walch",
+   "to_party": "CDU/CSU",
+   "date": "2026-12-10"
+  },
+  {
+   "quote": "Das war peinlich!",
+   "person": "Stephan Brandner",
+   "party": "AfD",
+   "to_speaker": "Siegfried Walch",
+   "to_party": "CDU/CSU",
+   "date": "2026-12-10"
+  },
+  {
+   "quote": "Weiß Mario Voigt das auch?",
+   "person": "Stephan Brandner",
+   "party": "AfD",
+   "to_speaker": "Siegfried Walch",
+   "to_party": "CDU/CSU",
+   "date": "2026-12-10"
+  },
+  {
+   "quote": "In Thüringen auch?",
+   "person": "Stephan Brandner",
+   "party": "AfD",
+   "to_speaker": "Siegfried Walch",
+   "to_party": "CDU/CSU",
+   "date": "2026-12-10"
+  },
+  {
+   "quote": "Ich höre Ihnen doch zu!",
+   "person": "Lorenz Gösta Beutin",
    "party": "Linke",
-   "to_speaker": "Friedrich Merz",
-   "to_party": "Bundeskanzler",
-   "date": "2026-12-09"
+   "to_speaker": "Siegfried Walch",
+   "to_party": "CDU/CSU",
+   "date": "2026-12-10"
   },
   {
-   "quote": "Ja, und der Niedergang wird sich auch fortsetzen!",
-   "person": "Tino Chrupalla",
+   "quote": "Was?",
+   "person": "Tijen Ataoğlu",
+   "party": "CDU/CSU",
+   "to_speaker": "Siegfried Walch",
+   "to_party": "CDU/CSU",
+   "date": "2026-12-10"
+  },
+  {
+   "quote": "Wahnsinn!",
+   "person": "Dr. Bernd Baumann",
    "party": "AfD",
-   "to_speaker": "Friedrich Merz",
-   "to_party": "Bundeskanzler",
-   "date": "2026-12-09"
+   "to_speaker": "Adam Balten",
+   "to_party": "AfD",
+   "date": "2026-12-10"
   },
   {
-   "quote": "Ja!",
-   "person": "Dr. Julia Verlinden",
-   "party": "Grüne",
-   "to_speaker": "Katharina Dröge",
-   "to_party": "Grüne",
-   "date": "2026-12-09"
-  },
-  {
-   "quote": "Der war doch da!",
-   "person": "Dr. Rainer Kraft",
+   "quote": "Trennen Sie sich von Merz und Merkel!",
+   "person": "Lars Haise",
    "party": "AfD",
-   "to_speaker": "Katharina Dröge",
-   "to_party": "Grüne",
-   "date": "2026-12-09"
+   "to_speaker": "Siegfried Walch",
+   "to_party": "CDU/CSU",
+   "date": "2026-12-10"
   },
   {
-   "quote": "Der stand doch 5 Meter weiter, eine Stunde lang!",
+   "quote": "Frauenfeindlich sind Sie!",
+   "person": "Clara Bünger",
+   "party": "Linke",
+   "to_speaker": "Siegfried Walch",
+   "to_party": "CDU/CSU",
+   "date": "2026-12-10"
+  },
+  {
+   "quote": "Was hat das mit dem Thema zu tun?",
+   "person": "Ferat Koçak",
+   "party": "Linke",
+   "to_speaker": "Siegfried Walch",
+   "to_party": "CDU/CSU",
+   "date": "2026-12-10"
+  },
+  {
+   "quote": "Die Antwort ist: Gar nicht!",
    "person": "Stephan Brandner",
    "party": "AfD",
-   "to_speaker": "Katharina Dröge",
-   "to_party": "Grüne",
-   "date": "2026-12-09"
+   "to_speaker": "Siegfried Walch",
+   "to_party": "CDU/CSU",
+   "date": "2026-12-10"
   },
   {
-   "quote": "Nix! Dafür ist er gar nicht zuständig!",
-   "person": "Stephan Brandner",
-   "party": "AfD",
-   "to_speaker": "Katharina Dröge",
-   "to_party": "Grüne",
-   "date": "2026-12-09"
+   "quote": "Frauenfeindlich! Sie sind ein Frauenfeind!",
+   "person": "Clara Bünger",
+   "party": "Linke",
+   "to_speaker": "Siegfried Walch",
+   "to_party": "CDU/CSU",
+   "date": "2026-12-10"
   },
   {
-   "quote": "Dass Kinder endlich wieder auf der Straße spielen können!",
-   "person": "Stephan Brandner",
-   "party": "AfD",
-   "to_speaker": "Katharina Dröge",
-   "to_party": "Grüne",
-   "date": "2026-12-09"
+   "quote": "Frauenfeindlich!",
+   "person": "Carmen Wegge",
+   "party": "SPD",
+   "to_speaker": "Siegfried Walch",
+   "to_party": "CDU/CSU",
+   "date": "2026-12-10"
   }
  ]
 }
