@@ -1,6 +1,6 @@
 import pytest
 
-from btd.regierungen import BUNDESTAG, Regierung, regierungsfraktionen, regierungsphasen
+from btd.regierungen import BUNDESTAG, Regierung, regierung_am, regierungsfraktionen, regierungsphasen
 
 TIMELINE = (
     Regierung("2016-04-25", ("CDU", "SPD", "Grüne"), "A"),
@@ -30,9 +30,32 @@ def test_regierungsphasen(von: str, bis: str, expected: list[tuple[str, str, str
 
 def test_regierungsfraktionen_takes_the_longest_cabinet() -> None:
     phasen = regierungsphasen(BUNDESTAG, "2021-10-26", "2025-03-24")
-    assert [p["name"] for p in phasen] == ["Merkel IV", "Scholz", "Scholz (Minderheit)"]
+    assert [p["name"] for p in phasen] == ["Merkel IV (geschäftsführend)", "Scholz", "Scholz (Minderheit)"]
     assert regierungsfraktionen(phasen) == ["SPD", "Grüne", "FDP"]
+
+
+def test_regierungsfraktionen_skips_caretaker_phases() -> None:
+    timeline = (
+        Regierung("2021-09-16", ("CDU", "SPD", "FDP"), "B"),
+        Regierung("2026-10-06", ("CDU", "SPD", "FDP"), "B (geschäftsführend)", geschaeftsfuehrend=True),
+        Regierung("2026-12-08", ("AfD",), "C (Minderheit)"),
+    )
+    # 63 caretaker days against 3 of the new cabinet: the new one still governs
+    phasen = regierungsphasen(timeline, "2026-10-06", "2026-12-10")
+    assert [p["name"] for p in phasen] == ["B (geschäftsführend)", "C (Minderheit)"]
+    assert regierungsfraktionen(phasen) == ["AfD"]
+    # nothing but caretaker government: no governing fraktionen to mark
+    assert regierungsfraktionen(regierungsphasen(timeline, "2026-10-06", "2026-11-19")) == []
 
 
 def test_regierungsfraktionen_empty() -> None:
     assert regierungsfraktionen([]) == []
+
+
+@pytest.mark.parametrize(
+    ("tag", "name"),
+    [("2016-05-01", "A"), ("2021-09-15", "A"), ("2021-09-16", "B"), ("2030-01-01", "C"), ("2010-01-01", None)],
+)
+def test_regierung_am(tag: str, name: str | None) -> None:
+    regierung = regierung_am(TIMELINE, tag)
+    assert (regierung.name if regierung else None) == name

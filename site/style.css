@@ -88,8 +88,41 @@ h1 {
 }
 .wp-switch label:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: -2px; }
 
-.wp-row { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
-.wp-row a { font-size: 0.88rem; margin-top: 1.75rem; }
+/* home page: one card per Wahlperiode page, the whole card is the link */
+
+.wp-cards {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+}
+.wp-card {
+  position: relative; display: flex; flex-direction: column; gap: 0.6rem;
+  border: 1px solid var(--hairline); border-radius: 8px; padding: 1.1rem 1.2rem 1rem;
+  background: var(--surface); transition: border-color 0.15s, box-shadow 0.15s;
+}
+.wp-card:hover, .wp-card:focus-within { border-color: var(--accent); box-shadow: 0 2px 10px rgb(27 26 23 / 0.06); }
+.wp-card h3 { margin: 0; font-size: 1.2rem; letter-spacing: -0.01em; }
+.wp-card h3 a { color: var(--ink); text-decoration: none; }
+.wp-card h3 a::after { content: ""; position: absolute; inset: 0; border-radius: 8px; }
+.wp-card h3 a:focus-visible { outline: none; }
+.wp-card:has(h3 a:focus-visible) { outline: 2px solid var(--accent); outline-offset: 2px; }
+.wp-card p { margin: 0; }
+.wp-card-zeit { font-size: 0.85rem; color: var(--muted); margin-top: -0.35rem !important; }
+.wp-card-regierung { flex: 1; list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.2rem; font-size: 0.85rem; }
+.wp-card-regierung li { display: flex; gap: 0.6rem; flex-wrap: wrap; align-items: baseline; }
+.wp-card .regierung-parteien { display: inline-flex; gap: 0.5rem; font-weight: 600; }
+.wp-card .chip { display: inline-flex; align-items: center; gap: 0.3rem; }
+.wp-card .swatch { width: 0.6rem; height: 0.6rem; border-radius: 50%; display: inline-block; }
+.wp-card .regierung-zeit { color: var(--muted); }
+.wp-card-zahlen { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; margin: 0.3rem 0 0; padding-top: 0.7rem; border-top: 1px solid var(--hairline); }
+.wp-card-zahlen div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
+.wp-card-zahlen dd { margin: 0; font-size: 1.25rem; font-weight: 650; font-variant-numeric: tabular-nums; }
+.wp-card-zahlen dt { font-size: 0.72rem; line-height: 1.3; color: var(--muted); }
+.wp-card-fuss { font-size: 0.82rem; color: var(--ink2); }
+.wp-card-cta { font-size: 0.88rem; font-weight: 600; color: var(--accent); }
+.wp-card-land { background: var(--panel); }
+.wp-card-land-namen { flex: 1; font-weight: 600; }
+
+.detail-links { font-size: 0.82rem; color: var(--muted); margin: 0.6rem 0 0; }
 
 /* sortable tables (drill-down pages) */
 

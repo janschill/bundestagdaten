@@ -16,7 +16,47 @@
     "FDP",
     "Grüne",
     "Linke"
-   ]
+   ],
+   "regierung": [
+    {
+     "von": "2021-07-06",
+     "bis": "2021-09-15",
+     "parteien": [
+      "CDU",
+      "SPD",
+      "Grüne"
+     ],
+     "name": "Haseloff II (geschäftsführend)",
+     "geschaeftsfuehrend": true
+    },
+    {
+     "von": "2021-09-16",
+     "bis": "2026-01-27",
+     "parteien": [
+      "CDU",
+      "SPD",
+      "FDP"
+     ],
+     "name": "Haseloff III",
+     "geschaeftsfuehrend": false
+    },
+    {
+     "von": "2026-01-28",
+     "bis": "2026-06-26",
+     "parteien": [
+      "CDU",
+      "SPD",
+      "FDP"
+     ],
+     "name": "Schulze",
+     "geschaeftsfuehrend": false
+    }
+   ],
+   "kennzahlen": {
+    "beifall_je_1000": 3.1,
+    "zurufe_je_1000": 4.1,
+    "beifall_fremd_anteil": 0.217
+   }
   },
   {
    "wp": 9,
@@ -32,7 +72,35 @@
     "Grüne",
     "Linke",
     "BSW"
-   ]
+   ],
+   "regierung": [
+    {
+     "von": "2026-10-06",
+     "bis": "2026-12-07",
+     "parteien": [
+      "CDU",
+      "SPD",
+      "FDP"
+     ],
+     "name": "Schulze (geschäftsführend)",
+     "geschaeftsfuehrend": true
+    },
+    {
+     "von": "2026-12-08",
+     "bis": "2026-12-13",
+     "parteien": [
+      "AfD"
+     ],
+     "name": "Siegmund (Minderheit)",
+     "geschaeftsfuehrend": false,
+     "laufend": true
+    }
+   ],
+   "kennzahlen": {
+    "beifall_je_1000": 4.3,
+    "zurufe_je_1000": 4.4,
+    "beifall_fremd_anteil": 0.312
+   }
   }
  ]
 }

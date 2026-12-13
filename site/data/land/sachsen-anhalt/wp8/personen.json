@@ -817,13 +817,13 @@
    "n": 514
   },
   {
-   "person": "Ulrich Thomas",
-   "party": "CDU",
+   "person": "Daniel Roi",
+   "party": "AfD",
    "n": 509
   },
   {
-   "person": "Daniel Roi",
-   "party": "AfD",
+   "person": "Ulrich Thomas",
+   "party": "CDU",
    "n": 509
   },
   {
@@ -1037,13 +1037,13 @@
    "n": 53
   },
   {
-   "person": "Nicole Anger",
-   "party": "Linke",
+   "person": "Eva Feußner",
+   "party": "CDU",
    "n": 44
   },
   {
-   "person": "Eva Feußner",
-   "party": "CDU",
+   "person": "Nicole Anger",
+   "party": "Linke",
    "n": 44
   },
   {
@@ -1052,13 +1052,13 @@
    "n": 39
   },
   {
-   "person": "Katrin Gensecke",
-   "party": "SPD",
+   "person": "Detlef Gürth",
+   "party": "CDU",
    "n": 37
   },
   {
-   "person": "Detlef Gürth",
-   "party": "CDU",
+   "person": "Katrin Gensecke",
+   "party": "SPD",
    "n": 37
   },
   {
@@ -1127,13 +1127,13 @@
    "n": 20
   },
   {
-   "person": "Hagen Kohl",
-   "party": "AfD",
+   "person": "Dr. Gunnar Schellenberger",
+   "party": "CDU",
    "n": 20
   },
   {
-   "person": "Dr. Gunnar Schellenberger",
-   "party": "CDU",
+   "person": "Hagen Kohl",
+   "party": "AfD",
    "n": 20
   },
   {
@@ -1167,22 +1167,22 @@
    "n": 14
   },
   {
-   "person": "Margret Wendt",
-   "party": "AfD",
-   "n": 11
-  },
-  {
    "person": "Andreas Henke",
    "party": "Linke",
    "n": 11
   },
   {
-   "person": "Xenia Sabrina Kühn",
+   "person": "Carsten Borchert",
    "party": "CDU",
    "n": 11
   },
   {
-   "person": "Carsten Borchert",
+   "person": "Margret Wendt",
+   "party": "AfD",
+   "n": 11
+  },
+  {
+   "person": "Xenia Sabrina Kühn",
    "party": "CDU",
    "n": 11
   },
@@ -1197,13 +1197,13 @@
    "n": 10
   },
   {
-   "person": "Ministerpräsident Dr. Reiner Haseloff",
-   "party": "Regierung",
+   "person": "Johannes Hauser",
+   "party": "FDP",
    "n": 9
   },
   {
-   "person": "Johannes Hauser",
-   "party": "FDP",
+   "person": "Ministerpräsident Dr. Reiner Haseloff",
+   "party": "Regierung",
    "n": 9
   },
   {
@@ -1237,8 +1237,8 @@
    "n": 5
   },
   {
-   "person": "Xenia Sabrina Schüßler",
-   "party": "CDU",
+   "person": "Christian Mertens",
+   "party": "AfD",
    "n": 4
   },
   {
@@ -1252,23 +1252,13 @@
    "n": 4
   },
   {
-   "person": "Christian Mertens",
-   "party": "AfD",
+   "person": "Xenia Sabrina Schüßler",
+   "party": "CDU",
    "n": 4
   },
   {
-   "person": "Jan Moldenhauer",
-   "party": "AfD",
-   "n": 3
-  },
-  {
-   "person": "Minister Rainer Robra",
-   "party": "Regierung",
-   "n": 3
-  },
-  {
-   "person": "Maximilian Gludau",
-   "party": "FDP",
+   "person": "Daniel Roi",
+   "party": "fraktionslos",
    "n": 3
   },
   {
@@ -1277,23 +1267,33 @@
    "n": 3
   },
   {
+   "person": "Jan Moldenhauer",
+   "party": "AfD",
+   "n": 3
+  },
+  {
+   "person": "Maximilian Gludau",
+   "party": "FDP",
+   "n": 3
+  },
+  {
+   "person": "Minister Rainer Robra",
+   "party": "Regierung",
+   "n": 3
+  },
+  {
    "person": "Oliver Stegert",
    "party": "SPD",
    "n": 3
   },
   {
-   "person": "Daniel Roi",
-   "party": "fraktionslos",
-   "n": 3
+   "person": "Christian Albrecht",
+   "party": "CDU",
+   "n": 2
   },
   {
    "person": "Cornelia Lüdde- mann",
    "party": "Grüne",
-   "n": 2
-  },
-  {
-   "person": "Christian Albrecht",
-   "party": "CDU",
    "n": 2
   },
   {
@@ -1302,13 +1302,148 @@
    "n": 2
   },
   {
-   "person": "Guido Kosmehl",
+   "person": "Abg. Guido Kosmehl",
+   "party": "FDP",
+   "n": 1
+  },
+  {
+   "person": "Abg. Sebastian Striegel",
+   "party": "Grüne",
+   "n": 1
+  },
+  {
+   "person": "Angern",
+   "party": "Linke",
+   "n": 1
+  },
+  {
+   "person": "Chris- tian Hecht",
    "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Das ist Fanatismus! Hendrik Lange",
+   "party": "Linke",
+   "n": 1
+  },
+  {
+   "person": "Dr. Hans Thomas Tillschneider",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Frau Pähle",
+   "party": "SPD",
+   "n": 1
+  },
+  {
+   "person": "Genau! Sebastian Striegel",
+   "party": "Grüne",
    "n": 1
   },
   {
    "person": "Guide Kosmehl",
    "party": "FDP",
+   "n": 1
+  },
+  {
+   "person": "Guido Kosmehl",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Holger Stahlknecht",
+   "party": "CDU",
+   "n": 1
+  },
+  {
+   "person": "Karin Tschernich-Weiske",
+   "party": "CDU",
+   "n": 1
+  },
+  {
+   "person": "Katja Pähle",
+   "party": "SPD",
+   "n": 1
+  },
+  {
+   "person": "Matthias Lieschke",
+   "party": "fraktionslos",
+   "n": 1
+  },
+  {
+   "person": "Minister Jan Riedel",
+   "party": "Regierung",
+   "n": 1
+  },
+  {
+   "person": "Ministerin Dr. Lydia Hüskens lachend",
+   "party": "Regierung",
+   "n": 1
+  },
+  {
+   "person": "Ministerin Dr. Lydia Hüskens und von Ulrich Thomas",
+   "party": "CDU",
+   "n": 1
+  },
+  {
+   "person": "Ministerin Franziska Weidinger",
+   "party": "Regierung",
+   "n": 1
+  },
+  {
+   "person": "Ministerin Hüskens",
+   "party": "Regierung",
+   "n": 1
+  },
+  {
+   "person": "Ministerin PetraGrimm-Benne",
+   "party": "Regierung",
+   "n": 1
+  },
+  {
+   "person": "Monika Homann",
+   "party": "Linke",
+   "n": 1
+  },
+  {
+   "person": "Olaf Feuerborn",
+   "party": "CDU",
+   "n": 1
+  },
+  {
+   "person": "Olaf Meister",
+   "party": "CDU",
+   "n": 1
+  },
+  {
+   "person": "Oliver Kirch- ner",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "René Barthel",
+   "party": "CDU",
+   "n": 1
+  },
+  {
+   "person": "Schwachsinn! Marco Tullner",
+   "party": "CDU",
+   "n": 1
+  },
+  {
+   "person": "Sebastian Striegel und von Cornelia Lüddemann",
+   "party": "Grüne",
+   "n": 1
+  },
+  {
+   "person": "Siegmund",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Stefan Ruhland",
+   "party": "CDU",
    "n": 1
   },
   {
@@ -1324,141 +1459,6 @@
   {
    "person": "Thomas Keindorf",
    "party": "CDU",
-   "n": 1
-  },
-  {
-   "person": "Ministerin PetraGrimm-Benne",
-   "party": "Regierung",
-   "n": 1
-  },
-  {
-   "person": "Genau! Sebastian Striegel",
-   "party": "Grüne",
-   "n": 1
-  },
-  {
-   "person": "Frau Pähle",
-   "party": "SPD",
-   "n": 1
-  },
-  {
-   "person": "Das ist Fanatismus! Hendrik Lange",
-   "party": "Linke",
-   "n": 1
-  },
-  {
-   "person": "Chris- tian Hecht",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Angern",
-   "party": "Linke",
-   "n": 1
-  },
-  {
-   "person": "Dr. Hans Thomas Tillschneider",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Stefan Ruhland",
-   "party": "CDU",
-   "n": 1
-  },
-  {
-   "person": "Holger Stahlknecht",
-   "party": "CDU",
-   "n": 1
-  },
-  {
-   "person": "René Barthel",
-   "party": "CDU",
-   "n": 1
-  },
-  {
-   "person": "Ministerin Franziska Weidinger",
-   "party": "Regierung",
-   "n": 1
-  },
-  {
-   "person": "Monika Homann",
-   "party": "Linke",
-   "n": 1
-  },
-  {
-   "person": "Ministerin Dr. Lydia Hüskens und von Ulrich Thomas",
-   "party": "CDU",
-   "n": 1
-  },
-  {
-   "person": "Olaf Feuerborn",
-   "party": "CDU",
-   "n": 1
-  },
-  {
-   "person": "Olaf Meister",
-   "party": "CDU",
-   "n": 1
-  },
-  {
-   "person": "Ministerin Dr. Lydia Hüskens lachend",
-   "party": "Regierung",
-   "n": 1
-  },
-  {
-   "person": "Oliver Kirch- ner",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Minister Jan Riedel",
-   "party": "Regierung",
-   "n": 1
-  },
-  {
-   "person": "Ministerin Hüskens",
-   "party": "Regierung",
-   "n": 1
-  },
-  {
-   "person": "Matthias Lieschke",
-   "party": "fraktionslos",
-   "n": 1
-  },
-  {
-   "person": "Schwachsinn! Marco Tullner",
-   "party": "CDU",
-   "n": 1
-  },
-  {
-   "person": "Abg. Sebastian Striegel",
-   "party": "Grüne",
-   "n": 1
-  },
-  {
-   "person": "Sebastian Striegel und von Cornelia Lüddemann",
-   "party": "Grüne",
-   "n": 1
-  },
-  {
-   "person": "Katja Pähle",
-   "party": "SPD",
-   "n": 1
-  },
-  {
-   "person": "Siegmund",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "Karin Tschernich-Weiske",
-   "party": "CDU",
-   "n": 1
-  },
-  {
-   "person": "Abg. Guido Kosmehl",
-   "party": "FDP",
    "n": 1
   }
  ]

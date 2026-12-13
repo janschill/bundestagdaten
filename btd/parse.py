@@ -26,7 +26,12 @@ PARTY_PATTERNS = [
 
 
 def canonical_party(name: str) -> str:
-    name = name.replace("\xa0", " ").strip()
+    """Short fraktion name for a party label; other labels come back whitespace-normalized.
+
+    Labels in the XML may wrap across lines ("BÜNDNIS 90/DIE\\n    GRÜNEN") or use
+    non-breaking spaces, so all whitespace collapses to single spaces first.
+    """
+    name = " ".join(name.split())
     for pattern, canonical in PARTY_PATTERNS:
         if pattern.search(name):
             return canonical
@@ -194,7 +199,12 @@ def parse_protocol(path: Path) -> tuple[list[Speech], list[KommentarEvent]]:
         vorname = _dedouble(name_el.findtext("vorname", "")) if name_el is not None else ""
         nachname = _dedouble(name_el.findtext("nachname", "")) if name_el is not None else ""
         fraktion = _dedouble(name_el.findtext("fraktion", "")) if name_el is not None else ""
-        rolle = name_el.findtext("rolle/rolle_kurz", "") if name_el is not None else ""
+        # some WP19/20 protocols give only the long form (Merkel as "Bundeskanzlerin")
+        rolle = (
+            " ".join((name_el.findtext("rolle/rolle_kurz") or name_el.findtext("rolle/rolle_lang") or "").split())
+            if name_el is not None
+            else ""
+        )
         top_el = rede.getparent()
         speeches.append(
             Speech(

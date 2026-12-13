@@ -16,6 +16,8 @@ GitHub Pages.
 - `scripts/download_protocols.py`: downloads plenary protocol XMLs from the
   [Bundestag open data portal](https://www.bundestag.de/services/opendata)
   into `data/protocols/` (`uv run scripts/download_protocols.py 19 20 21`)
+  and re-fetches protocols the Bundestag has corrected since (changed URL, or one
+  of the 30 newest sittings)
 - `btd/parse.py`: parses the `dbtplenarprotokoll` XML into speeches and
   structured kommentar events (kind, source fraktion/person, partial applause,
   verbatim quotes)

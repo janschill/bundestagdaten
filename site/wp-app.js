@@ -270,6 +270,15 @@ async function main() {
     }),
   });
 
+  document.getElementById("quotes-frequent").replaceChildren(
+    ...zitate.haeufig.map((q) => quoteItem(q.quote, `${fmtInt.format(q.n)}-mal protokolliert`))
+  );
+  document.getElementById("quotes-recent").replaceChildren(
+    ...zitate.zuletzt.slice(0, 10).map((q) =>
+      quoteItem(q.quote, `${q.person} (${q.party}) · ${fmtDate.format(new Date(q.date))}`)
+    )
+  );
+
   await setupArchive(zitate, matrices.fraktionen);
   renderSitzungen(sitzungen);
 }

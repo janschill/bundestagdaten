@@ -5,6 +5,7 @@ behind an AJAX endpoint. WP1-18 exist only as one ZIP of plain-text XMLs per
 term (data/archives/pp<NN>.zip); they are parsed straight from the archive.
 """
 
+import json
 import re
 import sys
 import time
@@ -21,6 +22,7 @@ ARCHIVE_LIST_ID = "488214-488214"  # pp01.zip … pp19.zip, one per term
 BASE = "https://www.bundestag.de"
 DATA_DIR = Path(__file__).resolve().parent.parent / "data" / "protocols"
 ARCHIVE_DIR = Path(__file__).resolve().parent.parent / "data" / "archives"
+REFRESH_RECENT = 30  # newest protocols of the running term, re-fetched every run (~45 MB)
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
     "Accept": "text/html,application/xhtml+xml",
@@ -95,17 +97,7 @@ def list_archive_urls() -> dict[int, str]:
 
 def download(term: int) -> None:
     if term >= 19:
-        DATA_DIR.mkdir(parents=True, exist_ok=True)
-        urls = list_protocol_urls(term)
-        print(f"WP{term}: {len(urls)} protocols listed")
-        for url in urls:
-            name = url.rsplit("/", 1)[-1]
-            target = DATA_DIR / name
-            if target.exists():
-                continue
-            content = fetch(url)
-            target.write_bytes(content)
-            print(f"  downloaded {name} ({len(content) // 1024} KB)")
+        download_term(term)
         return
     target = ARCHIVE_DIR / f"pp{term:02d}.zip"
     if target.exists():
@@ -114,6 +106,36 @@ def download(term: int) -> None:
     content = fetch(list_archive_urls()[term])
     target.write_bytes(content)
     print(f"WP{term}: downloaded {target.name} ({len(content) // 1024 // 1024} MB)")
+
+
+def download_term(term: int) -> None:
+    """Fetch new protocols and re-fetch those the Bundestag has re-published.
+
+    Protocols get corrected after their first release, sometimes substantially:
+    in December 2026 sittings 105 and 108 of WP21 had gained whole debates
+    (28 and 50 speeches) over the copies cached in CI. Whether a correction gets a
+    new blob URL is undocumented, so both cases are covered: a changed URL (the
+    manifest data/protocols/urls.json) triggers a re-fetch, and the newest
+    sittings of the running term are re-fetched on every run regardless.
+    """
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    manifest_path = DATA_DIR / "urls.json"
+    manifest = json.loads(manifest_path.read_text()) if manifest_path.exists() else {}
+    urls = list_protocol_urls(term)
+    print(f"WP{term}: {len(urls)} protocols listed")
+    names = sorted(url.rsplit("/", 1)[-1] for url in urls)
+    recent = set(names[-REFRESH_RECENT:]) if term == max(LIST_IDS) else set()
+    for url in urls:
+        name = url.rsplit("/", 1)[-1]
+        target = DATA_DIR / name
+        if target.exists() and manifest.get(name) == url and name not in recent:
+            continue
+        content = fetch(url)
+        if not target.exists() or target.read_bytes() != content:
+            target.write_bytes(content)
+            print(f"  downloaded {name} ({len(content) // 1024} KB)")
+        manifest[name] = url
+    manifest_path.write_text(json.dumps(manifest, indent=1, sort_keys=True) + "\n")
 
 
 if __name__ == "__main__":

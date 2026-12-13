@@ -299,6 +299,7 @@ export function renderLineChart(containerId, { labels, series, marks, xTick, too
   const svg = svgEl("svg", { viewBox: `0 0 ${W} ${H}`, tabindex: "0", role: "img" });
 
   const allValues = series.flatMap((s) => s.values.filter((v) => v != null));
+  if (!allValues.length) return;
   const step = niceStep(Math.max(...allValues));
   const yMax = step * Math.ceil(Math.max(...allValues) / step + 0.25);
   const x = (i) => L + (i / (labels.length - 1)) * (W - L - R);
@@ -314,10 +315,15 @@ export function renderLineChart(containerId, { labels, series, marks, xTick, too
       svg.append(svgEl("text", { class: "tick-label", x: x(i), y: H - 8, "text-anchor": "middle" }, tick));
     }
   });
+  // labels of marks closer than ~one label width drop to a second row
+  let lastLabelX = -Infinity, row = 0;
   for (const mark of marks ?? []) {
     if (mark.index <= 0) continue;
-    svg.append(svgEl("line", { class: "wp-mark", x1: x(mark.index), x2: x(mark.index), y1: T, y2: H - B }));
-    svg.append(svgEl("text", { class: "wp-label", x: x(mark.index) + 4, y: T + 9 }, mark.label ?? `WP ${mark.wp}`));
+    const mx = x(mark.index);
+    row = mx - lastLabelX < 110 ? 1 - row : 0;
+    lastLabelX = mx;
+    svg.append(svgEl("line", { class: "wp-mark", x1: mx, x2: mx, y1: T, y2: H - B }));
+    svg.append(svgEl("text", { class: "wp-label", x: mx + 4, y: T + 9 + row * 13 }, mark.label ?? `WP ${mark.wp}`));
   }
 
   for (const s of series) {
@@ -330,12 +336,11 @@ export function renderLineChart(containerId, { labels, series, marks, xTick, too
   }
 
   // direct end labels (multi-series only — a single series is named by the
-  // heading), nudged apart when series converge
+  // heading), nudged apart when series converge; a series that ended early
+  // (a fraktion that left parliament) is named by the legend instead
   const ends = (series.length > 1 ? series : [])
-    .map((s) => {
-      const i = s.values.findLastIndex((v) => v != null);
-      return { name: s.name, yPos: y(s.values[i]) };
-    })
+    .filter((s) => s.values.at(-1) != null)
+    .map((s) => ({ name: s.label ?? s.name, yPos: y(s.values.at(-1)) }))
     .sort((a, b) => a.yPos - b.yPos);
   ends.forEach((e, k) => {
     if (k > 0) e.yPos = Math.max(e.yPos, ends[k - 1].yPos + 14);
@@ -411,19 +416,4 @@ export function renderLineChart(containerId, { labels, series, marks, xTick, too
     container.append(legend);
   }
   container.prepend(svg);
-}
-
-// --- shared party legend
-
-export function renderPartyLegend(id, matrices) {
-  const legend = document.getElementById(id);
-  legend.replaceChildren();
-  for (const p of matrices.fraktionen) {
-    const li = document.createElement("li");
-    const swatch = document.createElement("span");
-    swatch.className = "swatch";
-    swatch.style.background = matrices.colors[p];
-    li.append(swatch, document.createTextNode(p));
-    legend.append(li);
-  }
 }

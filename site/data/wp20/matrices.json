@@ -55,13 +55,13 @@
    0.01
   ],
   [
-   0.74,
-   5.1,
+   0.73,
+   5.09,
    0.29,
-   3.69,
+   3.67,
    8.17,
-   0.58,
-   0.02
+   0.59,
+   0.01
   ],
   [
    0.4,
@@ -88,7 +88,7 @@
    1.45,
    0.75,
    0.7,
-   1.65,
+   1.66,
    0.16,
    0.0
   ],
@@ -120,9 +120,9 @@
    0.0
   ],
   [
-   2.37,
+   2.4,
    0.15,
-   1.74,
+   1.73,
    0.11,
    0.25,
    0.11,
@@ -146,5 +146,43 @@
    0.0,
    0.08
   ]
+ ],
+ "regierung": [
+  {
+   "von": "2021-10-26",
+   "bis": "2021-12-07",
+   "parteien": [
+    "CDU/CSU",
+    "SPD"
+   ],
+   "name": "Merkel IV (geschäftsführend)",
+   "geschaeftsfuehrend": true
+  },
+  {
+   "von": "2021-12-08",
+   "bis": "2024-11-06",
+   "parteien": [
+    "SPD",
+    "Grüne",
+    "FDP"
+   ],
+   "name": "Scholz",
+   "geschaeftsfuehrend": false
+  },
+  {
+   "von": "2024-11-07",
+   "bis": "2025-03-18",
+   "parteien": [
+    "SPD",
+    "Grüne"
+   ],
+   "name": "Scholz (Minderheit)",
+   "geschaeftsfuehrend": false
+  }
+ ],
+ "regierungsfraktionen": [
+  "SPD",
+  "Grüne",
+  "FDP"
  ]
 }

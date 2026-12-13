@@ -124,7 +124,8 @@
     "SPD",
     "Grüne"
    ],
-   "name": "Haseloff II"
+   "name": "Haseloff II (geschäftsführend)",
+   "geschaeftsfuehrend": true
   },
   {
    "von": "2021-09-16",
@@ -134,7 +135,8 @@
     "SPD",
     "FDP"
    ],
-   "name": "Haseloff III"
+   "name": "Haseloff III",
+   "geschaeftsfuehrend": false
   },
   {
    "von": "2026-01-28",
@@ -144,7 +146,8 @@
     "SPD",
     "FDP"
    ],
-   "name": "Schulze"
+   "name": "Schulze",
+   "geschaeftsfuehrend": false
   }
  ],
  "regierungsfraktionen": [

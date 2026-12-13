@@ -199,8 +199,8 @@
    "rate": 0.3
   },
   {
-   "name": "Michael Richter",
-   "party": "Minister der Finanzen und Minister für Wirtschaft, Tourismus, Landwirtschaft und Forsten",
+   "name": "Guido Heuer",
+   "party": "CDU",
    "reden": 7,
    "rate": 0.0
   },
@@ -211,27 +211,27 @@
    "rate": 0.0
   },
   {
-   "name": "Sebastian Killinger",
-   "party": "AfD",
-   "reden": 8,
+   "name": "Michael Richter",
+   "party": "Minister der Finanzen und Minister für Wirtschaft, Tourismus, Landwirtschaft und Forsten",
+   "reden": 7,
    "rate": 0.0
   },
   {
-   "name": "Guido Heuer",
-   "party": "CDU",
-   "reden": 7,
+   "name": "Sebastian Killinger",
+   "party": "AfD",
+   "reden": 8,
    "rate": 0.0
   }
  ],
  "zwischenrufer": [
   {
-   "person": "Susan Sziborra-Seidlitz",
-   "party": "Grüne",
+   "person": "Oliver Kirchner",
+   "party": "AfD",
    "n": 51
   },
   {
-   "person": "Oliver Kirchner",
-   "party": "AfD",
+   "person": "Susan Sziborra-Seidlitz",
+   "party": "Grüne",
    "n": 51
   },
   {
@@ -270,13 +270,13 @@
    "n": 19
   },
   {
-   "person": "Marco Tullner",
-   "party": "CDU",
+   "person": "Dr. Katja Pähle",
+   "party": "SPD",
    "n": 17
   },
   {
-   "person": "Dr. Katja Pähle",
-   "party": "SPD",
+   "person": "Marco Tullner",
+   "party": "CDU",
    "n": 17
   },
   {
@@ -305,23 +305,23 @@
    "n": 11
   },
   {
-   "person": "Leonie Bronkalla",
-   "party": "Grüne",
-   "n": 9
-  },
-  {
    "person": "Guido Heuer",
    "party": "CDU",
    "n": 9
   },
   {
-   "person": "Dr. Jan Moldenhauer",
-   "party": "AfD",
-   "n": 8
+   "person": "Leonie Bronkalla",
+   "party": "Grüne",
+   "n": 9
   },
   {
    "person": "Dr. Andreas Schmidt",
    "party": "SPD",
+   "n": 8
+  },
+  {
+   "person": "Dr. Jan Moldenhauer",
+   "party": "AfD",
    "n": 8
   },
   {
@@ -340,11 +340,6 @@
    "n": 6
   },
   {
-   "person": "Mustafa Groener",
-   "party": "Linke",
-   "n": 6
-  },
-  {
    "person": "Juliane Kleemann",
    "party": "SPD",
    "n": 6
@@ -355,8 +350,13 @@
    "n": 6
   },
   {
-   "person": "Ministerpräsident Sven Schulze",
-   "party": "Regierung",
+   "person": "Mustafa Groener",
+   "party": "Linke",
+   "n": 6
+  },
+  {
+   "person": "Beatrice Lindhorst",
+   "party": "Grüne",
    "n": 5
   },
   {
@@ -365,14 +365,19 @@
    "n": 5
   },
   {
-   "person": "Beatrice Lindhorst",
-   "party": "Grüne",
-   "n": 5
-  },
-  {
    "person": "John Lucas Dittrich",
    "party": "BSW",
    "n": 5
+  },
+  {
+   "person": "Ministerpräsident Sven Schulze",
+   "party": "Regierung",
+   "n": 5
+  },
+  {
+   "person": "Katrin Gensecke",
+   "party": "SPD",
+   "n": 4
   },
   {
    "person": "Thomas Schulze",
@@ -385,31 +390,6 @@
    "n": 4
   },
   {
-   "person": "Katrin Gensecke",
-   "party": "SPD",
-   "n": 4
-  },
-  {
-   "person": "Jannik-Loris Balint",
-   "party": "Linke",
-   "n": 3
-  },
-  {
-   "person": "Volker Olenicak",
-   "party": "AfD",
-   "n": 3
-  },
-  {
-   "person": "Henriette Krebs",
-   "party": "Linke",
-   "n": 3
-  },
-  {
-   "person": "Tobias Krull",
-   "party": "CDU",
-   "n": 3
-  },
-  {
    "person": "Daniel Rausch",
    "party": "AfD",
    "n": 3
@@ -420,8 +400,33 @@
    "n": 3
   },
   {
+   "person": "Henriette Krebs",
+   "party": "Linke",
+   "n": 3
+  },
+  {
+   "person": "Jannik-Loris Balint",
+   "party": "Linke",
+   "n": 3
+  },
+  {
+   "person": "Tobias Krull",
+   "party": "CDU",
+   "n": 3
+  },
+  {
+   "person": "Volker Olenicak",
+   "party": "AfD",
+   "n": 3
+  },
+  {
    "person": "Chris Schulenburg",
    "party": "CDU",
+   "n": 2
+  },
+  {
+   "person": "Katharina Kohl",
+   "party": "SPD",
    "n": 2
   },
   {
@@ -435,12 +440,7 @@
    "n": 2
   },
   {
-   "person": "Katharina Kohl",
-   "party": "SPD",
-   "n": 2
-  },
-  {
-   "person": "Dennis Möhring",
+   "person": "Armin Friese",
    "party": "AfD",
    "n": 1
   },
@@ -455,17 +455,7 @@
    "n": 1
   },
   {
-   "person": "Reiner Kretschmann",
-   "party": "AfD",
-   "n": 1
-  },
-  {
-   "person": "René Barthel",
-   "party": "CDU",
-   "n": 1
-  },
-  {
-   "person": "Phillipp-Anders Rau",
+   "person": "Dennis Möhring",
    "party": "AfD",
    "n": 1
   },
@@ -485,18 +475,28 @@
    "n": 1
   },
   {
-   "person": "Ministerin Dr. Tamara Zieschang",
-   "party": "Regierung",
-   "n": 1
-  },
-  {
    "person": "Margitta Kriebel",
    "party": "BSW",
    "n": 1
   },
   {
-   "person": "Armin Friese",
+   "person": "Ministerin Dr. Tamara Zieschang",
+   "party": "Regierung",
+   "n": 1
+  },
+  {
+   "person": "Phillipp-Anders Rau",
    "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Reiner Kretschmann",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "René Barthel",
+   "party": "CDU",
    "n": 1
   }
  ]

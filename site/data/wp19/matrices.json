@@ -114,5 +114,31 @@
    0.14,
    0.36
   ]
+ ],
+ "regierung": [
+  {
+   "von": "2017-10-24",
+   "bis": "2018-03-13",
+   "parteien": [
+    "CDU/CSU",
+    "SPD"
+   ],
+   "name": "Merkel III (geschäftsführend)",
+   "geschaeftsfuehrend": true
+  },
+  {
+   "von": "2018-03-14",
+   "bis": "2021-09-07",
+   "parteien": [
+    "CDU/CSU",
+    "SPD"
+   ],
+   "name": "Merkel IV",
+   "geschaeftsfuehrend": false
+  }
+ ],
+ "regierungsfraktionen": [
+  "CDU/CSU",
+  "SPD"
  ]
 }

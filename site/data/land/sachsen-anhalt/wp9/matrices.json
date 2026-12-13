@@ -125,7 +125,8 @@
     "SPD",
     "FDP"
    ],
-   "name": "Schulze"
+   "name": "Schulze (geschäftsführend)",
+   "geschaeftsfuehrend": true
   },
   {
    "von": "2026-12-08",
@@ -134,11 +135,9 @@
     "AfD"
    ],
    "name": "Siegmund (Minderheit)",
+   "geschaeftsfuehrend": false,
    "laufend": true
   }
  ],
- "regierungsfraktionen": [
-  "CDU",
-  "SPD"
- ]
+ "regierungsfraktionen": []
 }

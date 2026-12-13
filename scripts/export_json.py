@@ -18,6 +18,7 @@ from btd.laender import LAENDER, Land
 from btd.parse_legacy import load_archive, modern_sitting_counts
 from btd.regierungen import BUNDESTAG as BUNDESTAG_REGIERUNGEN
 from btd.regierungen import Regierung, regierungsfraktionen, regierungsphasen
+from btd.trends import beifall_fremd_je_fraktion, lager_series
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data" / "protocols"
@@ -108,28 +109,7 @@ def export_wahlperiode(
     spoken = speeches.groupby(["speaker", "party"]).agg(
         n_reden=("rede_id", "size"), woerter=("words", "sum")
     ).reset_index()
-    per_speaker = (
-        events[events["kind"] == "beifall"]
-        .groupby(["to_speaker", "to_party"], as_index=False)["weight"].sum()
-        .merge(spoken, left_on=["to_speaker", "to_party"], right_on=["speaker", "party"])
-    )
-    per_speaker = per_speaker[per_speaker["n_reden"] >= 10]
-    per_speaker["rate"] = per_speaker["weight"] / (per_speaker["woerter"] / 1000)
-    top_beifall = per_speaker.nlargest(15, "rate")
-
     named = events[(events["kind"] == "zuruf") & (events["person"] != "")]
-    top_zuruf = named.groupby(["person", "party"]).size().rename("n").reset_index().nlargest(15, "n")
-
-    write(out / "speakers.json", {
-        "beifall": [
-            {"speaker": r.to_speaker, "party": r.to_party, "rate": round(r.rate, 1), "n_reden": int(r.n_reden)}
-            for r in top_beifall.itertuples()
-        ],
-        "zurufe": [
-            {"person": r.person, "party": r.party, "n": int(r.n)}
-            for r in top_zuruf.itertuples()
-        ],
-    })
 
     received = events[
         (events["kind"] == "beifall")
@@ -214,12 +194,12 @@ def export_wahlperiode(
     write(out / "personen.json", {
         "redner": [
             {"name": r.speaker, "party": r.party, "reden": int(r.n_reden), "rate": round(r.rate, 1)}
-            for r in all_speakers.sort_values("rate", ascending=False).itertuples()
+            for r in all_speakers.sort_values(["rate", "speaker"], ascending=[False, True]).itertuples()
         ],
         "zwischenrufer": [
             {"person": r.person, "party": r.party, "n": int(r.n)}
             for r in named.groupby(["person", "party"]).size().rename("n").reset_index()
-            .sort_values("n", ascending=False).itertuples()
+            .sort_values(["n", "person"], ascending=[False, True]).itertuples()
         ],
     })
 
@@ -247,6 +227,12 @@ def export_wahlperiode(
         for r in per_sitting.sort_values("sitzung").itertuples()
     ])
 
+    tausend_woerter = speeches["words"].sum() / 1000
+
+    def kind_weight(kinds: list[str]) -> float:
+        return events.loc[events["kind"].isin(kinds), "weight"].sum()
+
+    received_total = received["weight"].sum()
     return {
         "wp": wp,
         "sitzungen": int(speeches["sitzung"].nunique()),
@@ -255,17 +241,38 @@ def export_wahlperiode(
         "von": von,
         "bis": bis,
         "fraktionen": fraktionen,
+        "regierung": phasen,
+        # headline figures for the overview cards, comparable across Wahlperioden
+        "kennzahlen": {
+            "beifall_je_1000": round(kind_weight(["beifall"]) / tausend_woerter, 1),
+            "zurufe_je_1000": round(kind_weight(["zuruf"]) / tausend_woerter, 1),
+            "beifall_fremd_anteil": round(
+                received.loc[received["party"] != received["to_party"], "weight"].sum() / received_total, 3
+            ) if received_total else None,
+        },
     }
 
 
-def export_trends(speeches: pd.DataFrame, events: pd.DataFrame) -> None:
+def export_trends(speeches: pd.DataFrame, events: pd.DataFrame, regierungen: tuple[Regierung, ...]) -> None:
     """Quarterly series across all Wahlperioden."""
-    fraktionen = {p for parties in FRAKTIONEN_BY_WP.values() for p in parties}
-    write(OUT_DIR / "trends.json", period_series(speeches, events, "Q", "quartale", fraktionen) | {
+    fraktionen = [p for p in PARTY_COLORS if any(p in parties for parties in FRAKTIONEN_BY_WP.values())]
+    series = period_series(speeches, events, "Q", "quartale", set(fraktionen))
+    quartale = pd.PeriodIndex(series["quartale"], freq="Q")
+
+    speeches = speeches.assign(quartal=speeches["date"].dt.to_period("Q"))
+    beifall = events[
+        (events["kind"] == "beifall") & events["party"].isin(fraktionen) & events["to_party"].isin(fraktionen)
+    ]
+    beifall = beifall.assign(quartal=beifall["date"].dt.to_period("Q"))
+
+    write(OUT_DIR / "trends.json", series | {
         "wp_marken": [
             {"wp": int(wp), "von": group["date"].min().strftime("%Y-%m-%d")}
             for wp, group in speeches.groupby("wahlperiode")
         ],
+        "colors": {p: PARTY_COLORS[p] for p in fraktionen},
+        "beifall_fremd_je_fraktion": beifall_fremd_je_fraktion(speeches, beifall, fraktionen, quartale),
+        "lager": lager_series(speeches, beifall, regierungen, FRAKTIONEN_BY_WP, quartale),
     })
 
 
@@ -401,7 +408,9 @@ def export() -> None:
         all_speeches.append(speeches)
         all_events.append(events)
 
-    export_trends(pd.concat(all_speeches, ignore_index=True), pd.concat(all_events, ignore_index=True))
+    export_trends(
+        pd.concat(all_speeches, ignore_index=True), pd.concat(all_events, ignore_index=True), BUNDESTAG_REGIERUNGEN
+    )
     export_history()
 
     write(OUT_DIR / "meta.json", {

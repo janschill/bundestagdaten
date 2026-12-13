@@ -1,5 +1,5 @@
 {
- "gesamt": 48830,
+ "gesamt": 49029,
  "jahre": [
   2025,
   2026
@@ -7,23 +7,23 @@
  "haeufig": [
   {
    "quote": "Ja!",
-   "n": 490
+   "n": 493
   },
   {
    "quote": "Genau!",
-   "n": 477
+   "n": 478
   },
   {
    "quote": "So ist es!",
-   "n": 428
+   "n": 429
   },
   {
    "quote": "Hört! Hört!",
-   "n": 307
+   "n": 308
   },
   {
    "quote": "Richtig!",
-   "n": 268
+   "n": 272
   },
   {
    "quote": "Nein!",
@@ -43,14 +43,14 @@
   },
   {
    "quote": "Doch!",
-   "n": 133
-  },
-  {
-   "quote": "Was?",
-   "n": 115
+   "n": 134
   },
   {
    "quote": "Quatsch!",
+   "n": 117
+  },
+  {
+   "quote": "Was?",
    "n": 115
   }
  ],

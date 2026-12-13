@@ -63,8 +63,10 @@ LAENDER = [
         ),
         regierungen=(
             Regierung("2016-04-25", ("CDU", "SPD", "Grüne"), "Haseloff II"),
+            Regierung("2021-07-06", ("CDU", "SPD", "Grüne"), "Haseloff II (geschäftsführend)", geschaeftsfuehrend=True),
             Regierung("2021-09-16", ("CDU", "SPD", "FDP"), "Haseloff III"),
             Regierung("2026-01-28", ("CDU", "SPD", "FDP"), "Schulze"),
+            Regierung("2026-10-06", ("CDU", "SPD", "FDP"), "Schulze (geschäftsführend)", geschaeftsfuehrend=True),
             Regierung("2026-12-08", ("AfD",), "Siegmund (Minderheit)"),
         ),
         hinweise_wp={

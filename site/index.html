@@ -6,7 +6,7 @@
 <title>Wer klatscht für wen? · bundestagsdaten.de</title>
 <meta name="description" content="Beifall, Zwischenrufe und Lachen im Deutschen Bundestag, ausgewertet aus den amtlichen Plenarprotokollen seit 1949. Ein inoffizielles Datenprojekt.">
 <meta property="og:title" content="Wer klatscht für wen?">
-<meta property="og:description" content="Beifall und Zwischenrufe im Bundestag, ausgewertet aus den Plenarprotokollen der 21. Wahlperiode.">
+<meta property="og:description" content="Beifall und Zwischenrufe im Bundestag, ausgewertet aus den amtlichen Plenarprotokollen.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://bundestagsdaten.de/img/og.png">
 <meta property="og:image:width" content="1200">
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="bundestagsdaten.de">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Wer klatscht für wen?">
-<meta name="twitter:description" content="Beifall und Zwischenrufe im Bundestag, ausgewertet aus den Plenarprotokollen der 21. Wahlperiode.">
+<meta name="twitter:description" content="Beifall und Zwischenrufe im Bundestag, ausgewertet aus den amtlichen Plenarprotokollen.">
 <meta name="twitter:image" content="https://bundestagsdaten.de/img/og.png">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%234a5590'/%3E%3Ctext x='8' y='12' font-family='sans-serif' font-size='11' font-weight='700' fill='%23fcfcfb' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
@@ -39,7 +39,7 @@
 <main class="shell">
 
   <div class="hero">
-    <p class="eyebrow" id="hero-eyebrow">Plenarprotokolle · 21. Wahlperiode</p>
+    <p class="eyebrow" id="hero-eyebrow">Plenarprotokolle des Deutschen Bundestages</p>
     <h1>Wer klatscht für wen?</h1>
     <p class="lede">
       Jede Reaktion im Plenarsaal wird stenografisch protokolliert: Beifall, Zurufe,
@@ -52,95 +52,57 @@
       <div class="stat"><div class="value" id="stat-reden"></div><div class="label">Reden</div></div>
       <div class="stat"><div class="value" id="stat-ereignisse"></div><div class="label">protokollierte Reaktionen</div></div>
     </div>
-    <div class="regierung" id="regierung" hidden></div>
-    <div class="wp-row">
-      <fieldset class="wp-switch" id="wp-switch" hidden>
-        <legend>Wahlperiode</legend>
-      </fieldset>
-      <a id="wp-detail-link" href="wp/21/" hidden>Zur Detailseite der Wahlperiode →</a>
-    </div>
   </div>
 
-  <section id="beifall" aria-labelledby="beifall-h">
-    <h2 id="beifall-h">Die Beifall-Matrix</h2>
+  <section id="wahlperioden" aria-labelledby="wahlperioden-h">
+    <h2 id="wahlperioden-h">Wahlperioden im Detail</h2>
     <p class="section-sub">
-      Wie oft applaudiert eine Fraktion bei Reden einer anderen, gemessen in
-      gewichteten Beifall-Ereignissen je 1.000 Wörter Redetext. Die Diagonale
-      ist der Applaus für die eigenen Leute; interessant sind die
-      Nebendiagonalen: Koalitionsapplaus und die Ränder, auf denen es still
-      bleibt und die Forschung von Ausgrenzung spricht.
+      Für jede Wahlperiode eine eigene Seite: Beifall- und Zuruf-Matrix, Verlauf
+      nach Monaten, alle Rednerinnen und Redner, das Zitate-Archiv und jede
+      einzelne Sitzung.
     </p>
-    <div class="matrix-wrap">
-      <div class="matrix" id="matrix-beifall" role="grid" aria-label="Beifall-Matrix: Reaktionen pro Rede nach Fraktion"></div>
-      <p class="axis-hint">Zeile: Fraktion am Rednerpult · Spalte: applaudierende Fraktion · Ereignisse je 1.000 Wörter · dunkler = mehr · <span class="gov-key">Regierungsfraktion</span></p>
-    </div>
-    <p class="reading" id="reading-beifall" aria-live="polite"></p>
-  </section>
-
-  <section id="zurufe" aria-labelledby="zurufe-h">
-    <h2 id="zurufe-h">Die Zuruf-Matrix: wer ruft bei wem dazwischen?</h2>
-    <p class="section-sub">
-      Dasselbe Bild für protokollierte Zurufe und Zwischenrufe: aus welcher
-      Fraktion sie kommen und wen sie treffen. Vorsicht bei der Lesart:
-      Zurufe sind mehrdeutig, von Empörung bis Zustimmung („Genau!“), die
-      Diagonale ist überwiegend Beipflichtung aus den eigenen Reihen.
-    </p>
-    <div class="matrix-wrap">
-      <div class="matrix" id="matrix-zuruf" role="grid" aria-label="Zuruf-Matrix: Zwischenrufe pro Rede nach Fraktion"></div>
-      <p class="axis-hint">Zeile: Fraktion am Rednerpult · Spalte: rufende Fraktion · Ereignisse je 1.000 Wörter · dunkler = mehr · <span class="gov-key">Regierungsfraktion</span></p>
-    </div>
-    <p class="reading" id="reading-zuruf" aria-live="polite"></p>
-  </section>
-
-  <section aria-labelledby="personen-h">
-    <h2 id="personen-h">Personen</h2>
-    <p class="section-sub">
-      Links: wessen Reden den meisten Beifall auslösen (gewichtete
-      Beifall-Ereignisse je 1.000 Wörter Redetext, mindestens 10 Reden).
-      Rechts: wer am häufigsten namentlich mit Zwischenruf im Protokoll steht.
-    </p>
-    <div class="columns">
-      <div>
-        <h3>Beifall je 1.000 Wörter</h3>
-        <dl class="bars" id="bars-beifall"></dl>
-      </div>
-      <div>
-        <h3>Namentliche Zwischenrufe</h3>
-        <dl class="bars" id="bars-zurufe"></dl>
-      </div>
-    </div>
-    <ul class="legend" id="party-legend" aria-hidden="true"></ul>
-  </section>
-
-  <section aria-labelledby="eigen-h">
-    <h2 id="eigen-h">Eigenapplaus</h2>
-    <p class="section-sub">
-      Welcher Anteil des Beifalls, den eine Fraktion für ihre Reden erhält, kommt
-      aus den eigenen Reihen?
-    </p>
-    <dl class="bars" id="bars-eigen"></dl>
-  </section>
-
-  <section aria-labelledby="zitate-h">
-    <h2 id="zitate-h">Was gerufen wird</h2>
-    <p class="section-sub" id="zitate-sub"></p>
-    <div class="columns">
-      <div>
-        <h3>Am häufigsten protokolliert</h3>
-        <ul class="quote-list" id="quotes-frequent"></ul>
-      </div>
-      <div>
-        <h3>Zuletzt protokolliert</h3>
-        <ul class="quote-list" id="quotes-recent"></ul>
-      </div>
-    </div>
+    <ul class="wp-cards" id="wp-cards"></ul>
   </section>
 
   <section id="trends" aria-labelledby="trends-h">
     <h2 id="trends-h">Trends</h2>
     <p class="section-sub">
-      Über die Wahlperioden hinweg, unabhängig von der Auswahl oben.
+      Quartalsweise über alle Wahlperioden seit 2017. Senkrechte Linien markieren
+      Regierungswechsel; Lücken sind geschäftsführende Phasen oder Quartale mit zu
+      wenig Redezeit.
     </p>
+    <div class="trend">
+      <h3>Regierung und Opposition</h3>
+      <p class="note">
+        Beifall je 1.000 Wörter Redetext der beklatschten Seite, geteilt durch die
+        Zahl der applaudierenden Fraktionen. So bleiben Zweier- und Dreierkoalitionen
+        vergleichbar. Maßgeblich ist das Kabinett am Tag der Rede; Reden von der
+        Regierungsbank zählen nicht.
+      </p>
+      <div class="chart" id="chart-lager"></div>
+      <p class="detail-links" data-anchor="beifall-h" data-label="Beifall-Matrix je Wahlperiode"></p>
+    </div>
+    <div class="trend">
+      <h3>Beifall von den anderen Fraktionen</h3>
+      <p class="note">
+        Wie viel Beifall die Reden einer Fraktion aus den übrigen Fraktionen
+        bekommen, je 1.000 Wörter. Eigenapplaus zählt nicht.
+      </p>
+      <div class="chart" id="chart-fraktionen"></div>
+      <p class="detail-links" data-anchor="verlauf-h"></p>
+    </div>
+    <div class="trend">
+      <h3>Fraktionsübergreifender Beifall</h3>
+      <p class="note">Anteil des zugeordneten Beifalls, der über Fraktionsgrenzen geht. Je niedriger, desto stärker klatscht jede Fraktion nur für sich.</p>
+      <div class="chart" id="chart-fremd"></div>
+      <p class="detail-links" data-anchor="verlauf-h"></p>
+    </div>
+    <div class="trend">
+      <h3>Reaktionen pro Rede</h3>
+      <p class="note">Gewichtete Ereignisse pro Rede: Beifall, Zurufe sowie Lachen und Heiterkeit.</p>
+      <div class="chart" id="chart-reaktionen"></div>
+      <p class="detail-links" data-anchor="verlauf-h"></p>
+    </div>
     <div class="trend">
       <h3>Reaktionen seit 1949</h3>
       <p class="note">
@@ -149,16 +111,6 @@
         umfasst auch die protokollierte „Heiterkeit“.
       </p>
       <div class="chart" id="chart-1949"></div>
-    </div>
-    <div class="trend">
-      <h3>Fraktionsübergreifender Beifall</h3>
-      <p class="note">Anteil des zugeordneten Beifalls, der über Fraktionsgrenzen geht. Je niedriger, desto stärker klatscht jede Fraktion nur für sich. Quartalsweise seit 2017.</p>
-      <div class="chart" id="chart-fremd"></div>
-    </div>
-    <div class="trend">
-      <h3>Reaktionen pro Rede</h3>
-      <p class="note">Gewichtete Ereignisse pro Rede: Beifall, Zurufe sowie Lachen und Heiterkeit. Quartalsweise seit 2017.</p>
-      <div class="chart" id="chart-reaktionen"></div>
     </div>
   </section>
 
