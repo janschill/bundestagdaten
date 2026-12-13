@@ -145,17 +145,17 @@ export function renderMatrix(kind, matrices) {
   container.replaceChildren();
   container.style.gridTemplateColumns = `max-content repeat(${parties.length}, 1fr)`;
   container.append(document.createElement("span"));
-  for (const p of parties) {
+  const governing = new Set(matrices.regierungsfraktionen ?? []);
+  const partyHead = (className, party) => {
     const head = document.createElement("span");
-    head.className = "col-head";
-    head.textContent = p;
-    container.append(head);
-  }
+    head.className = governing.has(party) ? `${className} gov` : className;
+    head.textContent = party;
+    if (governing.has(party)) head.title = "Regierungsfraktion";
+    return head;
+  };
+  for (const p of parties) container.append(partyHead("col-head", p));
   rows.forEach((row, i) => {
-    const head = document.createElement("span");
-    head.className = "row-head";
-    head.textContent = parties[i];
-    container.append(head);
+    container.append(partyHead("row-head", parties[i]));
     row.forEach((value, j) => {
       const text = sentence(kind, parties[j], parties[i], value);
       const { css, dark } = rampColor(max ? value / max : 0);
@@ -178,6 +178,54 @@ export function renderMatrix(kind, matrices) {
   });
   container.onpointerleave = () => (reading.textContent = defaultReading);
   reading.textContent = defaultReading;
+}
+
+// --- government of a Wahlperiode: one line per cabinet with party chips
+
+export function renderRegierung(id, phasen, colors) {
+  const box = document.getElementById(id);
+  if (!box) return;
+  box.replaceChildren();
+  if (!phasen?.length) {
+    box.hidden = true;
+    return;
+  }
+  const title = document.createElement("span");
+  title.className = "regierung-title";
+  title.textContent = phasen.length > 1 ? "Regierungen" : "Regierung";
+  const list = document.createElement("ul");
+  for (const phase of phasen) {
+    const item = document.createElement("li");
+    const parties = document.createElement("span");
+    parties.className = "regierung-parteien";
+    for (const party of phase.parteien) {
+      const chip = document.createElement("span");
+      chip.className = "chip";
+      const dot = document.createElement("span");
+      dot.className = "swatch";
+      dot.style.background = colors[party] ?? MUTED;
+      chip.append(dot, document.createTextNode(party));
+      parties.append(chip);
+    }
+    const when = document.createElement("span");
+    when.className = "regierung-zeit";
+    const von = fmtMonth.format(new Date(phase.von));
+    when.textContent = phase.laufend
+      ? `${phase.name} · seit ${von}`
+      : `${phase.name} · ${von} bis ${fmtMonth.format(new Date(phase.bis))}`;
+    item.append(parties, when);
+    list.append(item);
+  }
+  box.append(title, list);
+  box.hidden = false;
+}
+
+// cabinet changes inside a monthly series, as vertical chart marks
+export function regierungMarks(phasen, monate) {
+  return (phasen ?? []).slice(1).map((phase) => ({
+    index: monate.indexOf(phase.von.slice(0, 7)),
+    label: phase.name,
+  })).filter((mark) => mark.index > 0);
 }
 
 // --- HTML bar lists
@@ -269,7 +317,7 @@ export function renderLineChart(containerId, { labels, series, marks, xTick, too
   for (const mark of marks ?? []) {
     if (mark.index <= 0) continue;
     svg.append(svgEl("line", { class: "wp-mark", x1: x(mark.index), x2: x(mark.index), y1: T, y2: H - B }));
-    svg.append(svgEl("text", { class: "wp-label", x: x(mark.index) + 4, y: T + 9 }, `WP ${mark.wp}`));
+    svg.append(svgEl("text", { class: "wp-label", x: x(mark.index) + 4, y: T + 9 }, mark.label ?? `WP ${mark.wp}`));
   }
 
   for (const s of series) {

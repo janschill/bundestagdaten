@@ -20,6 +20,8 @@ GitHub Pages.
   structured kommentar events (kind, source fraktion/person, partial applause,
   verbatim quotes)
 - `btd/frames.py`: pandas DataFrames + party colors + interaction matrices
+- `btd/regierungen.py`: who governed when (cabinets and their fraktionen),
+  shown on every Wahlperiode page and marked in the matrices
 - `scripts/export_json.py`: writes the site's data files to `site/data/`
 - `btd/laender/`: the Landtage. `__init__.py` lists all 16 Länder; a Land
   with an adapter module (so far `sachsen_anhalt.py`) is downloaded, parsed
@@ -51,7 +53,8 @@ python3 -m http.server -d site
 
 Write `btd/laender/<land>.py` with `download(dest, wahlperiode)` and
 `load_term(data_dir, wahlperiode)` returning `btd.parse` records, register it
-in `btd/laender/__init__.py`, and add tests under `tests/`. Fraktionen are read
+in `btd/laender/__init__.py` (including its cabinets in `regierungen`, see
+`btd/regierungen.py`), and add tests under `tests/`. Fraktionen are read
 from the parsed speeches; the `/land/` pages need no changes. Party names the
 site has not seen yet need an entry in `PARTY_COLORS` (`btd/frames.py`) and
 `GRAMMAR` (`site/charts.js`).

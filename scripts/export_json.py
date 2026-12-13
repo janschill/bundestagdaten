@@ -16,6 +16,8 @@ import pandas as pd
 from btd.frames import FRAKTIONEN_BY_WP, PARTY_COLORS, build_frames, interaction_matrix, load_frames
 from btd.laender import LAENDER, Land
 from btd.parse_legacy import load_archive, modern_sitting_counts
+from btd.regierungen import BUNDESTAG as BUNDESTAG_REGIERUNGEN
+from btd.regierungen import Regierung, regierungsfraktionen, regierungsphasen
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data" / "protocols"
@@ -64,15 +66,43 @@ def period_series(
     }
 
 
-def export_wahlperiode(wp: int, speeches: pd.DataFrame, events: pd.DataFrame, fraktionen: list[str], out: Path) -> dict:
+def export_wahlperiode(
+    wp: int,
+    speeches: pd.DataFrame,
+    events: pd.DataFrame,
+    fraktionen: list[str],
+    out: Path,
+    regierungen: tuple[Regierung, ...],
+    laufend: bool,
+) -> dict:
+    """Write one Wahlperiode's JSON files to `out`; returns its meta.json entry.
+
+    `laufend` marks the running Wahlperiode: its government timeline extends to
+    today, so a cabinet newer than the latest protocol still shows.
+    """
+    von = speeches["date"].min().strftime("%Y-%m-%d")
+    bis = speeches["date"].max().strftime("%Y-%m-%d")
+    heute = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    phasen = regierungsphasen(regierungen, von, max(bis, heute) if laufend else bis)
+    if laufend and phasen:
+        phasen[-1]["laufend"] = True
 
     write(out / "matrices.json", {
         "fraktionen": fraktionen,
-        "colors": {p: PARTY_COLORS[p] for p in fraktionen},
+        # governing parties may have left parliament (FDP in Sachsen-Anhalt WP9)
+        "colors": {
+            p: PARTY_COLORS[p] for p in [*fraktionen, *(q for ph in phasen for q in ph["parteien"])] if p in PARTY_COLORS
+        },
         # rows: party of the speaker on the lectern, cols: fraktion reacting;
         # values: weighted events per speech held (see interaction_matrix)
         "beifall": matrix_rows(interaction_matrix(events, speeches, "beifall", fraktionen)),
         "zuruf": matrix_rows(interaction_matrix(events, speeches, "zuruf", fraktionen)),
+        # cabinets in office during the Wahlperiode; the charts mark the fraktionen
+        # of the longest-serving cabinet within the protocolled sittings
+        "regierung": phasen,
+        "regierungsfraktionen": [
+            p for p in regierungsfraktionen(regierungsphasen(regierungen, von, bis)) if p in fraktionen
+        ],
     })
 
     spoken = speeches.groupby(["speaker", "party"]).agg(
@@ -222,8 +252,8 @@ def export_wahlperiode(wp: int, speeches: pd.DataFrame, events: pd.DataFrame, fr
         "sitzungen": int(speeches["sitzung"].nunique()),
         "reden": int(len(speeches)),
         "ereignisse": int(len(events)),
-        "von": speeches["date"].min().strftime("%Y-%m-%d"),
-        "bis": speeches["date"].max().strftime("%Y-%m-%d"),
+        "von": von,
+        "bis": bis,
         "fraktionen": fraktionen,
     }
 
@@ -318,7 +348,8 @@ def export_land(land: Land) -> list[dict]:
             continue
         sdf, edf = build_frames(speeches, events)
         fraktionen = landtag_fraktionen(sdf)
-        wahlperioden.append(export_wahlperiode(wp, sdf, edf, fraktionen, out / f"wp{wp}"))
+        laufend = wp == max(land.wahlperioden)
+        wahlperioden.append(export_wahlperiode(wp, sdf, edf, fraktionen, out / f"wp{wp}", land.regierungen, laufend))
         hinweis = " ".join(filter(None, [land.hinweis, land.hinweise_wp.get(wp, "")]))
         write_wp_page(page_root / "wp" / str(wp), wp, land.parlament, out, back="../../../", hinweis=hinweis)
     if not wahlperioden:
@@ -362,7 +393,11 @@ def export() -> None:
     all_speeches, all_events = [], []
     for wp in present:
         speeches, events = load_frames(DATA_DIR, wp)
-        wahlperioden.append(export_wahlperiode(wp, speeches, events, FRAKTIONEN_BY_WP[wp], OUT_DIR / f"wp{wp}"))
+        wahlperioden.append(
+            export_wahlperiode(
+                wp, speeches, events, FRAKTIONEN_BY_WP[wp], OUT_DIR / f"wp{wp}", BUNDESTAG_REGIERUNGEN, wp == present[-1]
+            )
+        )
         all_speeches.append(speeches)
         all_events.append(events)
 

@@ -4,7 +4,7 @@ import {
   GRAMMAR, TREND_COLORS,
   fmt1, fmtInt, fmtPct, fmtDate, fmtMonth,
   fetchJson, quarterLabel, quoteItem,
-  renderBars, renderLineChart, renderMatrix, renderPartyLegend,
+  renderBars, renderLineChart, renderMatrix, renderPartyLegend, renderRegierung,
 } from "./charts.js";
 
 async function loadWahlperiode(info) {
@@ -23,6 +23,7 @@ async function loadWahlperiode(info) {
   detail.href = `wp/${info.wp}/`;
   detail.hidden = false;
 
+  renderRegierung("regierung", matrices.regierung, matrices.colors);
   renderMatrix("beifall", matrices);
   renderMatrix("zuruf", matrices);
 

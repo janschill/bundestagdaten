@@ -6,7 +6,7 @@ import {
   GRAMMAR, TREND_COLORS,
   fmt1, fmtInt, fmtPct, fmtDate, fmtMonth,
   fetchJson, setDataBase, quoteItem,
-  renderBars, renderLineChart, renderMatrix,
+  renderBars, renderLineChart, renderMatrix, renderRegierung, regierungMarks,
 } from "./charts.js";
 
 setDataBase(document.body.dataset.base);
@@ -163,8 +163,10 @@ async function main() {
   document.getElementById("stat-ereignisse").textContent = fmtInt.format(info.ereignisse);
   document.getElementById("stats").hidden = false;
 
+  renderRegierung("regierung", matrices.regierung, matrices.colors);
   renderMatrix("beifall", matrices);
   renderMatrix("zuruf", matrices);
+  const marks = regierungMarks(matrices.regierung, verlauf.monate);
 
   // labels are "YYYY-MM"; tick the first month and every January
   const monthTick = (m, i) => (i === 0 || m.endsWith("-01") ? m.slice(0, 4) : null);
@@ -175,6 +177,7 @@ async function main() {
     labels: verlauf.monate,
     xTick: monthTick,
     tooltipTitle: monthTitle,
+    marks,
     format: (v) => fmtPct.format(v),
     series: [{ name: "fraktionsübergreifend", color: TREND_COLORS[0], values: verlauf.beifall_fremd_anteil }],
   });
@@ -183,6 +186,7 @@ async function main() {
     labels: verlauf.monate,
     xTick: monthTick,
     tooltipTitle: monthTitle,
+    marks,
     format: (v) => fmt1.format(v),
     series: [
       { name: "Beifall", color: TREND_COLORS[0], values: verlauf.beifall_pro_rede },
@@ -195,6 +199,7 @@ async function main() {
     labels: verlauf.monate,
     xTick: monthTick,
     tooltipTitle: monthTitle,
+    marks,
     format: (v) => fmt1.format(v),
     series: verlauf.fraktionen.map((p) => ({
       name: p,
@@ -208,6 +213,7 @@ async function main() {
     renderLineChart("chart-dyaden", {
       labels: verlauf.monate,
       xTick: monthTick,
+      marks,
       tooltipTitle: (i) => `Reden ${GRAMMAR[toParty].gen} · ${fmtMonth.format(new Date(`${verlauf.monate[i]}-01`))}`,
       format: (v) => fmt1.format(v),
       series: verlauf.fraktionen.map((p) => ({

@@ -13,6 +13,7 @@ from pathlib import Path
 
 from btd.laender import sachsen_anhalt
 from btd.parse import KommentarEvent, Speech
+from btd.regierungen import Regierung
 
 
 @dataclass(frozen=True)
@@ -27,6 +28,7 @@ class Land:
     load_term: Callable[[Path, int], tuple[list[Speech], list[KommentarEvent]]] | None = None
     hinweis: str = ""  # Land-specific note on the protocol notation, shown on its pages
     hinweise_wp: dict[int, str] = field(default_factory=dict)  # notes for single Wahlperioden
+    regierungen: tuple[Regierung, ...] = ()  # cabinets, oldest first (see btd.regierungen)
 
     @property
     def available(self) -> bool:
@@ -58,6 +60,12 @@ LAENDER = [
             "Der Landtag von Sachsen-Anhalt protokolliert neben Beifall auch „Zustimmung“. "
             "Sie ist in den Beifall-Auswertungen nicht enthalten. "
             "Quelle sind die Stenografischen Berichte als PDF."
+        ),
+        regierungen=(
+            Regierung("2016-04-25", ("CDU", "SPD", "Grüne"), "Haseloff II"),
+            Regierung("2021-09-16", ("CDU", "SPD", "FDP"), "Haseloff III"),
+            Regierung("2026-01-28", ("CDU", "SPD", "FDP"), "Schulze"),
+            Regierung("2026-12-08", ("AfD",), "Siegmund (Minderheit)"),
         ),
         hinweise_wp={
             8: (

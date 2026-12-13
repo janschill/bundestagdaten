@@ -13,7 +13,8 @@
   "AfD": "#0090c9",
   "Grüne": "#3d8a26",
   "Linke": "#b0308a",
-  "BSW": "#7d254f"
+  "BSW": "#7d254f",
+  "FDP": "#b58900"
  },
  "beifall": [
   [
@@ -114,5 +115,30 @@
    0.66,
    0.0
   ]
+ ],
+ "regierung": [
+  {
+   "von": "2026-10-06",
+   "bis": "2026-12-07",
+   "parteien": [
+    "CDU",
+    "SPD",
+    "FDP"
+   ],
+   "name": "Schulze"
+  },
+  {
+   "von": "2026-12-08",
+   "bis": "2026-12-13",
+   "parteien": [
+    "AfD"
+   ],
+   "name": "Siegmund (Minderheit)",
+   "laufend": true
+  }
+ ],
+ "regierungsfraktionen": [
+  "CDU",
+  "SPD"
  ]
 }

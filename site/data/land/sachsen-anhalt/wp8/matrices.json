@@ -114,5 +114,42 @@
    0.14,
    0.17
   ]
+ ],
+ "regierung": [
+  {
+   "von": "2021-07-06",
+   "bis": "2021-09-15",
+   "parteien": [
+    "CDU",
+    "SPD",
+    "Grüne"
+   ],
+   "name": "Haseloff II"
+  },
+  {
+   "von": "2021-09-16",
+   "bis": "2026-01-27",
+   "parteien": [
+    "CDU",
+    "SPD",
+    "FDP"
+   ],
+   "name": "Haseloff III"
+  },
+  {
+   "von": "2026-01-28",
+   "bis": "2026-06-26",
+   "parteien": [
+    "CDU",
+    "SPD",
+    "FDP"
+   ],
+   "name": "Schulze"
+  }
+ ],
+ "regierungsfraktionen": [
+  "CDU",
+  "SPD",
+  "FDP"
  ]
 }

@@ -52,6 +52,7 @@
       <div class="stat"><div class="value" id="stat-reden"></div><div class="label">Reden</div></div>
       <div class="stat"><div class="value" id="stat-ereignisse"></div><div class="label">protokollierte Reaktionen</div></div>
     </div>
+    <div class="regierung" id="regierung" hidden></div>
   </div>
 
   <section aria-labelledby="beifall-h">
@@ -59,7 +60,7 @@
     <p class="section-sub">Gewichtete Beifall-Ereignisse je 1.000 Wörter Redetext: wer applaudiert wem.</p>
     <div class="matrix-wrap">
       <div class="matrix" id="matrix-beifall" aria-label="Beifall-Matrix"></div>
-      <p class="axis-hint">Zeile: Fraktion am Rednerpult · Spalte: applaudierende Fraktion · Ereignisse je 1.000 Wörter · dunkler = mehr</p>
+      <p class="axis-hint">Zeile: Fraktion am Rednerpult · Spalte: applaudierende Fraktion · Ereignisse je 1.000 Wörter · dunkler = mehr · <span class="gov-key">Regierungsfraktion</span></p>
     </div>
     <p class="reading" id="reading-beifall" aria-live="polite"></p>
   </section>
@@ -69,7 +70,7 @@
     <p class="section-sub">Protokollierte Zurufe und Zwischenrufe je 1.000 Wörter: wer ruft bei wem dazwischen. Zurufe sind mehrdeutig, von Empörung bis Zustimmung.</p>
     <div class="matrix-wrap">
       <div class="matrix" id="matrix-zuruf" aria-label="Zuruf-Matrix"></div>
-      <p class="axis-hint">Zeile: Fraktion am Rednerpult · Spalte: rufende Fraktion · Ereignisse je 1.000 Wörter · dunkler = mehr</p>
+      <p class="axis-hint">Zeile: Fraktion am Rednerpult · Spalte: rufende Fraktion · Ereignisse je 1.000 Wörter · dunkler = mehr · <span class="gov-key">Regierungsfraktion</span></p>
     </div>
     <p class="reading" id="reading-zuruf" aria-live="polite"></p>
   </section>

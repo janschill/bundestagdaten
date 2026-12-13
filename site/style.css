@@ -252,3 +252,21 @@ h2 { font-size: 1.45rem; letter-spacing: -0.01em; margin: 0 0 0.35rem; }
 .land .wps { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 0.4rem; font-size: 0.85rem; }
 .land.pending { background: var(--panel); border-style: dashed; }
 .land.pending h3, .land.pending p { color: var(--muted); }
+
+/* government: hero line per cabinet, and a dot on governing fraktionen in the matrices */
+
+.regierung { display: flex; gap: 0.75rem; align-items: baseline; flex-wrap: wrap; margin-top: 1.25rem; font-size: 0.88rem; }
+.regierung-title { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+.regierung ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.3rem; }
+.regierung li { display: flex; gap: 0.75rem; flex-wrap: wrap; align-items: baseline; }
+.regierung-parteien { display: inline-flex; gap: 0.6rem; font-weight: 600; }
+.regierung .chip { display: inline-flex; align-items: center; gap: 0.3rem; }
+.regierung .swatch { width: 0.6rem; height: 0.6rem; border-radius: 50%; display: inline-block; }
+.regierung-zeit { color: var(--muted); }
+
+.matrix .gov::after, .gov-key::before {
+  content: ""; display: inline-block; width: 0.42em; height: 0.42em; border-radius: 50%;
+  background: var(--ink2); vertical-align: 0.15em;
+}
+.matrix .gov::after { margin-left: 0.3em; }
+.gov-key::before { margin-right: 0.3em; }
