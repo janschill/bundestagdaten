@@ -1,5 +1,6 @@
-// Per-Wahlperiode drill-down page (/wp/<N>/). The WP number comes from
-// <body data-wp>; data is fetched from the shared site/data/ tree.
+// Per-Wahlperiode drill-down page, for the Bundestag (/wp/<N>/) and the
+// Landtage (/land/<slug>/wp/<N>/). The WP number comes from <body data-wp>,
+// the parliament's data tree from <body data-base>.
 
 import {
   GRAMMAR, TREND_COLORS,
@@ -8,7 +9,7 @@ import {
   renderBars, renderLineChart, renderMatrix,
 } from "./charts.js";
 
-setDataBase("../../data/");
+setDataBase(document.body.dataset.base);
 const WP = document.body.dataset.wp;
 
 // --- sortable table

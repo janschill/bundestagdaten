@@ -18,6 +18,9 @@ jobs:
 
       - run: uv sync
 
+      # Landtag protocols are PDFs; the downloader extracts their text
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils
+
       # raw XMLs are never committed; the cache carries them between runs and
       # the download script only fetches what is missing
       - uses: actions/cache@v4
@@ -29,5 +32,17 @@ jobs:
           restore-keys: |
             protocols-
 
+      # separate entry so the Bundestag cache above keeps its version hash
+      - uses: actions/cache@v4
+        with:
+          path: data/landtage
+          key: landtage-${{ github.run_id }}
+          restore-keys: |
+            landtage-
+
       - run: uv run scripts/download_protocols.py {1..21}
         shell: bash
+
+      # a Landtag site outage must not fail the job (and skip the Bundestag cache save)
+      - run: uv run scripts/download_laender.py
+        continue-on-error: true

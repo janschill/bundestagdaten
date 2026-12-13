@@ -4,7 +4,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from btd.parse import load_term
+from btd.parse import KommentarEvent, Speech, load_term
 
 # canonical display order, filtered per Wahlperiode so matrices stay comparable
 FRAKTIONEN_BY_WP = {
@@ -18,6 +18,7 @@ FRAKTIONEN = FRAKTIONEN_BY_WP[21]
 # FDP dark mustard and fraktionslos gray are deliberate — every chart direct-labels)
 PARTY_COLORS = {
     "CDU/CSU": "#333333",
+    "CDU": "#333333",
     "SPD": "#d61f2e",
     "AfD": "#0090c9",
     "FDP": "#b58900",
@@ -29,8 +30,15 @@ PARTY_COLORS = {
 
 
 def load_frames(data_dir: Path, wahlperiode: int = 21) -> tuple[pd.DataFrame, pd.DataFrame]:
-    """Return (speeches, events) DataFrames; events are joined with speech metadata."""
-    speeches, events = load_term(data_dir, wahlperiode)
+    """Return the Bundestag (speeches, events) DataFrames of one Wahlperiode."""
+    return build_frames(*load_term(data_dir, wahlperiode))
+
+
+def build_frames(speeches: list[Speech], events: list[KommentarEvent]) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Return (speeches, events) DataFrames; events are joined with speech metadata.
+
+    Works for any parliament whose parser emits btd.parse records.
+    """
     sdf = pd.DataFrame([vars(s) for s in speeches])
     sdf["date"] = pd.to_datetime(sdf["date"], format="%d.%m.%Y")
     edf = pd.DataFrame([vars(e) for e in events])

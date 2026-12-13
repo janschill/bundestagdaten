@@ -1,0 +1,946 @@
+[
+ {
+  "nr": 1,
+  "datum": "2021-07-06",
+  "reden": 7,
+  "beifall": 2,
+  "zurufe": 1,
+  "lachen": 0
+ },
+ {
+  "nr": 2,
+  "datum": "2021-09-16",
+  "reden": 47,
+  "beifall": 55,
+  "zurufe": 35,
+  "lachen": 12
+ },
+ {
+  "nr": 3,
+  "datum": "2021-09-17",
+  "reden": 113,
+  "beifall": 75,
+  "zurufe": 86,
+  "lachen": 17
+ },
+ {
+  "nr": 4,
+  "datum": "2021-10-14",
+  "reden": 136,
+  "beifall": 71,
+  "zurufe": 100,
+  "lachen": 18
+ },
+ {
+  "nr": 5,
+  "datum": "2021-10-15",
+  "reden": 149,
+  "beifall": 107,
+  "zurufe": 182,
+  "lachen": 20
+ },
+ {
+  "nr": 6,
+  "datum": "2021-11-18",
+  "reden": 217,
+  "beifall": 105,
+  "zurufe": 187,
+  "lachen": 29
+ },
+ {
+  "nr": 7,
+  "datum": "2021-11-19",
+  "reden": 144,
+  "beifall": 106,
+  "zurufe": 229,
+  "lachen": 30
+ },
+ {
+  "nr": 8,
+  "datum": "2021-12-14",
+  "reden": 177,
+  "beifall": 113,
+  "zurufe": 176,
+  "lachen": 28
+ },
+ {
+  "nr": 9,
+  "datum": "2021-12-15",
+  "reden": 70,
+  "beifall": 41,
+  "zurufe": 68,
+  "lachen": 16
+ },
+ {
+  "nr": 10,
+  "datum": "2021-12-16",
+  "reden": 74,
+  "beifall": 101,
+  "zurufe": 201,
+  "lachen": 36
+ },
+ {
+  "nr": 11,
+  "datum": "2022-01-27",
+  "reden": 209,
+  "beifall": 78,
+  "zurufe": 193,
+  "lachen": 24
+ },
+ {
+  "nr": 12,
+  "datum": "2022-01-28",
+  "reden": 133,
+  "beifall": 98,
+  "zurufe": 254,
+  "lachen": 45
+ },
+ {
+  "nr": 13,
+  "datum": "2022-02-24",
+  "reden": 209,
+  "beifall": 108,
+  "zurufe": 256,
+  "lachen": 35
+ },
+ {
+  "nr": 14,
+  "datum": "2022-02-25",
+  "reden": 155,
+  "beifall": 110,
+  "zurufe": 271,
+  "lachen": 43
+ },
+ {
+  "nr": 15,
+  "datum": "2022-03-07",
+  "reden": 21,
+  "beifall": 13,
+  "zurufe": 74,
+  "lachen": 13
+ },
+ {
+  "nr": 16,
+  "datum": "2022-03-24",
+  "reden": 201,
+  "beifall": 92,
+  "zurufe": 265,
+  "lachen": 37
+ },
+ {
+  "nr": 17,
+  "datum": "2022-03-25",
+  "reden": 100,
+  "beifall": 63,
+  "zurufe": 135,
+  "lachen": 23
+ },
+ {
+  "nr": 18,
+  "datum": "2022-04-28",
+  "reden": 215,
+  "beifall": 133,
+  "zurufe": 163,
+  "lachen": 24
+ },
+ {
+  "nr": 19,
+  "datum": "2022-04-29",
+  "reden": 156,
+  "beifall": 177,
+  "zurufe": 215,
+  "lachen": 51
+ },
+ {
+  "nr": 20,
+  "datum": "2022-05-18",
+  "reden": 163,
+  "beifall": 154,
+  "zurufe": 185,
+  "lachen": 63
+ },
+ {
+  "nr": 21,
+  "datum": "2022-05-19",
+  "reden": 179,
+  "beifall": 253,
+  "zurufe": 334,
+  "lachen": 54
+ },
+ {
+  "nr": 22,
+  "datum": "2022-06-21",
+  "reden": 103,
+  "beifall": 50,
+  "zurufe": 71,
+  "lachen": 13
+ },
+ {
+  "nr": 23,
+  "datum": "2022-06-22",
+  "reden": 164,
+  "beifall": 145,
+  "zurufe": 158,
+  "lachen": 30
+ },
+ {
+  "nr": 24,
+  "datum": "2022-06-23",
+  "reden": 143,
+  "beifall": 186,
+  "zurufe": 208,
+  "lachen": 38
+ },
+ {
+  "nr": 25,
+  "datum": "2022-09-07",
+  "reden": 171,
+  "beifall": 179,
+  "zurufe": 182,
+  "lachen": 29
+ },
+ {
+  "nr": 26,
+  "datum": "2022-09-08",
+  "reden": 223,
+  "beifall": 199,
+  "zurufe": 338,
+  "lachen": 40
+ },
+ {
+  "nr": 27,
+  "datum": "2022-10-12",
+  "reden": 181,
+  "beifall": 201,
+  "zurufe": 202,
+  "lachen": 62
+ },
+ {
+  "nr": 28,
+  "datum": "2022-10-13",
+  "reden": 143,
+  "beifall": 161,
+  "zurufe": 205,
+  "lachen": 26
+ },
+ {
+  "nr": 29,
+  "datum": "2022-11-17",
+  "reden": 176,
+  "beifall": 137,
+  "zurufe": 230,
+  "lachen": 34
+ },
+ {
+  "nr": 30,
+  "datum": "2022-11-18",
+  "reden": 173,
+  "beifall": 272,
+  "zurufe": 246,
+  "lachen": 46
+ },
+ {
+  "nr": 31,
+  "datum": "2022-12-13",
+  "reden": 119,
+  "beifall": 54,
+  "zurufe": 62,
+  "lachen": 21
+ },
+ {
+  "nr": 32,
+  "datum": "2022-12-14",
+  "reden": 162,
+  "beifall": 182,
+  "zurufe": 345,
+  "lachen": 42
+ },
+ {
+  "nr": 33,
+  "datum": "2022-12-15",
+  "reden": 156,
+  "beifall": 161,
+  "zurufe": 296,
+  "lachen": 66
+ },
+ {
+  "nr": 34,
+  "datum": "2023-01-26",
+  "reden": 224,
+  "beifall": 214,
+  "zurufe": 292,
+  "lachen": 49
+ },
+ {
+  "nr": 35,
+  "datum": "2023-01-27",
+  "reden": 165,
+  "beifall": 248,
+  "zurufe": 285,
+  "lachen": 52
+ },
+ {
+  "nr": 36,
+  "datum": "2023-02-23",
+  "reden": 169,
+  "beifall": 161,
+  "zurufe": 131,
+  "lachen": 18
+ },
+ {
+  "nr": 37,
+  "datum": "2023-02-24",
+  "reden": 71,
+  "beifall": 92,
+  "zurufe": 74,
+  "lachen": 14
+ },
+ {
+  "nr": 38,
+  "datum": "2023-03-22",
+  "reden": 148,
+  "beifall": 199,
+  "zurufe": 232,
+  "lachen": 45
+ },
+ {
+  "nr": 39,
+  "datum": "2023-03-23",
+  "reden": 136,
+  "beifall": 321,
+  "zurufe": 238,
+  "lachen": 50
+ },
+ {
+  "nr": 40,
+  "datum": "2023-04-27",
+  "reden": 172,
+  "beifall": 117,
+  "zurufe": 163,
+  "lachen": 23
+ },
+ {
+  "nr": 41,
+  "datum": "2023-04-28",
+  "reden": 155,
+  "beifall": 188,
+  "zurufe": 204,
+  "lachen": 39
+ },
+ {
+  "nr": 42,
+  "datum": "2023-06-01",
+  "reden": 194,
+  "beifall": 181,
+  "zurufe": 314,
+  "lachen": 25
+ },
+ {
+  "nr": 43,
+  "datum": "2023-06-02",
+  "reden": 179,
+  "beifall": 193,
+  "zurufe": 284,
+  "lachen": 40
+ },
+ {
+  "nr": 44,
+  "datum": "2023-06-28",
+  "reden": 104,
+  "beifall": 94,
+  "zurufe": 133,
+  "lachen": 10
+ },
+ {
+  "nr": 45,
+  "datum": "2023-06-29",
+  "reden": 189,
+  "beifall": 230,
+  "zurufe": 224,
+  "lachen": 21
+ },
+ {
+  "nr": 46,
+  "datum": "2023-06-30",
+  "reden": 47,
+  "beifall": 114,
+  "zurufe": 82,
+  "lachen": 12
+ },
+ {
+  "nr": 47,
+  "datum": "2023-09-07",
+  "reden": 201,
+  "beifall": 179,
+  "zurufe": 254,
+  "lachen": 56
+ },
+ {
+  "nr": 48,
+  "datum": "2023-09-08",
+  "reden": 183,
+  "beifall": 219,
+  "zurufe": 357,
+  "lachen": 62
+ },
+ {
+  "nr": 49,
+  "datum": "2023-10-12",
+  "reden": 41,
+  "beifall": 10,
+  "zurufe": 15,
+  "lachen": 0
+ },
+ {
+  "nr": 50,
+  "datum": "2023-10-13",
+  "reden": 133,
+  "beifall": 255,
+  "zurufe": 321,
+  "lachen": 43
+ },
+ {
+  "nr": 51,
+  "datum": "2023-11-09",
+  "reden": 156,
+  "beifall": 234,
+  "zurufe": 214,
+  "lachen": 22
+ },
+ {
+  "nr": 52,
+  "datum": "2023-11-10",
+  "reden": 146,
+  "beifall": 173,
+  "zurufe": 219,
+  "lachen": 46
+ },
+ {
+  "nr": 53,
+  "datum": "2023-12-11",
+  "reden": 44,
+  "beifall": 34,
+  "zurufe": 69,
+  "lachen": 5
+ },
+ {
+  "nr": 54,
+  "datum": "2023-12-12",
+  "reden": 193,
+  "beifall": 171,
+  "zurufe": 337,
+  "lachen": 54
+ },
+ {
+  "nr": 55,
+  "datum": "2023-12-13",
+  "reden": 115,
+  "beifall": 137,
+  "zurufe": 111,
+  "lachen": 16
+ },
+ {
+  "nr": 56,
+  "datum": "2023-12-14",
+  "reden": 111,
+  "beifall": 109,
+  "zurufe": 209,
+  "lachen": 43
+ },
+ {
+  "nr": 57,
+  "datum": "2024-01-25",
+  "reden": 258,
+  "beifall": 312,
+  "zurufe": 394,
+  "lachen": 63
+ },
+ {
+  "nr": 58,
+  "datum": "2024-01-26",
+  "reden": 94,
+  "beifall": 93,
+  "zurufe": 83,
+  "lachen": 9
+ },
+ {
+  "nr": 59,
+  "datum": "2024-02-21",
+  "reden": 195,
+  "beifall": 176,
+  "zurufe": 225,
+  "lachen": 29
+ },
+ {
+  "nr": 60,
+  "datum": "2024-02-22",
+  "reden": 49,
+  "beifall": 116,
+  "zurufe": 101,
+  "lachen": 27
+ },
+ {
+  "nr": 61,
+  "datum": "2024-02-23",
+  "reden": 129,
+  "beifall": 137,
+  "zurufe": 224,
+  "lachen": 39
+ },
+ {
+  "nr": 62,
+  "datum": "2024-03-20",
+  "reden": 163,
+  "beifall": 152,
+  "zurufe": 293,
+  "lachen": 74
+ },
+ {
+  "nr": 63,
+  "datum": "2024-03-21",
+  "reden": 180,
+  "beifall": 268,
+  "zurufe": 329,
+  "lachen": 54
+ },
+ {
+  "nr": 64,
+  "datum": "2024-04-23",
+  "reden": 68,
+  "beifall": 69,
+  "zurufe": 91,
+  "lachen": 16
+ },
+ {
+  "nr": 65,
+  "datum": "2024-04-24",
+  "reden": 147,
+  "beifall": 267,
+  "zurufe": 301,
+  "lachen": 44
+ },
+ {
+  "nr": 66,
+  "datum": "2024-04-25",
+  "reden": 230,
+  "beifall": 247,
+  "zurufe": 417,
+  "lachen": 80
+ },
+ {
+  "nr": 67,
+  "datum": "2024-06-11",
+  "reden": 125,
+  "beifall": 90,
+  "zurufe": 110,
+  "lachen": 17
+ },
+ {
+  "nr": 68,
+  "datum": "2024-06-12",
+  "reden": 153,
+  "beifall": 177,
+  "zurufe": 285,
+  "lachen": 16
+ },
+ {
+  "nr": 69,
+  "datum": "2024-06-13",
+  "reden": 91,
+  "beifall": 62,
+  "zurufe": 137,
+  "lachen": 16
+ },
+ {
+  "nr": 70,
+  "datum": "2024-08-22",
+  "reden": 225,
+  "beifall": 195,
+  "zurufe": 245,
+  "lachen": 42
+ },
+ {
+  "nr": 71,
+  "datum": "2024-08-23",
+  "reden": 146,
+  "beifall": 241,
+  "zurufe": 228,
+  "lachen": 29
+ },
+ {
+  "nr": 72,
+  "datum": "2024-09-19",
+  "reden": 178,
+  "beifall": 198,
+  "zurufe": 229,
+  "lachen": 23
+ },
+ {
+  "nr": 73,
+  "datum": "2024-09-20",
+  "reden": 155,
+  "beifall": 180,
+  "zurufe": 157,
+  "lachen": 39
+ },
+ {
+  "nr": 74,
+  "datum": "2024-10-23",
+  "reden": 31,
+  "beifall": 58,
+  "zurufe": 80,
+  "lachen": 9
+ },
+ {
+  "nr": 75,
+  "datum": "2024-10-24",
+  "reden": 158,
+  "beifall": 305,
+  "zurufe": 241,
+  "lachen": 29
+ },
+ {
+  "nr": 76,
+  "datum": "2024-10-25",
+  "reden": 95,
+  "beifall": 80,
+  "zurufe": 93,
+  "lachen": 21
+ },
+ {
+  "nr": 77,
+  "datum": "2024-11-20",
+  "reden": 166,
+  "beifall": 167,
+  "zurufe": 285,
+  "lachen": 44
+ },
+ {
+  "nr": 78,
+  "datum": "2024-11-21",
+  "reden": 194,
+  "beifall": 190,
+  "zurufe": 341,
+  "lachen": 67
+ },
+ {
+  "nr": 79,
+  "datum": "2024-12-17",
+  "reden": 176,
+  "beifall": 165,
+  "zurufe": 184,
+  "lachen": 21
+ },
+ {
+  "nr": 80,
+  "datum": "2024-12-18",
+  "reden": 171,
+  "beifall": 194,
+  "zurufe": 339,
+  "lachen": 33
+ },
+ {
+  "nr": 81,
+  "datum": "2024-12-19",
+  "reden": 73,
+  "beifall": 95,
+  "zurufe": 147,
+  "lachen": 17
+ },
+ {
+  "nr": 82,
+  "datum": "2025-01-22",
+  "reden": 247,
+  "beifall": 277,
+  "zurufe": 289,
+  "lachen": 72
+ },
+ {
+  "nr": 83,
+  "datum": "2025-01-23",
+  "reden": 149,
+  "beifall": 108,
+  "zurufe": 153,
+  "lachen": 13
+ },
+ {
+  "nr": 84,
+  "datum": "2025-02-20",
+  "reden": 221,
+  "beifall": 245,
+  "zurufe": 435,
+  "lachen": 80
+ },
+ {
+  "nr": 85,
+  "datum": "2025-02-21",
+  "reden": 150,
+  "beifall": 242,
+  "zurufe": 295,
+  "lachen": 50
+ },
+ {
+  "nr": 86,
+  "datum": "2025-03-27",
+  "reden": 217,
+  "beifall": 208,
+  "zurufe": 306,
+  "lachen": 55
+ },
+ {
+  "nr": 87,
+  "datum": "2025-03-28",
+  "reden": 216,
+  "beifall": 205,
+  "zurufe": 236,
+  "lachen": 36
+ },
+ {
+  "nr": 88,
+  "datum": "2025-05-13",
+  "reden": 179,
+  "beifall": 160,
+  "zurufe": 242,
+  "lachen": 42
+ },
+ {
+  "nr": 89,
+  "datum": "2025-05-14",
+  "reden": 118,
+  "beifall": 165,
+  "zurufe": 208,
+  "lachen": 38
+ },
+ {
+  "nr": 90,
+  "datum": "2025-06-11",
+  "reden": 164,
+  "beifall": 163,
+  "zurufe": 194,
+  "lachen": 39
+ },
+ {
+  "nr": 91,
+  "datum": "2025-06-12",
+  "reden": 204,
+  "beifall": 280,
+  "zurufe": 452,
+  "lachen": 64
+ },
+ {
+  "nr": 92,
+  "datum": "2025-06-13",
+  "reden": 89,
+  "beifall": 108,
+  "zurufe": 111,
+  "lachen": 18
+ },
+ {
+  "nr": 93,
+  "datum": "2025-08-21",
+  "reden": 166,
+  "beifall": 145,
+  "zurufe": 156,
+  "lachen": 15
+ },
+ {
+  "nr": 94,
+  "datum": "2025-08-22",
+  "reden": 149,
+  "beifall": 189,
+  "zurufe": 238,
+  "lachen": 58
+ },
+ {
+  "nr": 95,
+  "datum": "2025-09-10",
+  "reden": 97,
+  "beifall": 73,
+  "zurufe": 159,
+  "lachen": 16
+ },
+ {
+  "nr": 96,
+  "datum": "2025-09-11",
+  "reden": 195,
+  "beifall": 272,
+  "zurufe": 222,
+  "lachen": 49
+ },
+ {
+  "nr": 97,
+  "datum": "2025-09-12",
+  "reden": 112,
+  "beifall": 138,
+  "zurufe": 198,
+  "lachen": 54
+ },
+ {
+  "nr": 98,
+  "datum": "2025-10-09",
+  "reden": 46,
+  "beifall": 19,
+  "zurufe": 21,
+  "lachen": 5
+ },
+ {
+  "nr": 99,
+  "datum": "2025-10-10",
+  "reden": 192,
+  "beifall": 207,
+  "zurufe": 272,
+  "lachen": 83
+ },
+ {
+  "nr": 100,
+  "datum": "2025-11-13",
+  "reden": 186,
+  "beifall": 144,
+  "zurufe": 181,
+  "lachen": 29
+ },
+ {
+  "nr": 101,
+  "datum": "2025-11-14",
+  "reden": 164,
+  "beifall": 195,
+  "zurufe": 253,
+  "lachen": 53
+ },
+ {
+  "nr": 102,
+  "datum": "2025-12-16",
+  "reden": 186,
+  "beifall": 152,
+  "zurufe": 172,
+  "lachen": 48
+ },
+ {
+  "nr": 103,
+  "datum": "2025-12-17",
+  "reden": 184,
+  "beifall": 207,
+  "zurufe": 265,
+  "lachen": 46
+ },
+ {
+  "nr": 104,
+  "datum": "2025-12-18",
+  "reden": 130,
+  "beifall": 272,
+  "zurufe": 246,
+  "lachen": 46
+ },
+ {
+  "nr": 105,
+  "datum": "2026-01-28",
+  "reden": 209,
+  "beifall": 247,
+  "zurufe": 314,
+  "lachen": 46
+ },
+ {
+  "nr": 106,
+  "datum": "2026-01-29",
+  "reden": 237,
+  "beifall": 286,
+  "zurufe": 470,
+  "lachen": 100
+ },
+ {
+  "nr": 107,
+  "datum": "2026-03-03",
+  "reden": 83,
+  "beifall": 148,
+  "zurufe": 196,
+  "lachen": 47
+ },
+ {
+  "nr": 108,
+  "datum": "2026-03-04",
+  "reden": 166,
+  "beifall": 225,
+  "zurufe": 204,
+  "lachen": 38
+ },
+ {
+  "nr": 109,
+  "datum": "2026-03-05",
+  "reden": 221,
+  "beifall": 282,
+  "zurufe": 348,
+  "lachen": 102
+ },
+ {
+  "nr": 110,
+  "datum": "2026-04-20",
+  "reden": 55,
+  "beifall": 78,
+  "zurufe": 98,
+  "lachen": 11
+ },
+ {
+  "nr": 111,
+  "datum": "2026-04-22",
+  "reden": 195,
+  "beifall": 252,
+  "zurufe": 407,
+  "lachen": 79
+ },
+ {
+  "nr": 112,
+  "datum": "2026-04-23",
+  "reden": 162,
+  "beifall": 193,
+  "zurufe": 256,
+  "lachen": 51
+ },
+ {
+  "nr": 113,
+  "datum": "2026-05-20",
+  "reden": 185,
+  "beifall": 214,
+  "zurufe": 265,
+  "lachen": 39
+ },
+ {
+  "nr": 114,
+  "datum": "2026-05-21",
+  "reden": 159,
+  "beifall": 168,
+  "zurufe": 219,
+  "lachen": 31
+ },
+ {
+  "nr": 115,
+  "datum": "2026-06-23",
+  "reden": 142,
+  "beifall": 238,
+  "zurufe": 360,
+  "lachen": 103
+ },
+ {
+  "nr": 116,
+  "datum": "2026-06-24",
+  "reden": 183,
+  "beifall": 191,
+  "zurufe": 154,
+  "lachen": 30
+ },
+ {
+  "nr": 117,
+  "datum": "2026-06-25",
+  "reden": 168,
+  "beifall": 385,
+  "zurufe": 409,
+  "lachen": 45
+ },
+ {
+  "nr": 118,
+  "datum": "2026-06-26",
+  "reden": 53,
+  "beifall": 111,
+  "zurufe": 52,
+  "lachen": 63
+ }
+]

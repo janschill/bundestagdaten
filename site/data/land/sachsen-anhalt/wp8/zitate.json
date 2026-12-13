@@ -1,0 +1,223 @@
+{
+ "gesamt": 20276,
+ "jahre": [
+  2021,
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "haeufig": [
+  {
+   "quote": "Ja!",
+   "n": 1140
+  },
+  {
+   "quote": "Nein!",
+   "n": 411
+  },
+  {
+   "quote": "Oh!",
+   "n": 358
+  },
+  {
+   "quote": "Genau!",
+   "n": 356
+  },
+  {
+   "quote": "Richtig!",
+   "n": 285
+  },
+  {
+   "quote": "Jawohl!",
+   "n": 277
+  },
+  {
+   "quote": "Doch!",
+   "n": 148
+  },
+  {
+   "quote": "Was?",
+   "n": 142
+  },
+  {
+   "quote": "Aha!",
+   "n": 130
+  },
+  {
+   "quote": "Sehr gut!",
+   "n": 104
+  },
+  {
+   "quote": "So ist es!",
+   "n": 88
+  },
+  {
+   "quote": "Ach!",
+   "n": 77
+  }
+ ],
+ "zuletzt": [
+  {
+   "quote": "Prüfen, prüfen, prüfen!",
+   "person": "Daniel Rausch",
+   "party": "AfD",
+   "to_speaker": "Karin Tschernich-Weiske",
+   "to_party": "CDU",
+   "date": "2026-06-26"
+  },
+  {
+   "quote": "Das haben wir doch schon!",
+   "person": "Kathrin Tarricone",
+   "party": "FDP",
+   "to_speaker": "Dorothea Frederking",
+   "to_party": "Grüne",
+   "date": "2026-06-26"
+  },
+  {
+   "quote": "Frau Frederking, das ist Ihre private Angelegenheit! Das können Sie ruhig so machen wie Sie wollen! Wir wollen das nicht wissen!",
+   "person": "Christian Hecht",
+   "party": "AfD",
+   "to_speaker": "Dorothea Frederking",
+   "to_party": "Grüne",
+   "date": "2026-06-26"
+  },
+  {
+   "quote": "Das ist doch nicht stichhaltig!",
+   "person": "Guido Kosmehl",
+   "party": "FDP",
+   "to_speaker": "Dorothea Frederking",
+   "to_party": "Grüne",
+   "date": "2026-06-26"
+  },
+  {
+   "quote": "Alle?",
+   "person": "Guido Kosmehl",
+   "party": "FDP",
+   "to_speaker": "Dorothea Frederking",
+   "to_party": "Grüne",
+   "date": "2026-06-26"
+  },
+  {
+   "quote": "Darüber entscheiden Fachleute! Wissenschaftliche Gutachten!",
+   "person": "Dorothea Frederking",
+   "party": "Grüne",
+   "to_speaker": "Alexander Räuscher",
+   "to_party": "CDU",
+   "date": "2026-06-26"
+  },
+  {
+   "quote": "Aber die Praxis ist doch eine andere! Die Erfahrung ist eine andere!",
+   "person": "Dorothea Frederking",
+   "party": "Grüne",
+   "to_speaker": "Alexander Räuscher",
+   "to_party": "CDU",
+   "date": "2026-06-26"
+  },
+  {
+   "quote": "Immer haben wir den gefunden! Den finden wir stets! Das ist halt ein anderer als Ihrer!",
+   "person": "Wolfgang Aldag",
+   "party": "Grüne",
+   "to_speaker": "Alexander Räuscher",
+   "to_party": "CDU",
+   "date": "2026-06-26"
+  },
+  {
+   "quote": "Ja, das stimmt!",
+   "person": "Olaf Meister",
+   "party": "Grüne",
+   "to_speaker": "Alexander Räuscher",
+   "to_party": "CDU",
+   "date": "2026-06-26"
+  },
+  {
+   "quote": "Ach?",
+   "person": "Andreas Silbersack",
+   "party": "FDP",
+   "to_speaker": "Dorothea Frederking",
+   "to_party": "Grüne",
+   "date": "2026-06-26"
+  },
+  {
+   "quote": "So ist es!",
+   "person": "Andreas Silbersack",
+   "party": "FDP",
+   "to_speaker": "Kathrin Tarricone",
+   "to_party": "FDP",
+   "date": "2026-06-26"
+  },
+  {
+   "quote": "Sehr gut!",
+   "person": "Konstantin Pott",
+   "party": "FDP",
+   "to_speaker": "Kathrin Tarricone",
+   "to_party": "FDP",
+   "date": "2026-06-26"
+  },
+  {
+   "quote": "Das stimmt!",
+   "person": "Andreas Silbersack",
+   "party": "FDP",
+   "to_speaker": "Dorothea Frederking",
+   "to_party": "Grüne",
+   "date": "2026-06-26"
+  },
+  {
+   "quote": "Das ist doch richtig so! Das ist doch richtig so! So funktioniert staatliches Handeln!",
+   "person": "Kathrin Tarricone",
+   "party": "FDP",
+   "to_speaker": "Dorothea Frederking",
+   "to_party": "Grüne",
+   "date": "2026-06-26"
+  },
+  {
+   "quote": "Sind Sie sonst nicht ehrlich?",
+   "person": "Ulrich Thomas",
+   "party": "CDU",
+   "to_speaker": "Dorothea Frederking",
+   "to_party": "Grüne",
+   "date": "2026-06-26"
+  },
+  {
+   "quote": "Das gibt es gar nicht mehr!",
+   "person": "Marco Tullner",
+   "party": "CDU",
+   "to_speaker": "Dorothea Frederking",
+   "to_party": "Grüne",
+   "date": "2026-06-26"
+  },
+  {
+   "quote": "Fünf Förster!",
+   "person": "Olaf Meister",
+   "party": "Grüne",
+   "to_speaker": "Cornelia Lüddemann",
+   "to_party": "Grüne",
+   "date": "2026-06-26"
+  },
+  {
+   "quote": "Was?",
+   "person": "Stefan Gebhardt",
+   "party": "Linke",
+   "to_speaker": "Markus Kurze",
+   "to_party": "CDU",
+   "date": "2026-06-26"
+  },
+  {
+   "quote": "Fake News! Sport als AboModell weiter erhalten!",
+   "person": "Ulrich Siegmund",
+   "party": "AfD",
+   "to_speaker": "Guido Kosmehl",
+   "to_party": "FDP",
+   "date": "2026-06-26"
+  },
+  {
+   "quote": "Ja, darauf muss man eine Antwort geben können!",
+   "person": "Kathrin Tarricone",
+   "party": "FDP",
+   "to_speaker": "Stefan Gebhardt",
+   "to_party": "Linke",
+   "date": "2026-06-26"
+  }
+ ]
+}

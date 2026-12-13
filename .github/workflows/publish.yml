@@ -43,10 +43,22 @@ jobs:
           restore-keys: |
             protocols-
 
+      # separate entry so the Bundestag cache above keeps its version hash
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/landtage
+          key: landtage-
+          restore-keys: |
+            landtage-
+
       - name: Download protocols (fallback when the cache is empty)
         run: |
           if [ -z "$(ls -A data/protocols 2>/dev/null)" ]; then
             uv run scripts/download_protocols.py {1..21}
+          fi
+          if [ -z "$(ls -A data/landtage 2>/dev/null)" ]; then
+            sudo apt-get update && sudo apt-get install -y poppler-utils
+            uv run scripts/download_laender.py
           fi
 
       - run: uv run scripts/export_json.py
@@ -54,10 +66,10 @@ jobs:
       # pushes with GITHUB_TOKEN don't retrigger this workflow, so no loop
       - name: Commit updated data
         run: |
-          if [ -n "$(git status --porcelain site/data site/wp)" ]; then
+          if [ -n "$(git status --porcelain site/data site/wp site/land)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add site/data site/wp
+            git add site/data site/wp site/land
             git commit -m "Update data ($(date -u +%F))"
             git push
           fi

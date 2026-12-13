@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Landtage · bundestagsdaten.de</title>
+<meta name="description" content="Beifall, Zwischenrufe und Lachen in den Landtagen, ausgewertet aus den Plenarprotokollen. Ein inoffizielles Datenprojekt.">
+<meta property="og:title" content="Wer klatscht für wen? Die Landtage">
+<meta property="og:description" content="Beifall und Zwischenrufe in den Landtagen, ausgewertet aus den Plenarprotokollen.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://bundestagsdaten.de/img/og.png">
+<meta property="og:site_name" content="bundestagsdaten.de">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../img/apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="stylesheet" href="../style.css">
+<script defer data-domain="bundestagsdaten.de" src="https://nsa.janschill.de/js/script.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="shell">
+    <a class="wordmark" href="../">bundestagsdaten<span class="tld">.de</span></a>
+    <nav class="site-nav" aria-label="Parlamente"><a href="../">Bundestag</a><a href="./" aria-current="page">Länder</a></nav>
+    <span class="unofficial">Inoffizielles Datenprojekt, kein Angebot der Landtage</span>
+  </div>
+</header>
+
+<main class="shell">
+
+  <div class="hero">
+    <p class="eyebrow">Plenarprotokolle der Landtage</p>
+    <h1>Wer klatscht für wen, in den Ländern?</h1>
+    <p class="lede">
+      Auch die Landtage protokollieren jede Reaktion im Plenarsaal. Anders als der
+      Bundestag veröffentlichen sie ihre Protokolle meist nur als PDF; jedes Land
+      braucht deshalb einen eigenen Parser. Die Auswertungen folgen derselben
+      Methodik wie für den Bundestag.
+    </p>
+  </div>
+
+  <section aria-labelledby="laender-h">
+    <h2 id="laender-h">Länder</h2>
+    <p class="section-sub" id="laender-sub"></p>
+    <ul class="laender" id="laender"></ul>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="shell">
+    <p><strong>Inoffizielles Projekt</strong>, kein Angebot der Landtage und mit diesen in keiner Weise verbunden.</p>
+    <p><a href="../#methodik-h">Methodik und Datengrundlage</a> · <a href="https://github.com/janschill/bundestagdaten">Quellcode</a></p>
+  </div>
+</footer>
+
+<noscript><p class="shell note">Diese Seite benötigt JavaScript, um die Länder aufzulisten.</p></noscript>
+<script type="module" src="../land-app.js"></script>
+
+</body>
+</html>

@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wahlperiode {{WP}} im Detail · bundestagsdaten.de</title>
-<meta name="description" content="Beifall, Zwischenrufe und Zitate der {{WP}}. Wahlperiode des Deutschen Bundestages im Detail: Matrizen, Verlauf, Personen und Sitzungen.">
-<meta property="og:title" content="Wahlperiode {{WP}} im Detail">
-<meta property="og:description" content="Beifall, Zwischenrufe und Zitate der {{WP}}. Wahlperiode des Deutschen Bundestages im Detail.">
+<title>Wahlperiode {{WP}} {{PARLAMENT}} · bundestagsdaten.de</title>
+<meta name="description" content="Beifall, Zwischenrufe und Zitate der {{WP}}. Wahlperiode {{PARLAMENT}} im Detail: Matrizen, Verlauf, Personen und Sitzungen.">
+<meta property="og:title" content="Wahlperiode {{WP}} {{PARLAMENT}}">
+<meta property="og:description" content="Beifall, Zwischenrufe und Zitate der {{WP}}. Wahlperiode {{PARLAMENT}} im Detail.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://bundestagsdaten.de/img/og.png">
 <meta property="og:image:width" content="1200">
@@ -14,24 +14,25 @@
 <meta property="og:image:alt" content="bundestagsdaten.de — Beifall, Zurufe, Lachen im Bundestag">
 <meta property="og:site_name" content="bundestagsdaten.de">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Wahlperiode {{WP}} im Detail">
-<meta name="twitter:description" content="Beifall, Zwischenrufe und Zitate der {{WP}}. Wahlperiode des Deutschen Bundestages.">
+<meta name="twitter:title" content="Wahlperiode {{WP}} {{PARLAMENT}}">
+<meta name="twitter:description" content="Beifall, Zwischenrufe und Zitate der {{WP}}. Wahlperiode {{PARLAMENT}}.">
 <meta name="twitter:image" content="https://bundestagsdaten.de/img/og.png">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%234a5590'/%3E%3Ctext x='8' y='12' font-family='sans-serif' font-size='11' font-weight='700' fill='%23fcfcfb' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E">
-<link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="../../img/favicon-16.png">
-<link rel="apple-touch-icon" sizes="180x180" href="../../img/apple-touch-icon.png">
-<link rel="image_src" href="../../img/og.png">
-<link rel="manifest" href="../../site.webmanifest">
-<link rel="stylesheet" href="../../style.css">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ROOT}}img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="{{ROOT}}img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="{{ROOT}}img/apple-touch-icon.png">
+<link rel="image_src" href="{{ROOT}}img/og.png">
+<link rel="manifest" href="{{ROOT}}site.webmanifest">
+<link rel="stylesheet" href="{{ROOT}}style.css">
 <script defer data-domain="bundestagsdaten.de" src="https://nsa.janschill.de/js/script.js"></script>
 </head>
-<body data-wp="{{WP}}">
+<body data-wp="{{WP}}" data-base="{{DATA}}">
 
 <header class="site-header">
   <div class="shell">
-    <a class="wordmark" href="../../">bundestagsdaten<span class="tld">.de</span></a>
-    <span class="unofficial">Inoffizielles Datenprojekt, kein Angebot des Deutschen Bundestages</span>
+    <a class="wordmark" href="{{ROOT}}">bundestagsdaten<span class="tld">.de</span></a>
+    <nav class="site-nav" aria-label="Parlamente"><a href="{{ROOT}}">Bundestag</a><a href="{{ROOT}}land/">Länder</a></nav>
+    <span class="unofficial">Inoffizielles Datenprojekt, kein Angebot {{PARLAMENT}}</span>
   </div>
 </header>
 
@@ -41,10 +42,11 @@
     <p class="eyebrow" id="hero-eyebrow">{{WP}}. Wahlperiode</p>
     <h1>Wahlperiode {{WP}} im Detail</h1>
     <p class="lede">
-      Alle Auswertungen dieser Wahlperiode: die Reaktions-Matrizen, ihr Verlauf
-      über die Quartale, vollständige Personenlisten, das Zitate-Archiv und
-      jede einzelne Sitzung. <a href="../../">Zurück zum Überblick.</a>
+      Alle Auswertungen der {{WP}}. Wahlperiode {{PARLAMENT}}: die Reaktions-Matrizen,
+      ihr Verlauf, vollständige Personenlisten, das Zitate-Archiv und
+      jede einzelne Sitzung. <a href="{{BACK}}">Zurück zum Überblick.</a>
     </p>
+    {{HINWEIS}}
     <div class="stats" id="stats" hidden>
       <div class="stat"><div class="value" id="stat-sitzungen"></div><div class="label">Sitzungen</div></div>
       <div class="stat"><div class="value" id="stat-reden"></div><div class="label">Reden</div></div>
@@ -157,14 +159,14 @@
 
 <footer class="site-footer">
   <div class="shell">
-    <p><strong>Inoffizielles Projekt</strong>, kein Angebot des Deutschen Bundestages und mit diesem in keiner Weise verbunden.</p>
-    <p><a href="../../#methodik-h">Methodik und Datengrundlage</a> · <a href="https://github.com/janschill/bundestagdaten">Quellcode</a></p>
+    <p><strong>Inoffizielles Projekt</strong>, kein Angebot {{PARLAMENT}} und mit diesem in keiner Weise verbunden.</p>
+    <p><a href="{{ROOT}}#methodik-h">Methodik und Datengrundlage</a> · <a href="https://github.com/janschill/bundestagdaten">Quellcode</a></p>
   </div>
 </footer>
 
 <div class="tooltip" id="tooltip" role="status"></div>
 <noscript><p class="shell note">Diese Seite benötigt JavaScript, um die Auswertungen darzustellen.</p></noscript>
-<script type="module" src="../../wp-app.js"></script>
+<script type="module" src="{{ROOT}}wp-app.js"></script>
 
 </body>
 </html>

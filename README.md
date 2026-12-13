@@ -21,6 +21,13 @@ GitHub Pages.
   verbatim quotes)
 - `btd/frames.py`: pandas DataFrames + party colors + interaction matrices
 - `scripts/export_json.py`: writes the site's data files to `site/data/`
+- `btd/laender/`: the Landtage. `__init__.py` lists all 16 Länder; a Land
+  with an adapter module (so far `sachsen_anhalt.py`) is downloaded, parsed
+  into the same `Speech`/`KommentarEvent` records and exported to
+  `site/data/land/<slug>/`, shown under `/land/`
+- `scripts/download_laender.py`: downloads Landtag protocols into
+  `data/landtage/<slug>/` (`uv run scripts/download_laender.py`; PDF-based
+  Länder need `pdftotext` from poppler)
 - `site/`: the static website (plain HTML/CSS/JS, no dependencies)
 - `notebooks/01_kommentare.ipynb`: first exploration: applause matrix,
   heckling matrix, top speakers/hecklers, self-applause shares
@@ -40,6 +47,19 @@ uv run scripts/export_json.py
 python3 -m http.server -d site
 ```
 
+## Adding a Land
+
+Write `btd/laender/<land>.py` with `download(dest, wahlperiode)` and
+`load_term(data_dir, wahlperiode)` returning `btd.parse` records, register it
+in `btd/laender/__init__.py`, and add tests under `tests/`. Fraktionen are read
+from the parsed speeches; the `/land/` pages need no changes. Party names the
+site has not seen yet need an entry in `PARTY_COLORS` (`btd/frames.py`) and
+`GRAMMAR` (`site/charts.js`).
+
+```sh
+uv run pytest
+```
+
 ## Data notes
 
 - Kommentar attribution coverage: ~99% of events classified and attributed.
@@ -49,3 +69,8 @@ python3 -m http.server -d site
   biographic data.
 - Government members speak without a fraktion in the protocol; `Speech.party`
   then carries their role (e.g. "Bundesminister BMI").
+- Sachsen-Anhalt: the Stenografische Berichte are two-column PDFs; text is
+  extracted per column (plain pdftotext splices the columns). "Zustimmung" is
+  a separate kind and not counted as Beifall. Until sitting 8/17 (April 2022)
+  applause was protocolled without a fraktion. Unparseable sittings are
+  skipped with a warning.

@@ -19,6 +19,7 @@ export const fmtMonth = new Intl.DateTimeFormat("de-DE", { month: "long", year: 
 // Grammatik pro Fraktion: Subjekt/Verb für Aussagesätze, von-/Genitiv-Formen
 export const GRAMMAR = {
   "CDU/CSU": { subj: "Die CDU/CSU", verb: "applaudiert", von: "von der CDU/CSU", gen: "der CDU/CSU" },
+  CDU: { subj: "Die CDU", verb: "applaudiert", von: "von der CDU", gen: "der CDU" },
   SPD: { subj: "Die SPD", verb: "applaudiert", von: "von der SPD", gen: "der SPD" },
   AfD: { subj: "Die AfD", verb: "applaudiert", von: "von der AfD", gen: "der AfD" },
   FDP: { subj: "Die FDP", verb: "applaudiert", von: "von der FDP", gen: "der FDP" },
@@ -27,7 +28,7 @@ export const GRAMMAR = {
   BSW: { subj: "Das BSW", verb: "applaudiert", von: "vom BSW", gen: "des BSW" },
 };
 
-// --- data loading (base differs between index and /wp/<N>/ pages)
+// --- data loading (base differs between index, /wp/<N>/ and /land/ pages)
 
 let dataBase = "data/";
 

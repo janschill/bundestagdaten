@@ -231,3 +231,24 @@ h2 { font-size: 1.45rem; letter-spacing: -0.01em; margin: 0 0 0.35rem; }
 
 .site-footer { border-top: 1px solid var(--hairline); padding: 2rem 0 3rem; margin-top: 2.5rem; }
 .site-footer p { font-size: 0.85rem; color: var(--muted); max-width: 62ch; margin: 0.3rem 0; }
+
+/* parliament nav (Bundestag · Länder) */
+
+.site-nav { display: flex; gap: 1.1rem; margin-right: auto; font-size: 0.92rem; }
+.site-nav a { color: var(--ink2); text-decoration: none; }
+.site-nav a:hover { color: var(--ink); text-decoration: underline; }
+.site-nav a[aria-current="page"] { color: var(--ink); font-weight: 600; }
+
+.hinweis { font-size: 0.9rem; max-width: 62ch; margin: 1rem 0 0; }
+
+/* /land/ overview */
+
+.laender { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.75rem; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); }
+.land { border: 1px solid var(--hairline); border-radius: 6px; padding: 0.9rem 1rem; background: var(--surface); }
+.land h3 { margin: 0 0 0.3rem; font-size: 1.02rem; }
+.land h3 a { color: var(--ink); text-decoration: none; }
+.land h3 a:hover { text-decoration: underline; }
+.land p { margin: 0; font-size: 0.85rem; color: var(--ink2); }
+.land .wps { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 0.4rem; font-size: 0.85rem; }
+.land.pending { background: var(--panel); border-style: dashed; }
+.land.pending h3, .land.pending p { color: var(--muted); }

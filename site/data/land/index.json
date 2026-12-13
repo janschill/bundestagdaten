@@ -1,0 +1,115 @@
+{
+ "laender": [
+  {
+   "slug": "baden-wuerttemberg",
+   "name": "Baden-Württemberg",
+   "available": false,
+   "wahlperioden": []
+  },
+  {
+   "slug": "bayern",
+   "name": "Bayern",
+   "available": false,
+   "wahlperioden": []
+  },
+  {
+   "slug": "berlin",
+   "name": "Berlin",
+   "available": false,
+   "wahlperioden": []
+  },
+  {
+   "slug": "brandenburg",
+   "name": "Brandenburg",
+   "available": false,
+   "wahlperioden": []
+  },
+  {
+   "slug": "bremen",
+   "name": "Bremen",
+   "available": false,
+   "wahlperioden": []
+  },
+  {
+   "slug": "hamburg",
+   "name": "Hamburg",
+   "available": false,
+   "wahlperioden": []
+  },
+  {
+   "slug": "hessen",
+   "name": "Hessen",
+   "available": false,
+   "wahlperioden": []
+  },
+  {
+   "slug": "mecklenburg-vorpommern",
+   "name": "Mecklenburg-Vorpommern",
+   "available": false,
+   "wahlperioden": []
+  },
+  {
+   "slug": "niedersachsen",
+   "name": "Niedersachsen",
+   "available": false,
+   "wahlperioden": []
+  },
+  {
+   "slug": "nordrhein-westfalen",
+   "name": "Nordrhein-Westfalen",
+   "available": false,
+   "wahlperioden": []
+  },
+  {
+   "slug": "rheinland-pfalz",
+   "name": "Rheinland-Pfalz",
+   "available": false,
+   "wahlperioden": []
+  },
+  {
+   "slug": "saarland",
+   "name": "Saarland",
+   "available": false,
+   "wahlperioden": []
+  },
+  {
+   "slug": "sachsen",
+   "name": "Sachsen",
+   "available": false,
+   "wahlperioden": []
+  },
+  {
+   "slug": "sachsen-anhalt",
+   "name": "Sachsen-Anhalt",
+   "available": true,
+   "wahlperioden": [
+    {
+     "wp": 8,
+     "sitzungen": 118,
+     "reden": 17694,
+     "von": "2021-07-06",
+     "bis": "2026-06-26"
+    },
+    {
+     "wp": 9,
+     "sitzungen": 4,
+     "reden": 419,
+     "von": "2026-10-06",
+     "bis": "2026-11-19"
+    }
+   ]
+  },
+  {
+   "slug": "schleswig-holstein",
+   "name": "Schleswig-Holstein",
+   "available": false,
+   "wahlperioden": []
+  },
+  {
+   "slug": "thueringen",
+   "name": "Thüringen",
+   "available": false,
+   "wahlperioden": []
+  }
+ ]
+}

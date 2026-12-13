@@ -1,0 +1,38 @@
+{
+ "name": "Sachsen-Anhalt",
+ "parlament": "des Landtages von Sachsen-Anhalt",
+ "wahlperioden": [
+  {
+   "wp": 8,
+   "sitzungen": 118,
+   "reden": 17694,
+   "ereignisse": 96251,
+   "von": "2021-07-06",
+   "bis": "2026-06-26",
+   "fraktionen": [
+    "CDU",
+    "SPD",
+    "AfD",
+    "FDP",
+    "Grüne",
+    "Linke"
+   ]
+  },
+  {
+   "wp": 9,
+   "sitzungen": 4,
+   "reden": 419,
+   "ereignisse": 2231,
+   "von": "2026-10-06",
+   "bis": "2026-11-19",
+   "fraktionen": [
+    "CDU",
+    "SPD",
+    "AfD",
+    "Grüne",
+    "Linke",
+    "BSW"
+   ]
+  }
+ ]
+}

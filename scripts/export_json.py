@@ -1,8 +1,10 @@
 """Export the kommentar aggregates as static JSON for the website.
 
 Reads data/protocols/*.xml, writes site/data/ — per-Wahlperiode aggregates in
-wp<N>/, cross-period trends in trends.json, and a meta.json index. Everything
-the site shows is precomputed here; the frontend does no aggregation.
+wp<N>/, cross-period trends in trends.json, and a meta.json index. Landtage
+from btd.laender go to site/data/land/<slug>/ in the same per-Wahlperiode
+shape, plus land/index.json listing all 16 Länder. Everything the site shows
+is precomputed here; the frontend does no aggregation.
 """
 
 import json
@@ -11,24 +13,28 @@ from pathlib import Path
 
 import pandas as pd
 
-from btd.frames import FRAKTIONEN_BY_WP, PARTY_COLORS, interaction_matrix, load_frames
+from btd.frames import FRAKTIONEN_BY_WP, PARTY_COLORS, build_frames, interaction_matrix, load_frames
+from btd.laender import LAENDER, Land
 from btd.parse_legacy import load_archive, modern_sitting_counts
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data" / "protocols"
 ARCHIVE_DIR = ROOT / "data" / "archives"
+LAND_DATA_DIR = ROOT / "data" / "landtage"
 OUT_DIR = ROOT / "site" / "data"
+BUNDESTAG = "des Deutschen Bundestages"
 
 
 def matrix_rows(matrix) -> list[list[float]]:
     return [[round(v, 2) for v in row] for row in matrix.to_numpy().tolist()]
 
 
-def period_series(speeches: pd.DataFrame, events: pd.DataFrame, freq: str, label_key: str) -> dict:
+def period_series(
+    speeches: pd.DataFrame, events: pd.DataFrame, freq: str, label_key: str, fraktionen: set[str]
+) -> dict:
     """Per-period rates: weighted events per speech and the cross-fraktion
     applause share (within attributed applause; government speeches carry a
     role instead of a fraktion and are excluded from the share)."""
-    fraktionen = {p for parties in FRAKTIONEN_BY_WP.values() for p in parties}
     period = lambda df: df["date"].dt.to_period(freq)  # noqa: E731
 
     reden = speeches.groupby(period(speeches)).size()
@@ -58,9 +64,7 @@ def period_series(speeches: pd.DataFrame, events: pd.DataFrame, freq: str, label
     }
 
 
-def export_wahlperiode(wp: int, speeches: pd.DataFrame, events: pd.DataFrame) -> dict:
-    fraktionen = FRAKTIONEN_BY_WP[wp]
-    out = OUT_DIR / f"wp{wp}"
+def export_wahlperiode(wp: int, speeches: pd.DataFrame, events: pd.DataFrame, fraktionen: list[str], out: Path) -> dict:
 
     write(out / "matrices.json", {
         "fraktionen": fraktionen,
@@ -163,7 +167,7 @@ def export_wahlperiode(wp: int, speeches: pd.DataFrame, events: pd.DataFrame) ->
                 rates.append(round(summe / (woerter / 1000), 2) if woerter else None)
             beifall_dyaden[to_party][from_party] = rates
 
-    write(out / "verlauf.json", period_series(speeches, events, "M", "monate") | {
+    write(out / "verlauf.json", period_series(speeches, events, "M", "monate", set(fraktionen)) | {
         "fraktionen": fraktionen,
         "zurufe_je_fraktion": zurufe_je_fraktion,
         "beifall_dyaden": beifall_dyaden,
@@ -220,12 +224,14 @@ def export_wahlperiode(wp: int, speeches: pd.DataFrame, events: pd.DataFrame) ->
         "ereignisse": int(len(events)),
         "von": speeches["date"].min().strftime("%Y-%m-%d"),
         "bis": speeches["date"].max().strftime("%Y-%m-%d"),
+        "fraktionen": fraktionen,
     }
 
 
 def export_trends(speeches: pd.DataFrame, events: pd.DataFrame) -> None:
     """Quarterly series across all Wahlperioden."""
-    write(OUT_DIR / "trends.json", period_series(speeches, events, "Q", "quartale") | {
+    fraktionen = {p for parties in FRAKTIONEN_BY_WP.values() for p in parties}
+    write(OUT_DIR / "trends.json", period_series(speeches, events, "Q", "quartale", fraktionen) | {
         "wp_marken": [
             {"wp": int(wp), "von": group["date"].min().strftime("%Y-%m-%d")}
             for wp, group in speeches.groupby("wahlperiode")
@@ -266,26 +272,97 @@ def export_history() -> None:
     })
 
 
-def export_pages(wahlperioden: list[int]) -> None:
-    """Stamp out the drill-down page per Wahlperiode from the template."""
-    template = (ROOT / "site" / "wp" / "template.html").read_text(encoding="utf-8")
-    for wp in wahlperioden:
-        page = ROOT / "site" / "wp" / str(wp) / "index.html"
-        page.parent.mkdir(parents=True, exist_ok=True)
-        page.write_text(template.replace("{{WP}}", str(wp)), encoding="utf-8")
-        print(f"wrote {page.relative_to(ROOT)}")
+def write_wp_page(page_dir: Path, wp: int, parlament: str, data_dir: Path, back: str, hinweis: str = "") -> None:
+    """Stamp out one drill-down page from site/wp/template.html.
+
+    Paths in the template are relative, so the page works at any depth:
+    {{ROOT}} leads back to site/, {{DATA}} to the Wahlperiode's data tree.
+    """
+    site = ROOT / "site"
+    root = "../" * len(page_dir.relative_to(site).parts)
+    replacements = {
+        "{{WP}}": str(wp),
+        "{{ROOT}}": root,
+        "{{DATA}}": root + data_dir.relative_to(site).as_posix() + "/",
+        "{{PARLAMENT}}": parlament,
+        "{{BACK}}": back,
+        "{{HINWEIS}}": f'<p class="note hinweis">{hinweis}</p>' if hinweis else "",
+    }
+    page = (site / "wp" / "template.html").read_text(encoding="utf-8")
+    for placeholder, value in replacements.items():
+        page = page.replace(placeholder, value)
+    page_dir.mkdir(parents=True, exist_ok=True)
+    (page_dir / "index.html").write_text(page, encoding="utf-8")
+    print(f"wrote {(page_dir / 'index.html').relative_to(ROOT)}")
+
+
+def landtag_fraktionen(speeches: pd.DataFrame, min_reden: int = 5) -> list[str]:
+    """Fraktionen of a Landtag Wahlperiode, read from who spoke.
+
+    Derived from the data rather than configured: Landtag compositions change
+    with every election and a fraktion that speaks is a fraktion that sits.
+    Ordered like PARTY_COLORS, so matrices keep their layout between runs.
+    """
+    counts = speeches.loc[~speeches["is_government"], "party"].value_counts()
+    return [p for p in PARTY_COLORS if p != "fraktionslos" and counts.get(p, 0) >= min_reden]
+
+
+def export_land(land: Land) -> list[dict]:
+    """Export every downloaded Wahlperiode of one Land; returns their meta entries."""
+    out = OUT_DIR / "land" / land.slug
+    page_root = ROOT / "site" / "land" / land.slug
+    wahlperioden = []
+    for wp in land.wahlperioden:
+        speeches, events = land.load_term(LAND_DATA_DIR / land.slug, wp)
+        if not speeches:
+            continue
+        sdf, edf = build_frames(speeches, events)
+        fraktionen = landtag_fraktionen(sdf)
+        wahlperioden.append(export_wahlperiode(wp, sdf, edf, fraktionen, out / f"wp{wp}"))
+        hinweis = " ".join(filter(None, [land.hinweis, land.hinweise_wp.get(wp, "")]))
+        write_wp_page(page_root / "wp" / str(wp), wp, land.parlament, out, back="../../../", hinweis=hinweis)
+    if not wahlperioden:
+        return []
+    write(out / "meta.json", {"name": land.name, "parlament": land.parlament, "wahlperioden": wahlperioden})
+    # /land/<slug>/ itself opens the latest Wahlperiode
+    latest = wahlperioden[-1]["wp"]
+    (page_root / "index.html").write_text(
+        f'<!doctype html>\n<html lang="de"><head><meta charset="utf-8">'
+        f'<meta http-equiv="refresh" content="0; url=wp/{latest}/">'
+        f'<link rel="canonical" href="wp/{latest}/"><title>{land.name} · bundestagsdaten.de</title></head>'
+        f'<body><a href="wp/{latest}/">{land.name}: {latest}. Wahlperiode</a></body></html>\n',
+        encoding="utf-8",
+    )
+    return wahlperioden
+
+
+def export_laender() -> None:
+    """All 16 Länder for /land/, with data for those that have an adapter and downloads."""
+    index = []
+    for land in LAENDER:
+        wahlperioden = export_land(land) if land.available else []
+        index.append({
+            "slug": land.slug,
+            "name": land.name,
+            "available": bool(wahlperioden),
+            "wahlperioden": [
+                {key: entry[key] for key in ("wp", "sitzungen", "reden", "von", "bis")} for entry in wahlperioden
+            ],
+        })
+    write(OUT_DIR / "land" / "index.json", {"laender": index})
 
 
 def export() -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     present = sorted({int(path.name[:2]) for path in DATA_DIR.glob("*.xml")})
-    export_pages(present)
+    for wp in present:
+        write_wp_page(ROOT / "site" / "wp" / str(wp), wp, BUNDESTAG, OUT_DIR, back="../../")
 
     wahlperioden = []
     all_speeches, all_events = [], []
     for wp in present:
         speeches, events = load_frames(DATA_DIR, wp)
-        wahlperioden.append(export_wahlperiode(wp, speeches, events))
+        wahlperioden.append(export_wahlperiode(wp, speeches, events, FRAKTIONEN_BY_WP[wp], OUT_DIR / f"wp{wp}"))
         all_speeches.append(speeches)
         all_events.append(events)
 
@@ -296,6 +373,7 @@ def export() -> None:
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "wahlperioden": wahlperioden,
     })
+    export_laender()
 
 
 def write(path: Path, payload) -> None:

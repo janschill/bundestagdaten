@@ -1,0 +1,1465 @@
+{
+ "redner": [
+  {
+   "name": "Sven Schulze",
+   "party": "Ministerpräsident",
+   "reden": 35,
+   "rate": 10.1
+  },
+  {
+   "name": "Kerstin Godenrath",
+   "party": "CDU",
+   "reden": 34,
+   "rate": 8.0
+  },
+  {
+   "name": "Thomas Krüger",
+   "party": "CDU",
+   "reden": 10,
+   "rate": 6.3
+  },
+  {
+   "name": "Johannes Hauser",
+   "party": "FDP",
+   "reden": 33,
+   "rate": 6.2
+  },
+  {
+   "name": "Karin Tschernich-Weiske",
+   "party": "CDU",
+   "reden": 47,
+   "rate": 6.2
+  },
+  {
+   "name": "Dr. Reiner Haseloff",
+   "party": "Ministerpräsident",
+   "reden": 85,
+   "rate": 6.1
+  },
+  {
+   "name": "Xenia Sabrina Schüßler",
+   "party": "CDU",
+   "reden": 20,
+   "rate": 6.0
+  },
+  {
+   "name": "Marco Heide",
+   "party": "Linke",
+   "reden": 5,
+   "rate": 5.7
+  },
+  {
+   "name": "Florian Schröder",
+   "party": "AfD",
+   "reden": 19,
+   "rate": 5.6
+  },
+  {
+   "name": "Oliver Kirchner",
+   "party": "AfD",
+   "reden": 176,
+   "rate": 5.5
+  },
+  {
+   "name": "Jan Riedel",
+   "party": "Minister für Bildung",
+   "reden": 52,
+   "rate": 5.4
+  },
+  {
+   "name": "Eva von Angern",
+   "party": "Linke",
+   "reden": 301,
+   "rate": 5.3
+  },
+  {
+   "name": "Christina Buchheim",
+   "party": "Linke",
+   "reden": 18,
+   "rate": 5.3
+  },
+  {
+   "name": "Stephen Gerhard Stehli",
+   "party": "CDU",
+   "reden": 53,
+   "rate": 5.1
+  },
+  {
+   "name": "Angela Gorr",
+   "party": "CDU",
+   "reden": 80,
+   "rate": 5.1
+  },
+  {
+   "name": "Guido Kosmehl",
+   "party": "FDP",
+   "reden": 558,
+   "rate": 4.8
+  },
+  {
+   "name": "Dr. Jan Moldenhauer",
+   "party": "AfD",
+   "reden": 89,
+   "rate": 4.8
+  },
+  {
+   "name": "Daniel Wald",
+   "party": "AfD",
+   "reden": 37,
+   "rate": 4.7
+  },
+  {
+   "name": "Henriette Quade",
+   "party": "Linke",
+   "reden": 108,
+   "rate": 4.6
+  },
+  {
+   "name": "Lothar Waehler",
+   "party": "AfD",
+   "reden": 33,
+   "rate": 4.5
+  },
+  {
+   "name": "Dr. Hans-Thomas Tillschneider",
+   "party": "AfD",
+   "reden": 528,
+   "rate": 4.4
+  },
+  {
+   "name": "Tobias Rausch",
+   "party": "AfD",
+   "reden": 185,
+   "rate": 4.3
+  },
+  {
+   "name": "Guido Heuer",
+   "party": "CDU",
+   "reden": 277,
+   "rate": 4.3
+  },
+  {
+   "name": "Holger Hövelmann",
+   "party": "SPD",
+   "reden": 225,
+   "rate": 4.3
+  },
+  {
+   "name": "Dr. Katja Pähle",
+   "party": "SPD",
+   "reden": 462,
+   "rate": 4.2
+  },
+  {
+   "name": "Anne-Marie Keding",
+   "party": "CDU",
+   "reden": 5,
+   "rate": 4.1
+  },
+  {
+   "name": "Frank Bommersbach",
+   "party": "CDU",
+   "reden": 40,
+   "rate": 4.1
+  },
+  {
+   "name": "Matthias Büttner",
+   "party": "AfD",
+   "reden": 251,
+   "rate": 4.1
+  },
+  {
+   "name": "Ulrich Siegmund",
+   "party": "AfD",
+   "reden": 457,
+   "rate": 4.0
+  },
+  {
+   "name": "Sven Czekalla",
+   "party": "CDU",
+   "reden": 19,
+   "rate": 3.9
+  },
+  {
+   "name": "Hendrik Lange",
+   "party": "Linke",
+   "reden": 221,
+   "rate": 3.9
+  },
+  {
+   "name": "Mathias Bütner",
+   "party": "AfD",
+   "reden": 25,
+   "rate": 3.9
+  },
+  {
+   "name": "Rüdiger Erben",
+   "party": "SPD",
+   "reden": 300,
+   "rate": 3.8
+  },
+  {
+   "name": "Christian Hecht",
+   "party": "AfD",
+   "reden": 91,
+   "rate": 3.8
+  },
+  {
+   "name": "Andreas Silbersack",
+   "party": "FDP",
+   "reden": 437,
+   "rate": 3.7
+  },
+  {
+   "name": "Dr. Heide Richter-Airijoki",
+   "party": "SPD",
+   "reden": 191,
+   "rate": 3.7
+  },
+  {
+   "name": "Elrid Pasbrig",
+   "party": "SPD",
+   "reden": 78,
+   "rate": 3.6
+  },
+  {
+   "name": "Konstantin Pott",
+   "party": "FDP",
+   "reden": 375,
+   "rate": 3.5
+  },
+  {
+   "name": "Prof. Dr. Armin Willingmann",
+   "party": "Minister für Wissenschaft, Energie, Klimaschutz und Umwelt",
+   "reden": 300,
+   "rate": 3.5
+  },
+  {
+   "name": "Xenia Sabrina Kühn",
+   "party": "CDU",
+   "reden": 17,
+   "rate": 3.4
+  },
+  {
+   "name": "Stefan Gebhardt",
+   "party": "Linke",
+   "reden": 187,
+   "rate": 3.3
+  },
+  {
+   "name": "Tim Teßmann",
+   "party": "CDU",
+   "reden": 57,
+   "rate": 3.2
+  },
+  {
+   "name": "Kerstin Eisenreich",
+   "party": "Linke",
+   "reden": 188,
+   "rate": 3.2
+  },
+  {
+   "name": "Wulf Gallert",
+   "party": "Linke",
+   "reden": 618,
+   "rate": 3.2
+  },
+  {
+   "name": "Felix Zietmann",
+   "party": "AfD",
+   "reden": 24,
+   "rate": 3.1
+  },
+  {
+   "name": "Christian Mertens",
+   "party": "AfD",
+   "reden": 35,
+   "rate": 3.1
+  },
+  {
+   "name": "Frank Oto Lizureck",
+   "party": "AfD",
+   "reden": 5,
+   "rate": 3.1
+  },
+  {
+   "name": "Ulrich Thomas",
+   "party": "CDU",
+   "reden": 178,
+   "rate": 3.1
+  },
+  {
+   "name": "Cornelia Lüddemann",
+   "party": "Grüne",
+   "reden": 397,
+   "rate": 3.1
+  },
+  {
+   "name": "René Barthel",
+   "party": "CDU",
+   "reden": 13,
+   "rate": 3.1
+  },
+  {
+   "name": "Dr. Tamara Zieschang",
+   "party": "Ministerin für Inneres und Sport",
+   "reden": 378,
+   "rate": 3.0
+  },
+  {
+   "name": "Margret Wendt",
+   "party": "AfD",
+   "reden": 10,
+   "rate": 3.0
+  },
+  {
+   "name": "Dr. Falko Grube",
+   "party": "SPD",
+   "reden": 232,
+   "rate": 3.0
+  },
+  {
+   "name": "Elke Simon-Kuch",
+   "party": "CDU",
+   "reden": 51,
+   "rate": 3.0
+  },
+  {
+   "name": "Susan Sziborra-Seidlitz",
+   "party": "Grüne",
+   "reden": 515,
+   "rate": 3.0
+  },
+  {
+   "name": "Maximilian Gludau",
+   "party": "FDP",
+   "reden": 46,
+   "rate": 2.9
+  },
+  {
+   "name": "Dr. Lydia Hüskens",
+   "party": "FDP",
+   "reden": 9,
+   "rate": 2.8
+  },
+  {
+   "name": "Chris Schulenburg",
+   "party": "CDU",
+   "reden": 103,
+   "rate": 2.8
+  },
+  {
+   "name": "Wolfgang Aldag",
+   "party": "Grüne",
+   "reden": 194,
+   "rate": 2.8
+  },
+  {
+   "name": "Thomas Korell",
+   "party": "AfD",
+   "reden": 19,
+   "rate": 2.8
+  },
+  {
+   "name": "Thomas Lippmann",
+   "party": "Linke",
+   "reden": 199,
+   "rate": 2.8
+  },
+  {
+   "name": "Henriete Quade",
+   "party": "Linke",
+   "reden": 11,
+   "rate": 2.7
+  },
+  {
+   "name": "Michael Scheffler",
+   "party": "CDU",
+   "reden": 66,
+   "rate": 2.7
+  },
+  {
+   "name": "Nicole Anger",
+   "party": "Linke",
+   "reden": 218,
+   "rate": 2.7
+  },
+  {
+   "name": "Kers�n Eisenreich",
+   "party": "Linke",
+   "reden": 10,
+   "rate": 2.7
+  },
+  {
+   "name": "Dorothea Frederking",
+   "party": "Grüne",
+   "reden": 342,
+   "rate": 2.6
+  },
+  {
+   "name": "Henriette Quade",
+   "party": "fraktionslos",
+   "reden": 21,
+   "rate": 2.6
+  },
+  {
+   "name": "Daniel Roi",
+   "party": "AfD",
+   "reden": 347,
+   "rate": 2.6
+  },
+  {
+   "name": "Thomas Keindorf",
+   "party": "CDU",
+   "reden": 15,
+   "rate": 2.6
+  },
+  {
+   "name": "Gordon Köhler",
+   "party": "AfD",
+   "reden": 176,
+   "rate": 2.6
+  },
+  {
+   "name": "Siegfried Borgwardt",
+   "party": "CDU",
+   "reden": 75,
+   "rate": 2.5
+  },
+  {
+   "name": "Monika Hohmann",
+   "party": "Linke",
+   "reden": 249,
+   "rate": 2.5
+  },
+  {
+   "name": "Jörg Bernstein",
+   "party": "FDP",
+   "reden": 307,
+   "rate": 2.5
+  },
+  {
+   "name": "Nadine Koppehel",
+   "party": "AfD",
+   "reden": 31,
+   "rate": 2.5
+  },
+  {
+   "name": "Guido Henke",
+   "party": "Linke",
+   "reden": 55,
+   "rate": 2.5
+  },
+  {
+   "name": "Kathrin Tarricone",
+   "party": "FDP",
+   "reden": 208,
+   "rate": 2.5
+  },
+  {
+   "name": "Kristin Heiß",
+   "party": "Linke",
+   "reden": 114,
+   "rate": 2.5
+  },
+  {
+   "name": "Matthias Redlich",
+   "party": "CDU",
+   "reden": 73,
+   "rate": 2.5
+  },
+  {
+   "name": "Daniel Rausch",
+   "party": "AfD",
+   "reden": 63,
+   "rate": 2.4
+  },
+  {
+   "name": "Markus Kurze",
+   "party": "CDU",
+   "reden": 142,
+   "rate": 2.4
+  },
+  {
+   "name": "Matthias Lieschke",
+   "party": "AfD",
+   "reden": 126,
+   "rate": 2.4
+  },
+  {
+   "name": "Sebastian Striegel",
+   "party": "Grüne",
+   "reden": 417,
+   "rate": 2.3
+  },
+  {
+   "name": "Hagen Kohl",
+   "party": "AfD",
+   "reden": 65,
+   "rate": 2.2
+  },
+  {
+   "name": "Dr. Lydia Hüskens",
+   "party": "Ministerin für Infrastruktur und Digitales",
+   "reden": 225,
+   "rate": 2.2
+  },
+  {
+   "name": "Katrin Gensecke",
+   "party": "SPD",
+   "reden": 173,
+   "rate": 2.1
+  },
+  {
+   "name": "Olaf Meister",
+   "party": "Grüne",
+   "reden": 347,
+   "rate": 2.1
+  },
+  {
+   "name": "Petra Grimm-Benne",
+   "party": "Ministerin für Arbeit, Soziales und Integration",
+   "reden": 5,
+   "rate": 2.1
+  },
+  {
+   "name": "Marco Tullner",
+   "party": "CDU",
+   "reden": 102,
+   "rate": 2.1
+  },
+  {
+   "name": "Stefan Ruland",
+   "party": "CDU",
+   "reden": 163,
+   "rate": 2.1
+  },
+  {
+   "name": "Dietmar Krause",
+   "party": "CDU",
+   "reden": 7,
+   "rate": 2.1
+  },
+  {
+   "name": "Andreas Schumann",
+   "party": "CDU",
+   "reden": 55,
+   "rate": 2.1
+  },
+  {
+   "name": "Sven Schulze",
+   "party": "Minister für Wirtschaft, Tourismus, Landwirtschaft und Forsten",
+   "reden": 284,
+   "rate": 2.1
+  },
+  {
+   "name": "Thomas Staudt",
+   "party": "CDU",
+   "reden": 45,
+   "rate": 2.0
+  },
+  {
+   "name": "Jan Scharfenort",
+   "party": "AfD",
+   "reden": 322,
+   "rate": 2.0
+  },
+  {
+   "name": "Franziska Weidinger",
+   "party": "Ministerin für Justiz und Verbraucherschutz",
+   "reden": 93,
+   "rate": 2.0
+  },
+  {
+   "name": "Carsten Borchert",
+   "party": "CDU",
+   "reden": 108,
+   "rate": 1.9
+  },
+  {
+   "name": "Tobias Krull",
+   "party": "CDU",
+   "reden": 273,
+   "rate": 1.9
+  },
+  {
+   "name": "Alexander Räuscher",
+   "party": "CDU",
+   "reden": 71,
+   "rate": 1.9
+  },
+  {
+   "name": "Detlef Gürth",
+   "party": "CDU",
+   "reden": 104,
+   "rate": 1.9
+  },
+  {
+   "name": "Andreas Henke",
+   "party": "Linke",
+   "reden": 91,
+   "rate": 1.9
+  },
+  {
+   "name": "Rainer Robra",
+   "party": "Staats- und Kulturminister",
+   "reden": 114,
+   "rate": 1.9
+  },
+  {
+   "name": "Sven Schulze",
+   "party": "Minister für Wirtscha�, Tourismus, Landwirtscha� und Forsten",
+   "reden": 10,
+   "rate": 1.9
+  },
+  {
+   "name": "Hannes Loth",
+   "party": "AfD",
+   "reden": 123,
+   "rate": 1.8
+  },
+  {
+   "name": "Olaf Feuerborn",
+   "party": "CDU",
+   "reden": 79,
+   "rate": 1.8
+  },
+  {
+   "name": "Juliane Kleemann",
+   "party": "SPD",
+   "reden": 167,
+   "rate": 1.8
+  },
+  {
+   "name": "Dr. Andreas Schmidt",
+   "party": "SPD",
+   "reden": 175,
+   "rate": 1.7
+  },
+  {
+   "name": "Petra Grimm-Benne",
+   "party": "Ministerin für Arbeit, Soziales, Gesundheit und Gleichstellung",
+   "reden": 467,
+   "rate": 1.7
+  },
+  {
+   "name": "Eva Feußner",
+   "party": "Ministerin für Bildung",
+   "reden": 251,
+   "rate": 1.6
+  },
+  {
+   "name": "Michael Richter",
+   "party": "Minister der Finanzen und Minister für Wirtschaft, Tourismus, Landwirtschaft und Forsten",
+   "reden": 50,
+   "rate": 1.6
+  },
+  {
+   "name": "Lars-Jörn Zimmer",
+   "party": "CDU",
+   "reden": 19,
+   "rate": 1.6
+  },
+  {
+   "name": "Dr. Anja Schneider",
+   "party": "CDU",
+   "reden": 116,
+   "rate": 1.5
+  },
+  {
+   "name": "Frank Otto Lizureck",
+   "party": "AfD",
+   "reden": 264,
+   "rate": 1.5
+  },
+  {
+   "name": "Prof. Dr. Armin Willingmann",
+   "party": "Minister für Wissenscha�, Energie, Klimaschutz und Umwelt",
+   "reden": 16,
+   "rate": 1.4
+  },
+  {
+   "name": "Christian Albrecht",
+   "party": "CDU",
+   "reden": 18,
+   "rate": 1.4
+  },
+  {
+   "name": "Daniel Sturm",
+   "party": "CDU",
+   "reden": 15,
+   "rate": 1.4
+  },
+  {
+   "name": "Matthias Lieschke",
+   "party": "fraktionslos",
+   "reden": 7,
+   "rate": 1.2
+  },
+  {
+   "name": "Michael Richter",
+   "party": "Minister der Finanzen",
+   "reden": 210,
+   "rate": 1.2
+  },
+  {
+   "name": "Sebas�an Striegel",
+   "party": "Grüne",
+   "reden": 27,
+   "rate": 1.0
+  },
+  {
+   "name": "Oliver Stegert",
+   "party": "SPD",
+   "reden": 11,
+   "rate": 0.9
+  },
+  {
+   "name": "Sven Rosomkiewicz",
+   "party": "CDU",
+   "reden": 17,
+   "rate": 0.8
+  },
+  {
+   "name": "Sandra Hietel-Heuer",
+   "party": "CDU",
+   "reden": 29,
+   "rate": 0.7
+  },
+  {
+   "name": "Eva Feußner",
+   "party": "CDU",
+   "reden": 30,
+   "rate": 0.5
+  },
+  {
+   "name": "Daniel Roi",
+   "party": "fraktionslos",
+   "reden": 11,
+   "rate": 0.1
+  },
+  {
+   "name": "Konstan�n Pot",
+   "party": "FDP",
+   "reden": 5,
+   "rate": 0.0
+  }
+ ],
+ "zwischenrufer": [
+  {
+   "person": "Guido Kosmehl",
+   "party": "FDP",
+   "n": 3342
+  },
+  {
+   "person": "Sebastian Striegel",
+   "party": "Grüne",
+   "n": 2241
+  },
+  {
+   "person": "Oliver Kirchner",
+   "party": "AfD",
+   "n": 1237
+  },
+  {
+   "person": "Ulrich Siegmund",
+   "party": "AfD",
+   "n": 1194
+  },
+  {
+   "person": "Olaf Meister",
+   "party": "Grüne",
+   "n": 1142
+  },
+  {
+   "person": "Cornelia Lüddemann",
+   "party": "Grüne",
+   "n": 1007
+  },
+  {
+   "person": "Eva von Angern",
+   "party": "Linke",
+   "n": 973
+  },
+  {
+   "person": "Tobias Rausch",
+   "party": "AfD",
+   "n": 850
+  },
+  {
+   "person": "Dr. Katja Pähle",
+   "party": "SPD",
+   "n": 844
+  },
+  {
+   "person": "Jan Scharfenort",
+   "party": "AfD",
+   "n": 700
+  },
+  {
+   "person": "Hendrik Lange",
+   "party": "Linke",
+   "n": 638
+  },
+  {
+   "person": "Guido Heuer",
+   "party": "CDU",
+   "n": 579
+  },
+  {
+   "person": "Marco Tullner",
+   "party": "CDU",
+   "n": 556
+  },
+  {
+   "person": "Jörg Bernstein",
+   "party": "FDP",
+   "n": 514
+  },
+  {
+   "person": "Ulrich Thomas",
+   "party": "CDU",
+   "n": 509
+  },
+  {
+   "person": "Daniel Roi",
+   "party": "AfD",
+   "n": 509
+  },
+  {
+   "person": "Lothar Waehler",
+   "party": "AfD",
+   "n": 491
+  },
+  {
+   "person": "Dr. Falko Grube",
+   "party": "SPD",
+   "n": 477
+  },
+  {
+   "person": "Kathrin Tarricone",
+   "party": "FDP",
+   "n": 410
+  },
+  {
+   "person": "Susan Sziborra-Seidlitz",
+   "party": "Grüne",
+   "n": 404
+  },
+  {
+   "person": "Frank Otto Lizureck",
+   "party": "AfD",
+   "n": 389
+  },
+  {
+   "person": "Stefan Ruland",
+   "party": "CDU",
+   "n": 382
+  },
+  {
+   "person": "Christian Hecht",
+   "party": "AfD",
+   "n": 372
+  },
+  {
+   "person": "Daniel Rausch",
+   "party": "AfD",
+   "n": 340
+  },
+  {
+   "person": "Nadine Koppehel",
+   "party": "AfD",
+   "n": 337
+  },
+  {
+   "person": "Frank Bommersbach",
+   "party": "CDU",
+   "n": 322
+  },
+  {
+   "person": "Wolfgang Aldag",
+   "party": "Grüne",
+   "n": 299
+  },
+  {
+   "person": "Dr. Hans-Thomas Tillschneider",
+   "party": "AfD",
+   "n": 275
+  },
+  {
+   "person": "Andreas Silbersack",
+   "party": "FDP",
+   "n": 258
+  },
+  {
+   "person": "Dorothea Frederking",
+   "party": "Grüne",
+   "n": 254
+  },
+  {
+   "person": "Siegfried Borgwardt",
+   "party": "CDU",
+   "n": 237
+  },
+  {
+   "person": "Juliane Kleemann",
+   "party": "SPD",
+   "n": 230
+  },
+  {
+   "person": "Stefan Gebhardt",
+   "party": "Linke",
+   "n": 216
+  },
+  {
+   "person": "Sandra Hietel-Heuer",
+   "party": "CDU",
+   "n": 208
+  },
+  {
+   "person": "Wulf Gallert",
+   "party": "Linke",
+   "n": 204
+  },
+  {
+   "person": "Alexander Räuscher",
+   "party": "CDU",
+   "n": 175
+  },
+  {
+   "person": "Felix Zietmann",
+   "party": "AfD",
+   "n": 162
+  },
+  {
+   "person": "Rüdiger Erben",
+   "party": "SPD",
+   "n": 157
+  },
+  {
+   "person": "Holger Hövelmann",
+   "party": "SPD",
+   "n": 152
+  },
+  {
+   "person": "Florian Schröder",
+   "party": "AfD",
+   "n": 141
+  },
+  {
+   "person": "Thomas Lippmann",
+   "party": "Linke",
+   "n": 137
+  },
+  {
+   "person": "Matthias Redlich",
+   "party": "CDU",
+   "n": 135
+  },
+  {
+   "person": "Andreas Schumann",
+   "party": "CDU",
+   "n": 129
+  },
+  {
+   "person": "Angela Gorr",
+   "party": "CDU",
+   "n": 127
+  },
+  {
+   "person": "Markus Kurze",
+   "party": "CDU",
+   "n": 118
+  },
+  {
+   "person": "Anne-Marie Keding",
+   "party": "CDU",
+   "n": 117
+  },
+  {
+   "person": "Kristin Heiß",
+   "party": "Linke",
+   "n": 116
+  },
+  {
+   "person": "Dr. Andreas Schmidt",
+   "party": "SPD",
+   "n": 105
+  },
+  {
+   "person": "Tobias Krull",
+   "party": "CDU",
+   "n": 104
+  },
+  {
+   "person": "Dr. Jan Moldenhauer",
+   "party": "AfD",
+   "n": 98
+  },
+  {
+   "person": "Hannes Loth",
+   "party": "AfD",
+   "n": 95
+  },
+  {
+   "person": "Ministerin Eva Feußner",
+   "party": "Regierung",
+   "n": 90
+  },
+  {
+   "person": "Sven Rosomkiewicz",
+   "party": "CDU",
+   "n": 87
+  },
+  {
+   "person": "Konstantin Pott",
+   "party": "FDP",
+   "n": 80
+  },
+  {
+   "person": "Monika Hohmann",
+   "party": "Linke",
+   "n": 57
+  },
+  {
+   "person": "Kerstin Eisenreich",
+   "party": "Linke",
+   "n": 56
+  },
+  {
+   "person": "Michael Scheffler",
+   "party": "CDU",
+   "n": 55
+  },
+  {
+   "person": "Minister Sven Schulze",
+   "party": "Regierung",
+   "n": 53
+  },
+  {
+   "person": "Nicole Anger",
+   "party": "Linke",
+   "n": 44
+  },
+  {
+   "person": "Eva Feußner",
+   "party": "CDU",
+   "n": 44
+  },
+  {
+   "person": "Tim Teßmann",
+   "party": "CDU",
+   "n": 39
+  },
+  {
+   "person": "Katrin Gensecke",
+   "party": "SPD",
+   "n": 37
+  },
+  {
+   "person": "Detlef Gürth",
+   "party": "CDU",
+   "n": 37
+  },
+  {
+   "person": "Ministerin Dr. Lydia Hüskens",
+   "party": "Regierung",
+   "n": 36
+  },
+  {
+   "person": "Thomas Korell",
+   "party": "AfD",
+   "n": 36
+  },
+  {
+   "person": "Daniel Sturm",
+   "party": "CDU",
+   "n": 34
+  },
+  {
+   "person": "Matthias Lieschke",
+   "party": "AfD",
+   "n": 33
+  },
+  {
+   "person": "Dr. Anja Schneider",
+   "party": "CDU",
+   "n": 30
+  },
+  {
+   "person": "Chris Schulenburg",
+   "party": "CDU",
+   "n": 29
+  },
+  {
+   "person": "Stephen Gerhard Stehli",
+   "party": "CDU",
+   "n": 29
+  },
+  {
+   "person": "Thomas Staudt",
+   "party": "CDU",
+   "n": 28
+  },
+  {
+   "person": "Gordon Köhler",
+   "party": "AfD",
+   "n": 27
+  },
+  {
+   "person": "Thomas Krüger",
+   "party": "CDU",
+   "n": 25
+  },
+  {
+   "person": "Dr. Heide Richter-Airijoki",
+   "party": "SPD",
+   "n": 22
+  },
+  {
+   "person": "Ministerin Petra Grimm-Benne",
+   "party": "Regierung",
+   "n": 21
+  },
+  {
+   "person": "Daniel Wald",
+   "party": "AfD",
+   "n": 20
+  },
+  {
+   "person": "Hagen Kohl",
+   "party": "AfD",
+   "n": 20
+  },
+  {
+   "person": "Dr. Gunnar Schellenberger",
+   "party": "CDU",
+   "n": 20
+  },
+  {
+   "person": "Lars-Jörn Zimmer",
+   "party": "CDU",
+   "n": 20
+  },
+  {
+   "person": "Kerstin Godenrath",
+   "party": "CDU",
+   "n": 19
+  },
+  {
+   "person": "Matthias Büttner",
+   "party": "AfD",
+   "n": 17
+  },
+  {
+   "person": "Ministerpräsident Sven Schulze",
+   "party": "Regierung",
+   "n": 16
+  },
+  {
+   "person": "Dr. Lydia Hüskens",
+   "party": "FDP",
+   "n": 14
+  },
+  {
+   "person": "Elrid Pasbrig",
+   "party": "SPD",
+   "n": 14
+  },
+  {
+   "person": "Margret Wendt",
+   "party": "AfD",
+   "n": 11
+  },
+  {
+   "person": "Andreas Henke",
+   "party": "Linke",
+   "n": 11
+  },
+  {
+   "person": "Xenia Sabrina Kühn",
+   "party": "CDU",
+   "n": 11
+  },
+  {
+   "person": "Carsten Borchert",
+   "party": "CDU",
+   "n": 11
+  },
+  {
+   "person": "Henriette Quade",
+   "party": "Linke",
+   "n": 10
+  },
+  {
+   "person": "Sven Czekalla",
+   "party": "CDU",
+   "n": 10
+  },
+  {
+   "person": "Ministerpräsident Dr. Reiner Haseloff",
+   "party": "Regierung",
+   "n": 9
+  },
+  {
+   "person": "Johannes Hauser",
+   "party": "FDP",
+   "n": 9
+  },
+  {
+   "person": "Dietmar Krause",
+   "party": "CDU",
+   "n": 8
+  },
+  {
+   "person": "Guido Henke",
+   "party": "Linke",
+   "n": 7
+  },
+  {
+   "person": "Minister Michael Richter",
+   "party": "Regierung",
+   "n": 7
+  },
+  {
+   "person": "Minister Prof. Dr. Armin Willingmann",
+   "party": "Regierung",
+   "n": 6
+  },
+  {
+   "person": "Mathias Knispel",
+   "party": "AfD",
+   "n": 5
+  },
+  {
+   "person": "Sandra Hietel",
+   "party": "CDU",
+   "n": 5
+  },
+  {
+   "person": "Xenia Sabrina Schüßler",
+   "party": "CDU",
+   "n": 4
+  },
+  {
+   "person": "Elke Simon-Kuch",
+   "party": "CDU",
+   "n": 4
+  },
+  {
+   "person": "Ministerin Dr. Tamara Zieschang",
+   "party": "Regierung",
+   "n": 4
+  },
+  {
+   "person": "Christian Mertens",
+   "party": "AfD",
+   "n": 4
+  },
+  {
+   "person": "Jan Moldenhauer",
+   "party": "AfD",
+   "n": 3
+  },
+  {
+   "person": "Minister Rainer Robra",
+   "party": "Regierung",
+   "n": 3
+  },
+  {
+   "person": "Maximilian Gludau",
+   "party": "FDP",
+   "n": 3
+  },
+  {
+   "person": "Herrn Striegel",
+   "party": "Grüne",
+   "n": 3
+  },
+  {
+   "person": "Oliver Stegert",
+   "party": "SPD",
+   "n": 3
+  },
+  {
+   "person": "Daniel Roi",
+   "party": "fraktionslos",
+   "n": 3
+  },
+  {
+   "person": "Cornelia Lüdde- mann",
+   "party": "Grüne",
+   "n": 2
+  },
+  {
+   "person": "Christian Albrecht",
+   "party": "CDU",
+   "n": 2
+  },
+  {
+   "person": "Henriette Quade",
+   "party": "fraktionslos",
+   "n": 2
+  },
+  {
+   "person": "Guido Kosmehl",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Guide Kosmehl",
+   "party": "FDP",
+   "n": 1
+  },
+  {
+   "person": "Susann Sziborra-Seidlitz",
+   "party": "Grüne",
+   "n": 1
+  },
+  {
+   "person": "Sziborra-Seidlitz",
+   "party": "Grüne",
+   "n": 1
+  },
+  {
+   "person": "Thomas Keindorf",
+   "party": "CDU",
+   "n": 1
+  },
+  {
+   "person": "Ministerin PetraGrimm-Benne",
+   "party": "Regierung",
+   "n": 1
+  },
+  {
+   "person": "Genau! Sebastian Striegel",
+   "party": "Grüne",
+   "n": 1
+  },
+  {
+   "person": "Frau Pähle",
+   "party": "SPD",
+   "n": 1
+  },
+  {
+   "person": "Das ist Fanatismus! Hendrik Lange",
+   "party": "Linke",
+   "n": 1
+  },
+  {
+   "person": "Chris- tian Hecht",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Angern",
+   "party": "Linke",
+   "n": 1
+  },
+  {
+   "person": "Dr. Hans Thomas Tillschneider",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Stefan Ruhland",
+   "party": "CDU",
+   "n": 1
+  },
+  {
+   "person": "Holger Stahlknecht",
+   "party": "CDU",
+   "n": 1
+  },
+  {
+   "person": "René Barthel",
+   "party": "CDU",
+   "n": 1
+  },
+  {
+   "person": "Ministerin Franziska Weidinger",
+   "party": "Regierung",
+   "n": 1
+  },
+  {
+   "person": "Monika Homann",
+   "party": "Linke",
+   "n": 1
+  },
+  {
+   "person": "Ministerin Dr. Lydia Hüskens und von Ulrich Thomas",
+   "party": "CDU",
+   "n": 1
+  },
+  {
+   "person": "Olaf Feuerborn",
+   "party": "CDU",
+   "n": 1
+  },
+  {
+   "person": "Olaf Meister",
+   "party": "CDU",
+   "n": 1
+  },
+  {
+   "person": "Ministerin Dr. Lydia Hüskens lachend",
+   "party": "Regierung",
+   "n": 1
+  },
+  {
+   "person": "Oliver Kirch- ner",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Minister Jan Riedel",
+   "party": "Regierung",
+   "n": 1
+  },
+  {
+   "person": "Ministerin Hüskens",
+   "party": "Regierung",
+   "n": 1
+  },
+  {
+   "person": "Matthias Lieschke",
+   "party": "fraktionslos",
+   "n": 1
+  },
+  {
+   "person": "Schwachsinn! Marco Tullner",
+   "party": "CDU",
+   "n": 1
+  },
+  {
+   "person": "Abg. Sebastian Striegel",
+   "party": "Grüne",
+   "n": 1
+  },
+  {
+   "person": "Sebastian Striegel und von Cornelia Lüddemann",
+   "party": "Grüne",
+   "n": 1
+  },
+  {
+   "person": "Katja Pähle",
+   "party": "SPD",
+   "n": 1
+  },
+  {
+   "person": "Siegmund",
+   "party": "AfD",
+   "n": 1
+  },
+  {
+   "person": "Karin Tschernich-Weiske",
+   "party": "CDU",
+   "n": 1
+  },
+  {
+   "person": "Abg. Guido Kosmehl",
+   "party": "FDP",
+   "n": 1
+  }
+ ]
+}
