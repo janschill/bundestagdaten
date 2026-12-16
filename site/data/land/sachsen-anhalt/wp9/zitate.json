@@ -1,12 +1,12 @@
 {
- "gesamt": 501,
+ "gesamt": 526,
  "jahre": [
   2026
  ],
  "haeufig": [
   {
    "quote": "Ja!",
-   "n": 33
+   "n": 37
   },
   {
    "quote": "Genau!",
@@ -21,6 +21,10 @@
    "n": 5
   },
   {
+   "quote": "Nein!",
+   "n": 4
+  },
+  {
    "quote": "Doch!",
    "n": 3
   },
@@ -30,10 +34,6 @@
   },
   {
    "quote": "Was?",
-   "n": 3
-  },
-  {
-   "quote": "Nein!",
    "n": 3
   },
   {
@@ -55,164 +55,164 @@
  ],
  "zuletzt": [
   {
-   "quote": "Nein, nur fragen!",
-   "person": "Dr. Katja Pähle",
-   "party": "SPD",
-   "to_speaker": "Dr. Claudia Wittig",
-   "to_party": "BSW",
-   "date": "2026-11-19"
+   "quote": "Warten wir es einmal ab!",
+   "person": "Oliver Kirchner",
+   "party": "AfD",
+   "to_speaker": "Sven Schulze",
+   "to_party": "CDU",
+   "date": "2026-12-08"
+  },
+  {
+   "quote": "Die AfD hatte nie eine Mehrheit!",
+   "person": "Leonie Bronkalla",
+   "party": "Grüne",
+   "to_speaker": "Oliver Kirchner",
+   "to_party": "AfD",
+   "date": "2026-12-08"
+  },
+  {
+   "quote": "Nein!",
+   "person": "Karin Tschernich-Weiske",
+   "party": "CDU",
+   "to_speaker": "Sven Schulze",
+   "to_party": "CDU",
+   "date": "2026-12-08"
   },
   {
    "quote": "Ja!",
-   "person": "Daniel Roi",
+   "person": "Dr. Hans-Thomas Tillschneider",
    "party": "AfD",
-   "to_speaker": "Dr. Hans-Thomas Tillschneider",
-   "to_party": "AfD",
-   "date": "2026-11-19"
+   "to_speaker": "Eva von Angern",
+   "to_party": "Linke",
+   "date": "2026-12-08"
   },
   {
-   "quote": "Das ist doch Quatsch!",
-   "person": "Susan Sziborra-Seidlitz",
-   "party": "Grüne",
-   "to_speaker": "Dr. Hans-Thomas Tillschneider",
-   "to_party": "AfD",
-   "date": "2026-11-19"
+   "quote": "Ja!",
+   "person": "Ministerpräsident Ulrich Siegmund",
+   "party": "Regierung",
+   "to_speaker": "Susan Sziborra-Seidlitz",
+   "to_party": "Grüne",
+   "date": "2026-12-08"
   },
   {
-   "quote": "Paulanergarten!",
-   "person": "Susan Sziborra-Seidlitz",
-   "party": "Grüne",
-   "to_speaker": "Dr. Hans-Thomas Tillschneider",
-   "to_party": "AfD",
-   "date": "2026-11-19"
-  },
-  {
-   "quote": "Paulanergarten!",
-   "person": "Susan Sziborra-Seidlitz",
-   "party": "Grüne",
-   "to_speaker": "Dr. Hans-Thomas Tillschneider",
-   "to_party": "AfD",
-   "date": "2026-11-19"
-  },
-  {
-   "quote": "Genau!",
-   "person": "Daniel Roi",
+   "quote": "Kolleg*innen!",
+   "person": "Christian Ulrich Hecht",
    "party": "AfD",
-   "to_speaker": "Dr. Hans-Thomas Tillschneider",
-   "to_party": "AfD",
-   "date": "2026-11-19"
+   "to_speaker": "Susan Sziborra-Seidlitz",
+   "to_party": "Grüne",
+   "date": "2026-12-08"
   },
   {
-   "quote": "Richtig!",
-   "person": "Daniel Roi",
-   "party": "AfD",
-   "to_speaker": "Dr. Hans-Thomas Tillschneider",
-   "to_party": "AfD",
-   "date": "2026-11-19"
-  },
-  {
-   "quote": "Das war mir klar!",
+   "quote": "Verharmlosen!",
    "person": "Oliver Kirchner",
    "party": "AfD",
-   "to_speaker": "Jan Riedel",
-   "to_party": "Minister für Bildung",
-   "date": "2026-11-19"
+   "to_speaker": "Susan Sziborra-Seidlitz",
+   "to_party": "Grüne",
+   "date": "2026-12-08"
   },
   {
-   "quote": "Zu Recht!",
-   "person": "Hendrik Lange",
-   "party": "Linke",
-   "to_speaker": "Dr. Hans-Thomas Tillschneider",
-   "to_party": "AfD",
-   "date": "2026-11-19"
-  },
-  {
-   "quote": "Großartige Antwort!",
-   "person": "Marco Tullner",
-   "party": "CDU",
-   "to_speaker": "Jan Riedel",
-   "to_party": "Minister für Bildung",
-   "date": "2026-11-19"
-  },
-  {
-   "quote": "Das ist eindeutig Werbung!",
-   "person": "Eva von Angern",
-   "party": "Linke",
-   "to_speaker": "Marco Tullner",
-   "to_party": "CDU",
-   "date": "2026-11-19"
-  },
-  {
-   "quote": "Nein, hat er nicht! - Minister Jan Riedel lacht",
-   "person": "Eva von Angern",
-   "party": "Linke",
-   "to_speaker": "Marco Tullner",
-   "to_party": "CDU",
-   "date": "2026-11-19"
-  },
-  {
-   "quote": "Wusste ich nicht!",
-   "person": "Dr. Hans-Thomas Tillschneider",
+   "quote": "Habt ja 30 Jahre Zeit gehabt! Hättet ihr es mal gemacht!",
+   "person": "Oliver Kirchner",
    "party": "AfD",
-   "to_speaker": "Jan Riedel",
-   "to_party": "Minister für Bildung",
-   "date": "2026-11-19"
+   "to_speaker": "Susan Sziborra-Seidlitz",
+   "to_party": "Grüne",
+   "date": "2026-12-08"
   },
   {
-   "quote": "Ja - -!",
-   "person": "Dr. Hans-Thomas Tillschneider",
-   "party": "AfD",
-   "to_speaker": "Jan Riedel",
-   "to_party": "Minister für Bildung",
-   "date": "2026-11-19"
-  },
-  {
-   "quote": "Wir können gern mal über die Einkommenssituation von Menschen in Sachsen-Anhalt reden!",
-   "person": "Eva von Angern",
-   "party": "Linke",
-   "to_speaker": "Sebastian Killinger",
-   "to_party": "AfD",
-   "date": "2026-11-19"
-  },
-  {
-   "quote": "Und was kostet da eine Karte und wer kann sich die leisten?",
-   "person": "Hendrik Lange",
-   "party": "Linke",
-   "to_speaker": "Sebastian Killinger",
-   "to_party": "AfD",
-   "date": "2026-11-19"
-  },
-  {
-   "quote": "Auch die ganzen Musicals!",
-   "person": "Jan Scharfenort",
-   "party": "AfD",
-   "to_speaker": "Sebastian Killinger",
-   "to_party": "AfD",
-   "date": "2026-11-19"
-  },
-  {
-   "quote": "Theater, nur Theater!",
-   "person": "Olaf Meister",
-   "party": "Grüne",
-   "to_speaker": "Dr. Falko Grube",
-   "to_party": "SPD",
-   "date": "2026-11-19"
-  },
-  {
-   "quote": "Zeigen Sie mir mal das Theater, wo das geht!",
-   "person": "Olaf Meister",
-   "party": "Grüne",
-   "to_speaker": "Sebastian Killinger",
-   "to_party": "AfD",
-   "date": "2026-11-19"
-  },
-  {
-   "quote": "Herrliches Theater! Wozu brauchen wir in Magdeburg ein Theater? Er kann das doch allein!",
+   "quote": "Ihr geht alle zum Psychologen!",
    "person": "Lothar Waehler",
    "party": "AfD",
-   "to_speaker": "Dr. Falko Grube",
-   "to_party": "SPD",
-   "date": "2026-11-19"
+   "to_speaker": "Susan Sziborra-Seidlitz",
+   "to_party": "Grüne",
+   "date": "2026-12-08"
+  },
+  {
+   "quote": "Machen Sie das!",
+   "person": "Lothar Waehler",
+   "party": "AfD",
+   "to_speaker": "Susan Sziborra-Seidlitz",
+   "to_party": "Grüne",
+   "date": "2026-12-08"
+  },
+  {
+   "quote": "Sie haben 60 % nicht gewählt!",
+   "person": "Leonie Bronkalla",
+   "party": "Grüne",
+   "to_speaker": "Oliver Kirchner",
+   "to_party": "AfD",
+   "date": "2026-12-08"
+  },
+  {
+   "quote": "Ja!",
+   "person": "Olaf Meister",
+   "party": "Grüne",
+   "to_speaker": "Oliver Kirchner",
+   "to_party": "AfD",
+   "date": "2026-12-08"
+  },
+  {
+   "quote": "Das ist falsch!",
+   "person": "Wolfgang Aldag",
+   "party": "Grüne",
+   "to_speaker": "Oliver Kirchner",
+   "to_party": "AfD",
+   "date": "2026-12-08"
+  },
+  {
+   "quote": "Albern!",
+   "person": "Lothar Waehler",
+   "party": "AfD",
+   "to_speaker": "Susan Sziborra-Seidlitz",
+   "to_party": "Grüne",
+   "date": "2026-12-08"
+  },
+  {
+   "quote": "Sie haben die Demokratie nicht verstanden!",
+   "person": "Madeleine Linke",
+   "party": "Grüne",
+   "to_speaker": "Oliver Kirchner",
+   "to_party": "AfD",
+   "date": "2026-12-08"
+  },
+  {
+   "quote": "Schämen Sie sich!",
+   "person": "Mustafa Groener",
+   "party": "Linke",
+   "to_speaker": "Oliver Kirchner",
+   "to_party": "AfD",
+   "date": "2026-12-08"
+  },
+  {
+   "quote": "Sie haben Angst!",
+   "person": "Beatrice Lindhorst",
+   "party": "Grüne",
+   "to_speaker": "Oliver Kirchner",
+   "to_party": "AfD",
+   "date": "2026-12-08"
+  },
+  {
+   "quote": "Ehrlich! Was für ein Scheiß!",
+   "person": "Lothar Waehler",
+   "party": "AfD",
+   "to_speaker": "Sven Schulze",
+   "to_party": "CDU",
+   "date": "2026-12-08"
+  },
+  {
+   "quote": "Stimmzettel kontrolliert, oder was!",
+   "person": "Daniel Roi",
+   "party": "AfD",
+   "to_speaker": "Sven Schulze",
+   "to_party": "CDU",
+   "date": "2026-12-08"
+  },
+  {
+   "quote": "Also, wir waren ja auch hier!",
+   "person": "Lothar Waehler",
+   "party": "AfD",
+   "to_speaker": "Sven Schulze",
+   "to_party": "CDU",
+   "date": "2026-12-08"
   }
  ]
 }

@@ -1,19 +1,19 @@
 [
  {
   "party": "AfD",
-  "share": 0.899
+  "share": 0.906
  },
  {
   "party": "Linke",
-  "share": 0.73
- },
- {
-  "party": "Grüne",
-  "share": 0.729
+  "share": 0.709
  },
  {
   "party": "CDU",
-  "share": 0.611
+  "share": 0.696
+ },
+ {
+  "party": "Grüne",
+  "share": 0.648
  },
  {
   "party": "BSW",
@@ -21,6 +21,6 @@
  },
  {
   "party": "SPD",
-  "share": 0.511
+  "share": 0.485
  }
 ]

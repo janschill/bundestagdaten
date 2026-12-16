@@ -60,11 +60,11 @@
   },
   {
    "wp": 9,
-   "sitzungen": 4,
-   "reden": 419,
-   "ereignisse": 2231,
+   "sitzungen": 5,
+   "reden": 438,
+   "ereignisse": 2375,
    "von": "2026-10-06",
-   "bis": "2026-11-19",
+   "bis": "2026-12-08",
    "fraktionen": [
     "CDU",
     "SPD",
@@ -97,9 +97,9 @@
     }
    ],
    "kennzahlen": {
-    "beifall_je_1000": 4.3,
+    "beifall_je_1000": 4.6,
     "zurufe_je_1000": 4.4,
-    "beifall_fremd_anteil": 0.312
+    "beifall_fremd_anteil": 0.332
    }
   }
  ]

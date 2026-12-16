@@ -1,64 +1,197 @@
 [
  [
-  "Nein, nur fragen!",
-  "Dr. Katja Pähle",
-  "SPD",
-  "Dr. Claudia Wittig",
-  "2026-11-19"
- ],
- [
-  "Na, erst mal in Sachsen-Anhalt!",
-  "Eva von Angern",
-  "Linke",
-  "Dennis-Tobias Helmich",
-  "2026-11-19"
- ],
- [
-  "Genau!",
-  "Volker Olenicak",
-  "AfD",
-  "Dr. Hans-Thomas Tillschneider",
-  "2026-11-19"
- ],
- [
-  "Das ist doch Quatsch!",
-  "Susan Sziborra-Seidlitz",
-  "Grüne",
-  "Dr. Hans-Thomas Tillschneider",
-  "2026-11-19"
- ],
- [
-  "Paulanergarten!",
-  "Susan Sziborra-Seidlitz",
-  "Grüne",
-  "Dr. Hans-Thomas Tillschneider",
-  "2026-11-19"
- ],
- [
-  "Paulanergarten!",
-  "Susan Sziborra-Seidlitz",
-  "Grüne",
-  "Dr. Hans-Thomas Tillschneider",
-  "2026-11-19"
- ],
- [
-  "Genau!",
-  "Daniel Roi",
-  "AfD",
-  "Dr. Hans-Thomas Tillschneider",
-  "2026-11-19"
- ],
- [
-  "Richtig!",
-  "Daniel Roi",
-  "AfD",
-  "Dr. Hans-Thomas Tillschneider",
-  "2026-11-19"
- ],
- [
-  "Das war mir klar!",
+  "Warten wir es einmal ab!",
   "Oliver Kirchner",
   "AfD",
+  "Sven Schulze",
+  "2026-12-08"
+ ],
+ [
+  "Sie haben die Demokratie nicht verstanden!",
+  "Madeleine Linke",
+  "Grüne",
+  "Oliver Kirchner",
+  "2026-12-08"
+ ],
+ [
+  "Ja!",
+  "Dr. Hans-Thomas Tillschneider",
+  "AfD",
+  "Eva von Angern",
+  "2026-12-08"
+ ],
+ [
+  "Ja!",
+  "Ministerpräsident Ulrich Siegmund",
+  "Regierung",
+  "Susan Sziborra-Seidlitz",
+  "2026-12-08"
+ ],
+ [
+  "Kolleg*innen!",
+  "Christian Ulrich Hecht",
+  "AfD",
+  "Susan Sziborra-Seidlitz",
+  "2026-12-08"
+ ],
+ [
+  "Verharmlosen!",
+  "Oliver Kirchner",
+  "AfD",
+  "Susan Sziborra-Seidlitz",
+  "2026-12-08"
+ ],
+ [
+  "Habt ja 30 Jahre Zeit gehabt! Hättet ihr es mal gemacht!",
+  "Oliver Kirchner",
+  "AfD",
+  "Susan Sziborra-Seidlitz",
+  "2026-12-08"
+ ],
+ [
+  "Albern!",
+  "Lothar Waehler",
+  "AfD",
+  "Susan Sziborra-Seidlitz",
+  "2026-12-08"
+ ],
+ [
+  "Machen Sie das!",
+  "Lothar Waehler",
+  "AfD",
+  "Susan Sziborra-Seidlitz",
+  "2026-12-08"
+ ],
+ [
+  "Sie haben 60 % nicht gewählt!",
+  "Leonie Bronkalla",
+  "Grüne",
+  "Oliver Kirchner",
+  "2026-12-08"
+ ],
+ [
+  "Ja!",
+  "Olaf Meister",
+  "Grüne",
+  "Oliver Kirchner",
+  "2026-12-08"
+ ],
+ [
+  "Das ist falsch!",
+  "Wolfgang Aldag",
+  "Grüne",
+  "Oliver Kirchner",
+  "2026-12-08"
+ ],
+ [
+  "Die AfD hatte nie eine Mehrheit!",
+  "Leonie Bronkalla",
+  "Grüne",
+  "Oliver Kirchner",
+  "2026-12-08"
+ ],
+ [
+  "Ihr geht alle zum Psychologen!",
+  "Lothar Waehler",
+  "AfD",
+  "Susan Sziborra-Seidlitz",
+  "2026-12-08"
+ ],
+ [
+  "Sie haben Angst!",
+  "Beatrice Lindhorst",
+  "Grüne",
+  "Oliver Kirchner",
+  "2026-12-08"
+ ],
+ [
+  "So ist es!",
+  "Wolfgang Aldag",
+  "Grüne",
+  "Sven Schulze",
+  "2026-12-08"
+ ],
+ [
+  "Die stehen auf dem Domplatz, nicht Sie!",
+  "Eric Roman Stehr",
+  "Linke",
+  "Oliver Kirchner",
+  "2026-12-08"
+ ],
+ [
+  "Nein!",
+  "Karin Tschernich-Weiske",
+  "CDU",
+  "Sven Schulze",
+  "2026-12-08"
+ ],
+ [
+  "Ehrlich! Was für ein Scheiß!",
+  "Lothar Waehler",
+  "AfD",
+  "Sven Schulze",
+  "2026-12-08"
+ ],
+ [
+  "Stimmzettel kontrolliert, oder was!",
+  "Daniel Roi",
+  "AfD",
+  "Sven Schulze",
+  "2026-12-08"
+ ],
+ [
+  "Also, wir waren ja auch hier!",
+  "Lothar Waehler",
+  "AfD",
+  "Sven Schulze",
+  "2026-12-08"
+ ],
+ [
+  "Schämen Sie sich!",
+  "Mustafa Groener",
+  "Linke",
+  "Oliver Kirchner",
+  "2026-12-08"
+ ],
+ [
+  "Schämen Sie sich!",
+  "Mustafa Groener",
+  "Linke",
+  "Oliver Kirchner",
+  "2026-12-08"
+ ],
+ [
+  "Gut so!",
+  "Andreas Schmidt",
+  "SPD",
+  "Oliver Kirchner",
+  "2026-12-08"
+ ],
+ [
+  "Ja!",
+  "Eva von Angern",
+  "Linke",
+  "Oliver Kirchner",
+  "2026-12-08"
+ ],
+ [
+  "Genau!",
+  "Daniel Roi",
+  "AfD",
+  "Dr. Hans-Thomas Tillschneider",
+  "2026-11-19"
+ ],
+ [
+  "Das ist eindeutig Werbung!",
+  "Eva von Angern",
+  "Linke",
+  "Marco Tullner",
+  "2026-11-19"
+ ],
+ [
+  "Großartige Antwort!",
+  "Marco Tullner",
+  "CDU",
   "Jan Riedel",
   "2026-11-19"
  ],
@@ -70,17 +203,59 @@
   "2026-11-19"
  ],
  [
-  "Großartige Antwort!",
-  "Marco Tullner",
-  "CDU",
+  "Das war mir klar!",
+  "Oliver Kirchner",
+  "AfD",
   "Jan Riedel",
   "2026-11-19"
  ],
  [
-  "Das ist eindeutig Werbung!",
-  "Eva von Angern",
-  "Linke",
-  "Marco Tullner",
+  "Richtig!",
+  "Daniel Roi",
+  "AfD",
+  "Dr. Hans-Thomas Tillschneider",
+  "2026-11-19"
+ ],
+ [
+  "Ja!",
+  "Daniel Roi",
+  "AfD",
+  "Dr. Hans-Thomas Tillschneider",
+  "2026-11-19"
+ ],
+ [
+  "Paulanergarten!",
+  "Susan Sziborra-Seidlitz",
+  "Grüne",
+  "Dr. Hans-Thomas Tillschneider",
+  "2026-11-19"
+ ],
+ [
+  "Paulanergarten!",
+  "Susan Sziborra-Seidlitz",
+  "Grüne",
+  "Dr. Hans-Thomas Tillschneider",
+  "2026-11-19"
+ ],
+ [
+  "Das ist doch Quatsch!",
+  "Susan Sziborra-Seidlitz",
+  "Grüne",
+  "Dr. Hans-Thomas Tillschneider",
+  "2026-11-19"
+ ],
+ [
+  "Genau!",
+  "Volker Olenicak",
+  "AfD",
+  "Dr. Hans-Thomas Tillschneider",
+  "2026-11-19"
+ ],
+ [
+  "Wusste ich nicht!",
+  "Dr. Hans-Thomas Tillschneider",
+  "AfD",
+  "Jan Riedel",
   "2026-11-19"
  ],
  [
@@ -91,10 +266,10 @@
   "2026-11-19"
  ],
  [
-  "Wusste ich nicht!",
-  "Dr. Hans-Thomas Tillschneider",
+  "Ja!",
+  "Lothar Waehler",
   "AfD",
-  "Jan Riedel",
+  "Dr. Falko Grube",
   "2026-11-19"
  ],
  [
@@ -175,27 +350,6 @@
   "2026-11-19"
  ],
  [
-  "Ja!",
-  "Lothar Waehler",
-  "AfD",
-  "Dr. Falko Grube",
-  "2026-11-19"
- ],
- [
-  "Jetzt könnte der Name Robra mal fallen!",
-  "Marco Tullner",
-  "CDU",
-  "Dr. Falko Grube",
-  "2026-11-19"
- ],
- [
-  "Ja!",
-  "Daniel Roi",
-  "AfD",
-  "Dr. Hans-Thomas Tillschneider",
-  "2026-11-19"
- ],
- [
   "Richtig!",
   "Sandra Hietel-Heuer",
   "CDU",
@@ -203,16 +357,30 @@
   "2026-11-19"
  ],
  [
-  "Natürlich!",
-  "Oliver Kirchner",
-  "AfD",
-  "Gitta Susann Hartenstein-Wiermann",
+  "Na, erst mal in Sachsen-Anhalt!",
+  "Eva von Angern",
+  "Linke",
+  "Dennis-Tobias Helmich",
+  "2026-11-19"
+ ],
+ [
+  "Wirklich Unsinn!",
+  "Olaf Meister",
+  "Grüne",
+  "Michael Reim",
   "2026-11-19"
  ],
  [
   "Das hat er!",
   "Sandra Hietel-Heuer",
   "CDU",
+  "Daniel Sturm",
+  "2026-11-19"
+ ],
+ [
+  "Ach so!",
+  "Eva von Angern",
+  "Linke",
   "Daniel Sturm",
   "2026-11-19"
  ],
@@ -273,6 +441,13 @@
   "2026-11-19"
  ],
  [
+  "Bitte!",
+  "Daniel Roi",
+  "AfD",
+  "Dr. Falko Grube",
+  "2026-11-19"
+ ],
+ [
   "Danger Dan?",
   "Susan Sziborra-Seidlitz",
   "Grüne",
@@ -308,10 +483,10 @@
   "2026-11-19"
  ],
  [
-  "Wirklich Unsinn!",
-  "Olaf Meister",
-  "Grüne",
-  "Michael Reim",
+  "Es hat ein dramatisches Ende!",
+  "Eva von Angern",
+  "Linke",
+  "Dr. Falko Grube",
   "2026-11-19"
  ],
  [
@@ -385,17 +560,17 @@
   "2026-11-19"
  ],
  [
-  "Ach so!",
-  "Eva von Angern",
-  "Linke",
-  "Daniel Sturm",
+  "Jetzt könnte der Name Robra mal fallen!",
+  "Marco Tullner",
+  "CDU",
+  "Dr. Falko Grube",
   "2026-11-19"
  ],
  [
-  "Es hat ein dramatisches Ende!",
-  "Eva von Angern",
-  "Linke",
-  "Dr. Falko Grube",
+  "Weil sie sich keine Klimaanlage leisten können wegen eurer Klimapolitik!",
+  "Jan Scharfenort",
+  "AfD",
+  "Leonie Bronkalla",
   "2026-11-19"
  ],
  [
@@ -406,17 +581,10 @@
   "2026-11-19"
  ],
  [
-  "41 Millionen €!",
-  "Felix Zietmann",
+  "Nein, natürlich nicht!",
+  "Jan Scharfenort",
   "AfD",
-  "Dr. Falko Grube",
-  "2026-11-19"
- ],
- [
-  "Aha!",
-  "Oliver Kirchner",
-  "AfD",
-  "Dr. Falko Grube",
+  "Juliane Kleemann",
   "2026-11-19"
  ],
  [
@@ -602,13 +770,6 @@
   "2026-11-19"
  ],
  [
-  "Nein, natürlich nicht!",
-  "Jan Scharfenort",
-  "AfD",
-  "Juliane Kleemann",
-  "2026-11-19"
- ],
- [
   "Warum müssen die dann subventioniert werden, Herr Lange, wenn die so gut sind?",
   "Dr. Jan Moldenhauer",
   "AfD",
@@ -616,10 +777,24 @@
   "2026-11-19"
  ],
  [
-  "Ach was!",
-  "Christian Ulrich Hecht",
+  "41 Millionen €!",
+  "Felix Zietmann",
   "AfD",
-  "Margitta Kriebel",
+  "Dr. Falko Grube",
+  "2026-11-19"
+ ],
+ [
+  "Ah!",
+  "Dr. Jan Moldenhauer",
+  "AfD",
+  "Hendrik Lange",
+  "2026-11-19"
+ ],
+ [
+  "Aha!",
+  "Oliver Kirchner",
+  "AfD",
+  "Dr. Falko Grube",
   "2026-11-19"
  ],
  [
@@ -686,10 +861,10 @@
   "2026-11-19"
  ],
  [
-  "Weil sie sich keine Klimaanlage leisten können wegen eurer Klimapolitik!",
-  "Jan Scharfenort",
+  "Natürlich!",
+  "Oliver Kirchner",
   "AfD",
-  "Leonie Bronkalla",
+  "Gitta Susann Hartenstein-Wiermann",
   "2026-11-19"
  ],
  [
@@ -700,17 +875,17 @@
   "2026-11-19"
  ],
  [
-  "Was denn jetzt? Kriegsfeindlich sein oder Treibhausgas?",
-  "Juliane Kleemann",
-  "SPD",
+  "Ach was!",
+  "Christian Ulrich Hecht",
+  "AfD",
   "Margitta Kriebel",
   "2026-11-19"
  ],
  [
-  "Ah!",
-  "Dr. Jan Moldenhauer",
-  "AfD",
-  "Hendrik Lange",
+  "Was denn jetzt? Kriegsfeindlich sein oder Treibhausgas?",
+  "Juliane Kleemann",
+  "SPD",
+  "Margitta Kriebel",
   "2026-11-19"
  ],
  [
@@ -798,10 +973,10 @@
   "2026-11-19"
  ],
  [
-  "Bitte!",
-  "Daniel Roi",
+  "Die Reichen wollen Krieg!",
+  "Oliver Kirchner",
   "AfD",
-  "Dr. Falko Grube",
+  "Jan Riedel",
   "2026-11-19"
  ],
  [
@@ -812,9 +987,16 @@
   "2026-11-19"
  ],
  [
-  "Das entscheiden die Mitglieder!",
-  "Eva von Angern",
-  "Linke",
+  "Ist das eine Drohung?",
+  "Leonie Bronkalla",
+  "Grüne",
+  "Dr. Hans-Thomas Tillschneider",
+  "2026-11-19"
+ ],
+ [
+  "Genau!",
+  "Oliver Kirchner",
+  "AfD",
   "Dr. Hans-Thomas Tillschneider",
   "2026-11-19"
  ],
@@ -938,10 +1120,10 @@
   "2026-11-19"
  ],
  [
-  "Oh!",
-  "Hendrik Lange",
-  "Linke",
-  "Sven Schulze",
+  "Die wurden erpresst zum Teil!",
+  "Daniel Rausch",
+  "AfD",
+  "Dr. Katja Pähle",
   "2026-11-19"
  ],
  [
@@ -973,10 +1155,10 @@
   "2026-11-19"
  ],
  [
-  "Das ist Ihr Programm!",
-  "Madeleine Linke",
-  "Grüne",
-  "Dr. Hans-Thomas Tillschneider",
+  "Oh!",
+  "Hendrik Lange",
+  "Linke",
+  "Sven Schulze",
   "2026-11-19"
  ],
  [
@@ -987,31 +1169,10 @@
   "2026-11-19"
  ],
  [
-  "Regieren! Wir ergreifen keine Macht!",
-  "Oliver Kirchner",
-  "AfD",
-  "Dr. Katja Pähle",
-  "2026-11-19"
- ],
- [
-  "Genau!",
-  "Oliver Kirchner",
-  "AfD",
-  "Dr. Hans-Thomas Tillschneider",
-  "2026-11-19"
- ],
- [
-  "Ist das eine Drohung?",
-  "Leonie Bronkalla",
-  "Grüne",
-  "Dr. Hans-Thomas Tillschneider",
-  "2026-11-19"
- ],
- [
-  "Wissen Sie, was die insgesamt kriegen?",
-  "Stefan Ruland",
-  "CDU",
+  "Das entscheiden die Mitglieder!",
   "Eva von Angern",
+  "Linke",
+  "Dr. Hans-Thomas Tillschneider",
   "2026-11-19"
  ],
  [
@@ -1019,6 +1180,27 @@
   "Leonie Bronkalla",
   "Grüne",
   "Dr. Hans-Thomas Tillschneider",
+  "2026-11-19"
+ ],
+ [
+  "Das musste jetzt kommen!",
+  "Stefan Ruland",
+  "CDU",
+  "Eva von Angern",
+  "2026-11-19"
+ ],
+ [
+  "Wer denn?",
+  "Felix Zietmann",
+  "AfD",
+  "Susan Sziborra-Seidlitz",
+  "2026-11-19"
+ ],
+ [
+  "Nein, nur fragen!",
+  "Dr. Katja Pähle",
+  "SPD",
+  "Dr. Claudia Wittig",
   "2026-11-19"
  ],
  [
@@ -1190,38 +1372,38 @@
   "2026-11-19"
  ],
  [
-  "Wer denn?",
-  "Felix Zietmann",
+  "Regieren! Wir ergreifen keine Macht!",
+  "Oliver Kirchner",
   "AfD",
-  "Susan Sziborra-Seidlitz",
+  "Dr. Katja Pähle",
   "2026-11-19"
  ],
  [
-  "Das musste jetzt kommen!",
+  "Das ist Ihr Programm!",
+  "Madeleine Linke",
+  "Grüne",
+  "Dr. Hans-Thomas Tillschneider",
+  "2026-11-19"
+ ],
+ [
+  "Wissen Sie, was die insgesamt kriegen?",
   "Stefan Ruland",
   "CDU",
   "Eva von Angern",
   "2026-11-19"
  ],
  [
-  "Die wurden erpresst zum Teil!",
-  "Daniel Rausch",
+  "Wer tut denn die Drogen konsumieren?",
+  "Lothar Waehler",
   "AfD",
-  "Dr. Katja Pähle",
+  "Eric Roman Stehr",
   "2026-11-19"
  ],
  [
-  "Ach schade!",
+  "Fragen Sie einmal Herrn Bischoff!",
+  "Olaf Meister",
+  "Grüne",
   "Oliver Kirchner",
-  "AfD",
-  "Eva von Angern",
-  "2026-11-19"
- ],
- [
-  "Aber das hat er doch gesagt!",
-  "Eva von Angern",
-  "Linke",
-  "Tobias Krull",
   "2026-11-19"
  ],
  [
@@ -1232,10 +1414,10 @@
   "2026-11-19"
  ],
  [
-  "Ja, erheitert einen! Macht einem Hoffnung! Ja?",
-  "Mustafa Groener",
-  "Linke",
+  "Ach schade!",
   "Oliver Kirchner",
+  "AfD",
+  "Eva von Angern",
   "2026-11-19"
  ],
  [
@@ -1281,10 +1463,10 @@
   "2026-11-19"
  ],
  [
-  "Ernst Thälmann!",
+  "Geben Sie doch eine Antwort auf die Frage!",
+  "Jannik-Loris Balint",
+  "Linke",
   "Oliver Kirchner",
-  "AfD",
-  "Eva von Angern",
   "2026-11-19"
  ],
  [
@@ -1351,13 +1533,6 @@
   "2026-11-19"
  ],
  [
-  "Die Reichen wollen Krieg!",
-  "Oliver Kirchner",
-  "AfD",
-  "Jan Riedel",
-  "2026-11-19"
- ],
- [
   "Die Frage ist, ob das mit den 10 % stimmt oder nicht!",
   "Daniel Roi",
   "AfD",
@@ -1400,31 +1575,38 @@
   "2026-11-19"
  ],
  [
-  "Fragen Sie einmal Herrn Bischoff!",
-  "Olaf Meister",
-  "Grüne",
-  "Oliver Kirchner",
+  "Aber das hat er doch gesagt!",
+  "Eva von Angern",
+  "Linke",
+  "Tobias Krull",
   "2026-11-19"
  ],
  [
-  "Geben Sie doch eine Antwort auf die Frage!",
-  "Jannik-Loris Balint",
+  "Ja, erheitert einen! Macht einem Hoffnung! Ja?",
+  "Mustafa Groener",
   "Linke",
   "Oliver Kirchner",
   "2026-11-19"
  ],
  [
-  "Wer tut denn die Drogen konsumieren?",
+  "Meine Güte!",
   "Lothar Waehler",
   "AfD",
-  "Eric Roman Stehr",
+  "Tobias Krull",
   "2026-11-19"
  ],
  [
-  "Sehr angenehm!",
-  "Christian Ulrich Hecht",
-  "AfD",
+  "Kleines Glashaus, große Steine, Herr Dittrich!",
+  "Dr. Falko Grube",
+  "SPD",
   "John Lucas Dittrich",
+  "2026-11-19"
+ ],
+ [
+  "Ernst Thälmann!",
+  "Oliver Kirchner",
+  "AfD",
+  "Eva von Angern",
   "2026-11-19"
  ],
  [
@@ -1442,10 +1624,10 @@
   "2026-11-19"
  ],
  [
-  "Meine Güte!",
-  "Lothar Waehler",
+  "Für Sie inakzeptabel!",
+  "Oliver Kirchner",
   "AfD",
-  "Tobias Krull",
+  "Dennis-Tobias Helmich",
   "2026-11-19"
  ],
  [
@@ -1477,10 +1659,10 @@
   "2026-11-19"
  ],
  [
-  "Das war jetzt echt nicht nötig!",
-  "Dr. Katja Pähle",
-  "SPD",
-  "John Lucas Dittrich",
+  "Ja, und die Proteste sind auch nicht alle kriminell!",
+  "Eva von Angern",
+  "Linke",
+  "Tobias Krull",
   "2026-11-19"
  ],
  [
@@ -1498,65 +1680,23 @@
   "2026-11-19"
  ],
  [
-  "Kleines Glashaus, große Steine, Herr Dittrich!",
-  "Dr. Falko Grube",
+  "Das war jetzt echt nicht nötig!",
+  "Dr. Katja Pähle",
   "SPD",
   "John Lucas Dittrich",
   "2026-11-19"
  ],
  [
-  "Für Sie inakzeptabel!",
-  "Oliver Kirchner",
+  "Sehr angenehm!",
+  "Christian Ulrich Hecht",
   "AfD",
-  "Dennis-Tobias Helmich",
-  "2026-11-19"
- ],
- [
-  "Das ist übrigens eine Lüge! Das ist eine Lüge! Und das wissen Sie!",
-  "Hendrik Lange",
-  "Linke",
   "John Lucas Dittrich",
   "2026-11-19"
  ],
  [
-  "Nein, das ist Ihr Freund in Moskau!",
-  "Juliane Kleemann",
-  "SPD",
-  "John Lucas Dittrich",
-  "2026-11-19"
- ],
- [
-  "In Berlin schon!",
-  "Henriette Krebs",
-  "Linke",
-  "John Lucas Dittrich",
-  "2026-11-19"
- ],
- [
-  "Ja, und die Proteste sind auch nicht alle kriminell!",
-  "Eva von Angern",
-  "Linke",
-  "Tobias Krull",
-  "2026-11-19"
- ],
- [
-  "„Enkel gegen links“!",
-  "Daniel Roi",
-  "AfD",
-  "Katharina Kohl",
-  "2026-11-19"
- ],
- [
-  "Machen wir doch gleich zehn!",
-  "Marco Tullner",
-  "CDU",
+  "Sie wissen schon, dass Putin den Krieg angefangen hat, oder?",
   "Susan Sziborra-Seidlitz",
-  "2026-11-19"
- ],
- [
-  "Nein!",
-  "Katharina Kohl",
-  "SPD",
+  "Grüne",
   "John Lucas Dittrich",
   "2026-11-19"
  ],
@@ -1568,10 +1708,38 @@
   "2026-11-19"
  ],
  [
-  "Sie wissen schon, dass Putin den Krieg angefangen hat, oder?",
-  "Susan Sziborra-Seidlitz",
-  "Grüne",
+  "„Enkel gegen links“!",
+  "Daniel Roi",
+  "AfD",
+  "Katharina Kohl",
+  "2026-11-19"
+ ],
+ [
+  "Das ist übrigens eine Lüge! Das ist eine Lüge! Und das wissen Sie!",
+  "Hendrik Lange",
+  "Linke",
   "John Lucas Dittrich",
+  "2026-11-19"
+ ],
+ [
+  "Nein!",
+  "Katharina Kohl",
+  "SPD",
+  "John Lucas Dittrich",
+  "2026-11-19"
+ ],
+ [
+  "Nein, das ist Ihr Freund in Moskau!",
+  "Juliane Kleemann",
+  "SPD",
+  "John Lucas Dittrich",
+  "2026-11-19"
+ ],
+ [
+  "Machen wir doch gleich zehn!",
+  "Marco Tullner",
+  "CDU",
+  "Susan Sziborra-Seidlitz",
   "2026-11-19"
  ],
  [
@@ -1596,73 +1764,45 @@
   "2026-11-19"
  ],
  [
-  "Vermögensteuer!",
-  "Hendrik Lange",
+  "In Berlin schon!",
+  "Henriette Krebs",
   "Linke",
-  "Sandra Hietel-Heuer",
-  "2026-11-18"
+  "John Lucas Dittrich",
+  "2026-11-19"
  ],
  [
-  "Deckungsquelle!",
-  "Dr. Falko Grube",
-  "SPD",
+  "Ja!",
+  "Ulrich Siegmund",
+  "AfD",
   "Matthias Büttner",
   "2026-11-18"
  ],
  [
-  "So sicher wie die Bomben in der Ukraine, oder was? Oder wie die Drohnen auf Kinderkliniken? So sicher?",
-  "Juliane Kleemann",
+  "Quatsch!",
+  "Dr. Katja Pähle",
   "SPD",
-  "Dr. Claudia Wittig",
+  "Mustafa Groener",
   "2026-11-18"
  ],
  [
-  "Wer sagt denn, dass wir das je wieder so günstig kriegen? Was glauben Sie denn?",
-  "Hendrik Lange",
-  "Linke",
-  "Dr. Claudia Wittig",
+  "Ja!",
+  "Dr. Katja Pähle",
+  "SPD",
+  "Daniel Roi",
   "2026-11-18"
  ],
  [
-  "Sagen, was ist!",
-  "Hendrik Lange",
-  "Linke",
-  "Dr. Claudia Wittig",
-  "2026-11-18"
- ],
- [
-  "Ja! Oder die Kosten für die Gefahrenabwehr, die uns die Konzerne vor die Füße werfen!",
-  "Hendrik Lange",
-  "Linke",
-  "Jannik-Loris Balint",
-  "2026-11-18"
- ],
- [
-  "Wegen Ihnen!",
-  "Oliver Kirchner",
-  "AfD",
-  "Jannik-Loris Balint",
-  "2026-11-18"
- ],
- [
-  "Die sind tatsächlich sehr lang bei Ihnen!",
-  "Sandra Hietel-Heuer",
+  "1,3 Millionen Menschen deutschlandweit!",
+  "René Barthel",
   "CDU",
-  "Jannik-Loris Balint",
+  "Henriette Krebs",
   "2026-11-18"
  ],
  [
-  "Ja, und alles kostenlos!",
-  "Lothar Waehler",
-  "AfD",
-  "Jannik-Loris Balint",
-  "2026-11-18"
- ],
- [
-  "Jetzt haben Sie nicht gegendert! Jetzt war es gut!",
-  "Ulrich Siegmund",
-  "AfD",
-  "Jannik-Loris Balint",
+  "20 % mehr Einsätze!",
+  "Leonie Bronkalla",
+  "Grüne",
+  "Daniel Roi",
   "2026-11-18"
  ],
  [
@@ -1670,6 +1810,27 @@
   "Beatrice Lindhorst",
   "Grüne",
   "Hendrik Lange",
+  "2026-11-18"
+ ],
+ [
+  "Wie überraschend!",
+  "Olaf Meister",
+  "Grüne",
+  "Dr. Falko Grube",
+  "2026-11-18"
+ ],
+ [
+  "Ja!",
+  "Olaf Meister",
+  "Grüne",
+  "Dr. Falko Grube",
+  "2026-11-18"
+ ],
+ [
+  "Sehr gut!",
+  "Marco Tullner",
+  "CDU",
+  "René Barthel",
   "2026-11-18"
  ],
  [
@@ -1683,116 +1844,11 @@
   "Ja!",
   "Ulrich Siegmund",
   "AfD",
-  "Matthias Büttner",
-  "2026-11-18"
- ],
- [
-  "Sehr gut!",
-  "Marco Tullner",
-  "CDU",
-  "René Barthel",
-  "2026-11-18"
- ],
- [
-  "Ja!",
-  "Olaf Meister",
-  "Grüne",
-  "Dr. Falko Grube",
-  "2026-11-18"
- ],
- [
-  "Wie überraschend!",
-  "Olaf Meister",
-  "Grüne",
-  "Dr. Falko Grube",
-  "2026-11-18"
- ],
- [
-  "20 % mehr Einsätze!",
-  "Leonie Bronkalla",
-  "Grüne",
-  "Daniel Roi",
-  "2026-11-18"
- ],
- [
-  "1,3 Millionen Menschen deutschlandweit!",
-  "René Barthel",
-  "CDU",
-  "Henriette Krebs",
-  "2026-11-18"
- ],
- [
-  "Ja!",
-  "Dr. Katja Pähle",
-  "SPD",
-  "Daniel Roi",
-  "2026-11-18"
- ],
- [
-  "Quatsch!",
-  "Dr. Katja Pähle",
-  "SPD",
-  "Mustafa Groener",
-  "2026-11-18"
- ],
- [
-  "Ja, und wie ist die Realität?",
-  "Hendrik Lange",
-  "Linke",
-  "Sandra Hietel-Heuer",
-  "2026-11-18"
- ],
- [
-  "Reichensteuer!",
-  "Hendrik Lange",
-  "Linke",
-  "Sandra Hietel-Heuer",
-  "2026-11-18"
- ],
- [
-  "Senken Sie mal die Strompreise im Bund!",
-  "Eric Roman Stehr",
-  "Linke",
-  "Sandra Hietel-Heuer",
-  "2026-11-18"
- ],
- [
-  "Das ist die erste Sitzung! Was soll das?",
-  "Olaf Meister",
-  "Grüne",
   "Thomas Schulze",
-  "2026-11-18"
- ],
- [
-  "Ja!",
-  "Tim Teßmann",
-  "CDU",
-  "Petra Grimm-Benne",
-  "2026-11-18"
- ],
- [
-  "Das ist doch lächerlich!",
-  "Sandra Hietel-Heuer",
-  "CDU",
-  "Thomas Schulze",
-  "2026-11-18"
- ],
- [
-  "Als Demokratin muss man gar nicht darüber nachdenken!",
-  "Christian Hecht",
-  "AfD",
-  "Katrin Gensecke",
   "2026-11-18"
  ],
  [
   "Hier sind keine Parteien! Wir sind Fraktionen!",
-  "Ulrich Siegmund",
-  "AfD",
-  "Katrin Gensecke",
-  "2026-11-18"
- ],
- [
-  "Welche sind das?",
   "Ulrich Siegmund",
   "AfD",
   "Katrin Gensecke",
@@ -1820,6 +1876,13 @@
   "2026-11-18"
  ],
  [
+  "Hat es doch!",
+  "Dr. Falko Grube",
+  "SPD",
+  "Stefan Ruland",
+  "2026-11-18"
+ ],
+ [
   "Das kommt ja gleich!",
   "Ulrich Siegmund",
   "AfD",
@@ -1841,6 +1904,13 @@
   "2026-11-18"
  ],
  [
+  "Ja!",
+  "Tim Teßmann",
+  "CDU",
+  "Petra Grimm-Benne",
+  "2026-11-18"
+ ],
+ [
   "Na, dann müssen Sie einmal aus Ihrem Einzelplan Mittel dafür zur Verfügung stellen!",
   "Stefan Ruland",
   "CDU",
@@ -1848,21 +1918,7 @@
   "2026-11-18"
  ],
  [
-  "Populistischer Unfug!",
-  "Marco Tullner",
-  "CDU",
-  "Henriette Krebs",
-  "2026-11-18"
- ],
- [
   "Die einzige?",
-  "Ulrich Siegmund",
-  "AfD",
-  "Petra Grimm-Benne",
-  "2026-11-18"
- ],
- [
-  "Genau!",
   "Ulrich Siegmund",
   "AfD",
   "Petra Grimm-Benne",
@@ -1925,37 +1981,86 @@
   "2026-11-18"
  ],
  [
-  "Austeilen, aber nicht einstecken können!",
-  "Dr. Falko Grube",
-  "SPD",
-  "Thomas Schulze",
+  "Ganz billig!",
+  "Marco Tullner",
+  "CDU",
+  "Dr. Andreas Schmidt",
+  "2026-11-18"
+ ],
+ [
+  "Populistischer Unfug!",
+  "Marco Tullner",
+  "CDU",
+  "Henriette Krebs",
+  "2026-11-18"
+ ],
+ [
+  "Nein, das steht im Grundgesetz!",
+  "Eva von Angern",
+  "Linke",
+  "Henriette Krebs",
+  "2026-11-18"
+ ],
+ [
+  "Aber Sie haben den Antrag von uns gelesen?",
+  "Tim Teßmann",
+  "CDU",
+  "Henriette Krebs",
+  "2026-11-18"
+ ],
+ [
+  "Die haben es nicht so ernst genommen!",
+  "Eva von Angern",
+  "Linke",
+  "Dr. Katja Pähle",
   "2026-11-18"
  ],
  [
   "Oh!",
-  "Dr. Falko Grube",
-  "SPD",
-  "Thomas Schulze",
+  "Lothar Waehler",
+  "AfD",
+  "Dr. Katja Pähle",
   "2026-11-18"
  ],
  [
-  "Machen wir!",
+  "Doch, genau das machen wir!",
+  "Lothar Waehler",
+  "AfD",
+  "Dr. Katja Pähle",
+  "2026-11-18"
+ ],
+ [
+  "Welche sind das?",
   "Ulrich Siegmund",
   "AfD",
+  "Katrin Gensecke",
+  "2026-11-18"
+ ],
+ [
+  "Als Demokratin muss man gar nicht darüber nachdenken!",
+  "Christian Hecht",
+  "AfD",
+  "Katrin Gensecke",
+  "2026-11-18"
+ ],
+ [
+  "Das ist ein wichtiges Thema!",
+  "Marco Tullner",
+  "CDU",
+  "Wolfgang Aldag",
+  "2026-11-18"
+ ],
+ [
+  "Das ist doch lächerlich!",
+  "Sandra Hietel-Heuer",
+  "CDU",
   "Thomas Schulze",
   "2026-11-18"
  ],
  [
-  "Das sagen die Richtigen!",
+  "Deckungsquelle!",
   "Dr. Falko Grube",
   "SPD",
-  "Thomas Schulze",
-  "2026-11-18"
- ],
- [
-  "Ja, na klar!",
-  "Hendrik Lange",
-  "Linke",
   "Matthias Büttner",
   "2026-11-18"
  ],
@@ -2058,6 +2163,13 @@
   "2026-11-18"
  ],
  [
+  "Das ist die erste Sitzung! Was soll das?",
+  "Olaf Meister",
+  "Grüne",
+  "Thomas Schulze",
+  "2026-11-18"
+ ],
+ [
   "Wir haben übrigens den ersten Antrag eingebracht!",
   "Henriette Krebs",
   "Linke",
@@ -2093,94 +2205,52 @@
   "2026-11-18"
  ],
  [
-  "Ja!",
+  "Das sagen die Richtigen!",
+  "Dr. Falko Grube",
+  "SPD",
+  "Thomas Schulze",
+  "2026-11-18"
+ ],
+ [
+  "Machen wir!",
   "Ulrich Siegmund",
   "AfD",
   "Thomas Schulze",
   "2026-11-18"
  ],
  [
-  "Ganz billig!",
-  "Marco Tullner",
-  "CDU",
-  "Dr. Andreas Schmidt",
-  "2026-11-18"
- ],
- [
-  "Hat es doch!",
+  "Oh!",
   "Dr. Falko Grube",
   "SPD",
-  "Stefan Ruland",
+  "Thomas Schulze",
   "2026-11-18"
  ],
  [
-  "Nein, das steht im Grundgesetz!",
-  "Eva von Angern",
-  "Linke",
-  "Henriette Krebs",
+  "Austeilen, aber nicht einstecken können!",
+  "Dr. Falko Grube",
+  "SPD",
+  "Thomas Schulze",
   "2026-11-18"
  ],
  [
-  "Eine neue Legislatur!",
-  "Hendrik Lange",
-  "Linke",
-  "Prof. Dr. Armin Willingmann",
+  "Das stimmt nicht!",
+  "Leonie Bronkalla",
+  "Grüne",
+  "Marco Tullner",
   "2026-11-18"
  ],
  [
-  "Das ist richtig so!",
-  "Guido Heuer",
-  "CDU",
-  "Mamad Mohamad",
-  "2026-11-18"
- ],
- [
-  "Gott sei Dank!",
-  "Dirk Lassowski",
+  "Genau!",
+  "Ulrich Siegmund",
   "AfD",
-  "Mamad Mohamad",
+  "Petra Grimm-Benne",
   "2026-11-18"
  ],
  [
-  "Die können doch zu Hause wählen gehen!",
-  "Felix Zietmann",
-  "AfD",
-  "Mamad Mohamad",
-  "2026-11-18"
- ],
- [
-  "Alles Frauen?",
-  "Oliver Kirchner",
-  "AfD",
-  "Jannik-Loris Balint",
-  "2026-11-18"
- ],
- [
-  "Oh!",
-  "Lothar Waehler",
-  "AfD",
-  "Jannik-Loris Balint",
-  "2026-11-18"
- ],
- [
-  "Mit den Konzernen!",
+  "Sprich doch mal zum Antrag!",
   "Marco Tullner",
   "CDU",
-  "Jannik-Loris Balint",
-  "2026-11-18"
- ],
- [
-  "Tja, Herr Willingmann, das ist vielleicht das Problem! Vielleicht ist das das Problem!",
   "Hendrik Lange",
-  "Linke",
-  "Prof. Dr. Armin Willingmann",
-  "2026-11-18"
- ],
- [
-  "Das hat keinen Sinn! - Matthias Büttner, Staßfurt, AfD: Das wird schwierig!",
-  "Lothar Waehler",
-  "AfD",
-  "Prof. Dr. Armin Willingmann",
   "2026-11-18"
  ],
  [
@@ -2191,8 +2261,8 @@
   "2026-11-18"
  ],
  [
-  "Ja, aber es war doch nicht erfolgreich!",
-  "Eva von Angern",
+  "Eine neue Legislatur!",
+  "Hendrik Lange",
   "Linke",
   "Prof. Dr. Armin Willingmann",
   "2026-11-18"
@@ -2205,13 +2275,6 @@
   "2026-11-18"
  ],
  [
-  "Genau das ist das Problem, dass Sie ihre Kommune vertreten und nicht die Einwohner!",
-  "Susan Sziborra-Seidlitz",
-  "Grüne",
-  "Henriette Krebs",
-  "2026-11-18"
- ],
- [
   "Ja, genauso ist das!",
   "Sandra Hietel-Heuer",
   "CDU",
@@ -2219,10 +2282,10 @@
   "2026-11-18"
  ],
  [
-  "Aber Sie haben den Antrag von uns gelesen?",
-  "Tim Teßmann",
+  "Ja!",
+  "Sandra Hietel-Heuer",
   "CDU",
-  "Henriette Krebs",
+  "Prof. Dr. Armin Willingmann",
   "2026-11-18"
  ],
  [
@@ -2282,73 +2345,10 @@
   "2026-11-18"
  ],
  [
-  "Gucken Sie in den Harz!",
-  "Susan Sziborra-Seidlitz",
-  "Grüne",
-  "Henriette Krebs",
-  "2026-11-18"
- ],
- [
-  "Ja!",
-  "Sandra Hietel-Heuer",
-  "CDU",
-  "Prof. Dr. Armin Willingmann",
-  "2026-11-18"
- ],
- [
-  "Das ist das Problem!",
-  "Susan Sziborra-Seidlitz",
-  "Grüne",
-  "Henriette Krebs",
-  "2026-11-18"
- ],
- [
-  "Ja!",
-  "Eva von Angern",
-  "Linke",
-  "Gitta Susann Hartenstein-Wiermann",
-  "2026-11-18"
- ],
- [
-  "Die haben es nicht so ernst genommen!",
-  "Eva von Angern",
-  "Linke",
-  "Dr. Katja Pähle",
-  "2026-11-18"
- ],
- [
-  "Und, wart ihr zufrieden?",
-  "Olaf Meister",
-  "Grüne",
-  "Tobias Krull",
-  "2026-11-18"
- ],
- [
-  "Oh!",
-  "Lothar Waehler",
-  "AfD",
-  "Dr. Katja Pähle",
-  "2026-11-18"
- ],
- [
-  "Doch, genau das machen wir!",
-  "Lothar Waehler",
-  "AfD",
-  "Dr. Katja Pähle",
-  "2026-11-18"
- ],
- [
-  "Das stimmt nicht!",
-  "Leonie Bronkalla",
-  "Grüne",
-  "Marco Tullner",
-  "2026-11-18"
- ],
- [
-  "Sprich doch mal zum Antrag!",
-  "Marco Tullner",
-  "CDU",
+  "Ja, na klar!",
   "Hendrik Lange",
+  "Linke",
+  "Matthias Büttner",
   "2026-11-18"
  ],
  [
@@ -2359,10 +2359,115 @@
   "2026-11-18"
  ],
  [
-  "Sind sie! Sind sie!",
+  "Ja, und wie ist die Realität?",
+  "Hendrik Lange",
+  "Linke",
+  "Sandra Hietel-Heuer",
+  "2026-11-18"
+ ],
+ [
+  "Reichensteuer!",
+  "Hendrik Lange",
+  "Linke",
+  "Sandra Hietel-Heuer",
+  "2026-11-18"
+ ],
+ [
+  "Vermögensteuer!",
+  "Hendrik Lange",
+  "Linke",
+  "Sandra Hietel-Heuer",
+  "2026-11-18"
+ ],
+ [
+  "So sicher wie die Bomben in der Ukraine, oder was? Oder wie die Drohnen auf Kinderkliniken? So sicher?",
+  "Juliane Kleemann",
+  "SPD",
+  "Dr. Claudia Wittig",
+  "2026-11-18"
+ ],
+ [
+  "Wer sagt denn, dass wir das je wieder so günstig kriegen? Was glauben Sie denn?",
+  "Hendrik Lange",
+  "Linke",
+  "Dr. Claudia Wittig",
+  "2026-11-18"
+ ],
+ [
+  "Sagen, was ist!",
+  "Hendrik Lange",
+  "Linke",
+  "Dr. Claudia Wittig",
+  "2026-11-18"
+ ],
+ [
+  "Ja! Oder die Kosten für die Gefahrenabwehr, die uns die Konzerne vor die Füße werfen!",
+  "Hendrik Lange",
+  "Linke",
+  "Jannik-Loris Balint",
+  "2026-11-18"
+ ],
+ [
+  "Wegen Ihnen!",
   "Oliver Kirchner",
   "AfD",
-  "Marco Tullner",
+  "Jannik-Loris Balint",
+  "2026-11-18"
+ ],
+ [
+  "Die sind tatsächlich sehr lang bei Ihnen!",
+  "Sandra Hietel-Heuer",
+  "CDU",
+  "Jannik-Loris Balint",
+  "2026-11-18"
+ ],
+ [
+  "Ja, und alles kostenlos!",
+  "Lothar Waehler",
+  "AfD",
+  "Jannik-Loris Balint",
+  "2026-11-18"
+ ],
+ [
+  "Jetzt haben Sie nicht gegendert! Jetzt war es gut!",
+  "Ulrich Siegmund",
+  "AfD",
+  "Jannik-Loris Balint",
+  "2026-11-18"
+ ],
+ [
+  "Ja, aber es war doch nicht erfolgreich!",
+  "Eva von Angern",
+  "Linke",
+  "Prof. Dr. Armin Willingmann",
+  "2026-11-18"
+ ],
+ [
+  "Senken Sie mal die Strompreise im Bund!",
+  "Eric Roman Stehr",
+  "Linke",
+  "Sandra Hietel-Heuer",
+  "2026-11-18"
+ ],
+ [
+  "Das hat keinen Sinn! - Matthias Büttner, Staßfurt, AfD: Das wird schwierig!",
+  "Lothar Waehler",
+  "AfD",
+  "Prof. Dr. Armin Willingmann",
+  "2026-11-18"
+ ],
+ [
+  "Er hat es sich nicht leicht gemacht!",
+  "Dr. Falko Grube",
+  "SPD",
+  "Tobias Krull",
+  "2026-11-18"
+ ],
+ [
+  "Tja, Herr Willingmann, das ist vielleicht das Problem! Vielleicht ist das das Problem!",
+  "Hendrik Lange",
+  "Linke",
+  "Prof. Dr. Armin Willingmann",
   "2026-11-18"
  ],
  [
@@ -2387,10 +2492,10 @@
   "2026-11-18"
  ],
  [
-  "Das ist ein wichtiges Thema!",
-  "Marco Tullner",
-  "CDU",
-  "Wolfgang Aldag",
+  "Ja!",
+  "Eva von Angern",
+  "Linke",
+  "Gitta Susann Hartenstein-Wiermann",
   "2026-11-18"
  ],
  [
@@ -2436,20 +2541,6 @@
   "2026-11-18"
  ],
  [
-  "Und Geld brauchen wir auch!",
-  "Marco Tullner",
-  "CDU",
-  "Dr. Claudia Wittig",
-  "2026-11-18"
- ],
- [
-  "Er hat es sich nicht leicht gemacht!",
-  "Dr. Falko Grube",
-  "SPD",
-  "Tobias Krull",
-  "2026-11-18"
- ],
- [
   "Ja, na klar!",
   "Susan Sziborra-Seidlitz",
   "Grüne",
@@ -2457,9 +2548,93 @@
   "2026-11-18"
  ],
  [
-  "Zum Glück!",
+  "Und Geld brauchen wir auch!",
+  "Marco Tullner",
+  "CDU",
+  "Dr. Claudia Wittig",
+  "2026-11-18"
+ ],
+ [
+  "Sind sie! Sind sie!",
   "Oliver Kirchner",
   "AfD",
+  "Marco Tullner",
+  "2026-11-18"
+ ],
+ [
+  "Gott sei Dank!",
+  "Dirk Lassowski",
+  "AfD",
+  "Mamad Mohamad",
+  "2026-11-18"
+ ],
+ [
+  "Mit den Konzernen!",
+  "Marco Tullner",
+  "CDU",
+  "Jannik-Loris Balint",
+  "2026-11-18"
+ ],
+ [
+  "Und, wart ihr zufrieden?",
+  "Olaf Meister",
+  "Grüne",
+  "Tobias Krull",
+  "2026-11-18"
+ ],
+ [
+  "Oh!",
+  "Lothar Waehler",
+  "AfD",
+  "Jannik-Loris Balint",
+  "2026-11-18"
+ ],
+ [
+  "Alles Frauen?",
+  "Oliver Kirchner",
+  "AfD",
+  "Jannik-Loris Balint",
+  "2026-11-18"
+ ],
+ [
+  "Die können doch zu Hause wählen gehen!",
+  "Felix Zietmann",
+  "AfD",
+  "Mamad Mohamad",
+  "2026-11-18"
+ ],
+ [
+  "Das ist richtig so!",
+  "Guido Heuer",
+  "CDU",
+  "Mamad Mohamad",
+  "2026-11-18"
+ ],
+ [
+  "Gucken Sie in den Harz!",
+  "Susan Sziborra-Seidlitz",
+  "Grüne",
+  "Henriette Krebs",
+  "2026-11-18"
+ ],
+ [
+  "Genau das ist das Problem, dass Sie ihre Kommune vertreten und nicht die Einwohner!",
+  "Susan Sziborra-Seidlitz",
+  "Grüne",
+  "Henriette Krebs",
+  "2026-11-18"
+ ],
+ [
+  "Das ist das Problem!",
+  "Susan Sziborra-Seidlitz",
+  "Grüne",
+  "Henriette Krebs",
+  "2026-11-18"
+ ],
+ [
+  "Aufgabe!",
+  "Eva von Angern",
+  "Linke",
   "Olaf Meister",
   "2026-10-14"
  ],
@@ -2467,6 +2642,13 @@
   "Was hat das mit dem Antrag zu tun?",
   "Thomas Schulze",
   "BSW",
+  "Olaf Meister",
+  "2026-10-14"
+ ],
+ [
+  "Zum Glück!",
+  "Oliver Kirchner",
+  "AfD",
   "Olaf Meister",
   "2026-10-14"
  ],
@@ -2506,10 +2688,10 @@
   "2026-10-14"
  ],
  [
-  "Richtig!",
-  "Katrin Gensecke",
-  "SPD",
-  "Dr. Katja Pähle",
+  "Warum?",
+  "Ulrich Siegmund",
+  "AfD",
+  "Stefan Ruland",
   "2026-10-14"
  ],
  [
@@ -2527,9 +2709,9 @@
   "2026-10-14"
  ],
  [
-  "Amtssprache ist Deutsch!",
-  "Oliver Kirchner",
-  "AfD",
+  "Richtig!",
+  "Katrin Gensecke",
+  "SPD",
   "Dr. Katja Pähle",
   "2026-10-14"
  ],
@@ -2548,13 +2730,6 @@
   "2026-10-14"
  ],
  [
-  "Wir sitzen in der Mitte, Herr Meister!",
-  "Ulrich Siegmund",
-  "AfD",
-  "Olaf Meister",
-  "2026-10-14"
- ],
- [
   "Doch, das habe ich gesagt!",
   "Ulrich Siegmund",
   "AfD",
@@ -2562,23 +2737,23 @@
   "2026-10-14"
  ],
  [
-  "Warum?",
+  "Wir sitzen in der Mitte, Herr Meister!",
   "Ulrich Siegmund",
   "AfD",
-  "Stefan Ruland",
-  "2026-10-14"
- ],
- [
-  "Aufgabe!",
-  "Eva von Angern",
-  "Linke",
   "Olaf Meister",
   "2026-10-14"
  ],
  [
-  "Sie wollen mit Raketen schießen!",
-  "Daniel Roi",
+  "Amtssprache ist Deutsch!",
+  "Oliver Kirchner",
   "AfD",
+  "Dr. Katja Pähle",
+  "2026-10-14"
+ ],
+ [
+  "Also Waffenlieferungen in den Iran nicht mehr, nach Israel auch nicht mehr!",
+  "Dr. Claudia Wittig",
+  "BSW",
   "Olaf Meister",
   "2026-10-14"
  ],
@@ -2597,17 +2772,17 @@
   "2026-10-14"
  ],
  [
-  "Wo ein Wille, da auch ein Weg!",
-  "Dr. Claudia Wittig",
-  "BSW",
-  "Sven Schulze",
-  "2026-10-14"
- ],
- [
   "Rechtsstaatsprinzip!",
   "Eva von Angern",
   "Linke",
   "Sebastian Killinger",
+  "2026-10-14"
+ ],
+ [
+  "Wo ein Wille, da auch ein Weg!",
+  "Dr. Claudia Wittig",
+  "BSW",
+  "Sven Schulze",
   "2026-10-14"
  ],
  [
@@ -2639,9 +2814,9 @@
   "2026-10-14"
  ],
  [
-  "Also Waffenlieferungen in den Iran nicht mehr, nach Israel auch nicht mehr!",
-  "Dr. Claudia Wittig",
-  "BSW",
+  "Sie wollen mit Raketen schießen!",
+  "Daniel Roi",
+  "AfD",
   "Olaf Meister",
   "2026-10-14"
  ],
@@ -2709,9 +2884,9 @@
   "2026-10-14"
  ],
  [
-  "Als Landtag gar nicht!",
-  "Susan Sziborra-Seidlitz",
-  "Grüne",
+  "Einfach mal hingucken!",
+  "Juliane Kleemann",
+  "SPD",
   "Dr. Claudia Wittig",
   "2026-10-14"
  ],
@@ -2968,8 +3143,8 @@
   "2026-10-14"
  ],
  [
-  "So einfach ist es! Zuruf von den GRÜNEN: Ja, das wär‘s!",
-  "Dr. Falko Grube",
+  "Ganz schlimm war das!",
+  "Katrin Gensecke",
   "SPD",
   "Dr. Claudia Wittig",
   "2026-10-14"
@@ -2989,20 +3164,6 @@
   "2026-10-14"
  ],
  [
-  "Und wie die russische Armee funktioniert hat zu DDRZeiten und wie da mit Soldaten umgegangen worden ist! Nämlich nicht als Menschen sind die behandelt worden von ihren Oberbefehlshabern!",
-  "Juliane Kleemann",
-  "SPD",
-  "Dr. Claudia Wittig",
-  "2026-10-14"
- ],
- [
-  "Ja, deswegen muss man das beenden!",
-  "Susan Sziborra-Seidlitz",
-  "Grüne",
-  "Dr. Claudia Wittig",
-  "2026-10-14"
- ],
- [
   "Deswegen helfen wir!",
   "Dr. Katja Pähle",
   "SPD",
@@ -3017,9 +3178,23 @@
   "2026-10-14"
  ],
  [
+  "So einfach ist es! Zuruf von den GRÜNEN: Ja, das wär‘s!",
+  "Dr. Falko Grube",
+  "SPD",
+  "Dr. Claudia Wittig",
+  "2026-10-14"
+ ],
+ [
   "Als Landtag gar nicht!",
   "Dr. Katja Pähle",
   "SPD",
+  "Dr. Claudia Wittig",
+  "2026-10-14"
+ ],
+ [
+  "Als Landtag gar nicht!",
+  "Susan Sziborra-Seidlitz",
+  "Grüne",
   "Dr. Claudia Wittig",
   "2026-10-14"
  ],
@@ -3094,15 +3269,15 @@
   "2026-10-14"
  ],
  [
-  "Einfach mal hingucken!",
-  "Juliane Kleemann",
-  "SPD",
+  "Ja, deswegen muss man das beenden!",
+  "Susan Sziborra-Seidlitz",
+  "Grüne",
   "Dr. Claudia Wittig",
   "2026-10-14"
  ],
  [
-  "Ganz schlimm war das!",
-  "Katrin Gensecke",
+  "Und wie die russische Armee funktioniert hat zu DDRZeiten und wie da mit Soldaten umgegangen worden ist! Nämlich nicht als Menschen sind die behandelt worden von ihren Oberbefehlshabern!",
+  "Juliane Kleemann",
   "SPD",
   "Dr. Claudia Wittig",
   "2026-10-14"
@@ -3360,14 +3535,14 @@
   "2026-10-14"
  ],
  [
-  "Doch!",
-  "Madeleine Linke",
-  "Grüne",
+  "Ist doch schon niedergelegt! Ihr müsst euch einmal informieren!",
   "Ulrich Siegmund",
+  "AfD",
+  "Olaf Meister",
   "2026-10-14"
  ],
  [
-  "Für SachsenAnhalt wäre auch schön!",
+  "Doch!",
   "Madeleine Linke",
   "Grüne",
   "Ulrich Siegmund",
@@ -3430,8 +3605,8 @@
   "2026-10-14"
  ],
  [
-  "Wir dafür für SachsenAnhalt!",
-  "Susan Sziborra-Seidlitz",
+  "Für SachsenAnhalt wäre auch schön!",
+  "Madeleine Linke",
   "Grüne",
   "Ulrich Siegmund",
   "2026-10-14"
@@ -3472,10 +3647,10 @@
   "2026-10-14"
  ],
  [
-  "Ist doch schon niedergelegt! Ihr müsst euch einmal informieren!",
+  "Wir dafür für SachsenAnhalt!",
+  "Susan Sziborra-Seidlitz",
+  "Grüne",
   "Ulrich Siegmund",
-  "AfD",
-  "Olaf Meister",
   "2026-10-14"
  ],
  [
