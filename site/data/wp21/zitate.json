@@ -1,5 +1,5 @@
 {
- "gesamt": 49433,
+ "gesamt": 49743,
  "jahre": [
   2025,
   2026
@@ -7,11 +7,11 @@
  "haeufig": [
   {
    "quote": "Ja!",
-   "n": 500
+   "n": 502
   },
   {
    "quote": "Genau!",
-   "n": 484
+   "n": 486
   },
   {
    "quote": "So ist es!",
@@ -19,15 +19,15 @@
   },
   {
    "quote": "Hört! Hört!",
-   "n": 310
+   "n": 311
   },
   {
    "quote": "Richtig!",
-   "n": 277
+   "n": 282
   },
   {
    "quote": "Nein!",
-   "n": 187
+   "n": 188
   },
   {
    "quote": "Sehr gut!",
@@ -35,7 +35,7 @@
   },
   {
    "quote": "Aha!",
-   "n": 152
+   "n": 158
   },
   {
    "quote": "Sehr richtig!",
@@ -47,173 +47,173 @@
   },
   {
    "quote": "Quatsch!",
-   "n": 118
+   "n": 119
   },
   {
    "quote": "Was?",
-   "n": 116
+   "n": 118
   }
  ],
  "zuletzt": [
   {
-   "quote": "Das habt ihr aber dazu gemacht!",
-   "person": "Jörn König",
+   "quote": "Ja, super!",
+   "person": "Simone Borchardt",
+   "party": "CDU/CSU",
+   "to_speaker": "Thomas Pauls",
+   "to_party": "CDU/CSU",
+   "date": "2026-12-16"
+  },
+  {
+   "quote": "Jetzt schreddert er uns!",
+   "person": "Arne Raue",
    "party": "AfD",
-   "to_speaker": "Alaa Alhamwi",
-   "to_party": "Grüne",
-   "date": "2026-12-11"
-  },
-  {
-   "quote": "Ein Stachel im Fleisch der SPD!",
-   "person": "Andreas Bleck",
-   "party": "AfD",
-   "to_speaker": "Karsten Hilse",
+   "to_speaker": "Daniel Zerbin",
    "to_party": "AfD",
-   "date": "2026-12-11"
+   "date": "2026-12-16"
   },
   {
-   "quote": "Jaja!",
-   "person": "Lisa Badum",
+   "quote": "Hä?",
+   "person": "Lamya Kaddor",
    "party": "Grüne",
-   "to_speaker": "Karsten Hilse",
+   "to_speaker": "Daniel Zerbin",
    "to_party": "AfD",
-   "date": "2026-12-11"
+   "date": "2026-12-16"
   },
   {
-   "quote": "Jaja!",
-   "person": "Dr. Jan-Niclas Gesenhues",
+   "quote": "Wo haben Sie denn unterrichtet?",
+   "person": "Helge Limburg",
    "party": "Grüne",
-   "to_speaker": "Karsten Hilse",
+   "to_speaker": "Daniel Zerbin",
    "to_party": "AfD",
-   "date": "2026-12-11"
+   "date": "2026-12-16"
   },
   {
-   "quote": "Dingsda!",
-   "person": "Isabel Mackensen-Geis",
+   "quote": "Da bin ich ja froh, dass Sie mich nicht unterrichtet haben!",
+   "person": "Jan Krampe",
+   "party": "Linke",
+   "to_speaker": "Daniel Zerbin",
+   "to_party": "AfD",
+   "date": "2026-12-16"
+  },
+  {
+   "quote": "Dass Sie sich ausgebreitet haben, ist das Problem!",
+   "person": "Dr. Ralf Stegner",
    "party": "SPD",
-   "to_speaker": "Karsten Hilse",
+   "to_speaker": "Daniel Zerbin",
    "to_party": "AfD",
-   "date": "2026-12-11"
+   "date": "2026-12-16"
   },
   {
-   "quote": "Und warum haben Sie mit denen nicht telefoniert?",
-   "person": "Dr. Jan-Niclas Gesenhues",
+   "quote": "Ja, und den kennen Sie doch gar nicht! Dann erklären Sie mir auch noch mal, was das Opium des Volkes ist!",
+   "person": "Lamya Kaddor",
    "party": "Grüne",
-   "to_speaker": "Karsten Hilse",
+   "to_speaker": "Daniel Zerbin",
    "to_party": "AfD",
-   "date": "2026-12-11"
+   "date": "2026-12-16"
   },
   {
-   "quote": "Nehmen Sie doch die Wählscheibe in die Hand!",
-   "person": "Lisa Badum",
+   "quote": "Wo steht das noch mal? Wo denn? Ich will mal gucken, ob Sie es wissen!",
+   "person": "Lamya Kaddor",
    "party": "Grüne",
-   "to_speaker": "Karsten Hilse",
+   "to_speaker": "Daniel Zerbin",
    "to_party": "AfD",
-   "date": "2026-12-11"
+   "date": "2026-12-16"
   },
   {
-   "quote": "Ja, wie viele Gummibärchen wollen Sie denn noch?",
-   "person": "Katrin Fey",
-   "party": "Linke",
-   "to_speaker": "Karsten Hilse",
+   "quote": "Das ist ein gutes Schlusswort!",
+   "person": "Sebastian Fiedler",
+   "party": "SPD",
+   "to_speaker": "Daniel Zerbin",
    "to_party": "AfD",
-   "date": "2026-12-11"
+   "date": "2026-12-16"
   },
   {
-   "quote": "Da haben sie recht!",
-   "person": "Isabelle Vandre",
-   "party": "Linke",
-   "to_speaker": "Karsten Hilse",
-   "to_party": "AfD",
-   "date": "2026-12-11"
-  },
-  {
-   "quote": "Ja! Danke, dass Sie sich an dem Schild haben fotografieren lassen, Herr Hilse!",
-   "person": "Lisa Badum",
-   "party": "Grüne",
-   "to_speaker": "Karsten Hilse",
-   "to_party": "AfD",
-   "date": "2026-12-11"
-  },
-  {
-   "quote": "Die Konzerne sind gemeint!",
-   "person": "Dr. Fabian Fahl",
-   "party": "Linke",
-   "to_speaker": "Karsten Hilse",
-   "to_party": "AfD",
-   "date": "2026-12-11"
-  },
-  {
-   "quote": "Das ist doch Bullshit!",
-   "person": "Dr. Jan-Niclas Gesenhues",
-   "party": "Grüne",
-   "to_speaker": "Karsten Hilse",
-   "to_party": "AfD",
-   "date": "2026-12-11"
-  },
-  {
-   "quote": "Dafür geben wir dann 8 Milliarden aus!",
-   "person": "Karsten Hilse",
-   "party": "AfD",
-   "to_speaker": "Daniel Rinkert",
+   "quote": "Deswegen hat man Sie immer so schlecht erreicht!",
+   "person": "Dr. Hendrik Hoppenstedt",
+   "party": "CDU/CSU",
+   "to_speaker": "Sebastian Fiedler",
    "to_party": "SPD",
-   "date": "2026-12-11"
+   "date": "2026-12-16"
   },
   {
-   "quote": "Und wie viele davon sind weggefallen?",
-   "person": "Manuel Krauthausen",
-   "party": "AfD",
-   "to_speaker": "Daniel Rinkert",
+   "quote": "Aha!",
+   "person": "Rasha Nasr",
+   "party": "SPD",
+   "to_speaker": "Sebastian Fiedler",
    "to_party": "SPD",
-   "date": "2026-12-11"
+   "date": "2026-12-16"
   },
   {
-   "quote": "China!",
-   "person": "Karsten Hilse",
+   "quote": "Versorgungsposten?",
+   "person": "Arne Raue",
    "party": "AfD",
-   "to_speaker": "Daniel Rinkert",
+   "to_speaker": "Sebastian Fiedler",
    "to_party": "SPD",
-   "date": "2026-12-11"
+   "date": "2026-12-16"
   },
   {
-   "quote": "Die sind alle arbeitslos, weil es keine Industrie mehr gibt!",
-   "person": "Manuel Krauthausen",
+   "quote": "Das verhindert Terroranschläge?",
+   "person": "Stephan Brandner",
    "party": "AfD",
-   "to_speaker": "Daniel Rinkert",
+   "to_speaker": "Sebastian Fiedler",
    "to_party": "SPD",
-   "date": "2026-12-11"
+   "date": "2026-12-16"
   },
   {
-   "quote": "Habe ich nicht!",
-   "person": "Karsten Hilse",
+   "quote": "Ja! Genau so ist das! Das ist die Wahrheit!",
+   "person": "Stephan Brandner",
    "party": "AfD",
-   "to_speaker": "Lisa Badum",
-   "to_party": "Grüne",
-   "date": "2026-12-11"
+   "to_speaker": "Sebastian Fiedler",
+   "to_party": "SPD",
+   "date": "2026-12-16"
   },
   {
-   "quote": "Ich habe mich nicht fotografieren lassen!",
-   "person": "Karsten Hilse",
-   "party": "AfD",
-   "to_speaker": "Lisa Badum",
-   "to_party": "Grüne",
-   "date": "2026-12-11"
+   "quote": "Nichts! Null!",
+   "person": "Detlef Seif",
+   "party": "CDU/CSU",
+   "to_speaker": "Sebastian Fiedler",
+   "to_party": "SPD",
+   "date": "2026-12-16"
   },
   {
-   "quote": "Dann bauen die das eben! Es gibt halt keine Subventionen mehr! Jeder darf bauen, was er will!",
-   "person": "Dr. Rainer Kraft",
-   "party": "AfD",
-   "to_speaker": "Lisa Badum",
-   "to_party": "Grüne",
-   "date": "2026-12-11"
-  },
-  {
-   "quote": "Die Sonne genießen!",
-   "person": "Dr. Jan-Niclas Gesenhues",
+   "quote": "Nicht! Null, genau! Die haben ja auch kein Interesse daran!",
+   "person": "Dr. Irene Mihalic",
    "party": "Grüne",
-   "to_speaker": "Karsten Hilse",
+   "to_speaker": "Sebastian Fiedler",
+   "to_party": "SPD",
+   "date": "2026-12-16"
+  },
+  {
+   "quote": "Das ist falsch! Das ist falsch! Sie behaupten die Unwahrheit!",
+   "person": "Martin Hess",
+   "party": "AfD",
+   "to_speaker": "Sebastian Fiedler",
+   "to_party": "SPD",
+   "date": "2026-12-16"
+  },
+  {
+   "quote": "Und Sie stehen bei 6 Prozent!",
+   "person": "Steffen Janich",
+   "party": "AfD",
+   "to_speaker": "Sebastian Fiedler",
+   "to_party": "SPD",
+   "date": "2026-12-16"
+  },
+  {
+   "quote": "Ah!",
+   "person": "Dr. Hendrik Hoppenstedt",
+   "party": "CDU/CSU",
+   "to_speaker": "Daniel Zerbin",
    "to_party": "AfD",
-   "date": "2026-12-11"
+   "date": "2026-12-16"
+  },
+  {
+   "quote": "Das ist Gott sei Dank vorbei!",
+   "person": "Sebastian Fiedler",
+   "party": "SPD",
+   "to_speaker": "Daniel Zerbin",
+   "to_party": "AfD",
+   "date": "2026-12-16"
   }
  ]
 }
