@@ -1,5 +1,5 @@
 {
- "gesamt": 49743,
+ "gesamt": 50271,
  "jahre": [
   2025,
   2026
@@ -7,23 +7,23 @@
  "haeufig": [
   {
    "quote": "Ja!",
-   "n": 502
+   "n": 509
   },
   {
    "quote": "Genau!",
-   "n": 486
+   "n": 491
   },
   {
    "quote": "So ist es!",
-   "n": 432
+   "n": 436
   },
   {
    "quote": "Hört! Hört!",
-   "n": 311
+   "n": 316
   },
   {
    "quote": "Richtig!",
-   "n": 282
+   "n": 286
   },
   {
    "quote": "Nein!",
@@ -31,189 +31,189 @@
   },
   {
    "quote": "Sehr gut!",
-   "n": 163
+   "n": 164
   },
   {
    "quote": "Aha!",
-   "n": 158
+   "n": 161
   },
   {
    "quote": "Sehr richtig!",
-   "n": 142
+   "n": 143
   },
   {
    "quote": "Doch!",
-   "n": 135
+   "n": 138
+  },
+  {
+   "quote": "Was?",
+   "n": 121
   },
   {
    "quote": "Quatsch!",
    "n": 119
-  },
-  {
-   "quote": "Was?",
-   "n": 118
   }
  ],
  "zuletzt": [
   {
-   "quote": "Ja, super!",
-   "person": "Simone Borchardt",
-   "party": "CDU/CSU",
-   "to_speaker": "Thomas Pauls",
+   "quote": "Hört! Hört!",
+   "person": "Stefan Keuter",
+   "party": "AfD",
+   "to_speaker": "Fabian Jacobi",
+   "to_party": "AfD",
+   "date": "2026-12-17"
+  },
+  {
+   "quote": "Gut! Ich werde nicht klagen!",
+   "person": "Julian Joswig",
+   "party": "Grüne",
+   "to_speaker": "Hans Koller",
    "to_party": "CDU/CSU",
-   "date": "2026-12-16"
+   "date": "2026-12-17"
   },
   {
-   "quote": "Jetzt schreddert er uns!",
-   "person": "Arne Raue",
+   "quote": "Sie haben mir nicht zugehört! Produktion in Salzgitter!",
+   "person": "Dunja Kreiser",
+   "party": "SPD",
+   "to_speaker": "Marc Bernhard",
+   "to_party": "AfD",
+   "date": "2026-12-17"
+  },
+  {
+   "quote": "Ja! Aufwachsende, neue Technologien!",
+   "person": "Dunja Kreiser",
+   "party": "SPD",
+   "to_speaker": "Marc Bernhard",
+   "to_party": "AfD",
+   "date": "2026-12-17"
+  },
+  {
+   "quote": "Sie scheitern ja schon in Sachsen-Anhalt!",
+   "person": "Dr. Sandra Detzer",
+   "party": "Grüne",
+   "to_speaker": "Marc Bernhard",
+   "to_party": "AfD",
+   "date": "2026-12-17"
+  },
+  {
+   "quote": "Ja, aber nicht aus Deutschland!",
+   "person": "Marc Bernhard",
    "party": "AfD",
-   "to_speaker": "Daniel Zerbin",
-   "to_party": "AfD",
-   "date": "2026-12-16"
+   "to_speaker": "Sebastian Roloff",
+   "to_party": "SPD",
+   "date": "2026-12-17"
   },
   {
-   "quote": "Hä?",
-   "person": "Lamya Kaddor",
+   "quote": "Das ist richtig: solange er an der Steckdose hängt!",
+   "person": "Marc Bernhard",
+   "party": "AfD",
+   "to_speaker": "Sebastian Roloff",
+   "to_party": "SPD",
+   "date": "2026-12-17"
+  },
+  {
+   "quote": "Weniger als vorher!",
+   "person": "Marc Bernhard",
+   "party": "AfD",
+   "to_speaker": "Sebastian Roloff",
+   "to_party": "SPD",
+   "date": "2026-12-17"
+  },
+  {
+   "quote": "Nein, wir leben in einer Planwirtschaft!",
+   "person": "Marc Bernhard",
+   "party": "AfD",
+   "to_speaker": "Sebastian Roloff",
+   "to_party": "SPD",
+   "date": "2026-12-17"
+  },
+  {
+   "quote": "Ihr habt die Wettbewerbsbedingungen so schlecht gemacht, dass hier keiner mehr produziert!",
+   "person": "Marc Bernhard",
+   "party": "AfD",
+   "to_speaker": "Sebastian Roloff",
+   "to_party": "SPD",
+   "date": "2026-12-17"
+  },
+  {
+   "quote": "Julian!",
+   "person": "Dr. Alaa Alhamwi",
    "party": "Grüne",
-   "to_speaker": "Daniel Zerbin",
-   "to_party": "AfD",
-   "date": "2026-12-16"
+   "to_speaker": "Sebastian Roloff",
+   "to_party": "SPD",
+   "date": "2026-12-17"
   },
   {
-   "quote": "Wo haben Sie denn unterrichtet?",
-   "person": "Helge Limburg",
+   "quote": "Nichts!",
+   "person": "Dr. Alaa Alhamwi",
    "party": "Grüne",
-   "to_speaker": "Daniel Zerbin",
-   "to_party": "AfD",
-   "date": "2026-12-16"
+   "to_speaker": "Julian Joswig",
+   "to_party": "Grüne",
+   "date": "2026-12-17"
   },
   {
-   "quote": "Da bin ich ja froh, dass Sie mich nicht unterrichtet haben!",
-   "person": "Jan Krampe",
+   "quote": "Zurück in die Zukunft!",
+   "person": "Dr. Klaus Wiener",
+   "party": "CDU/CSU",
+   "to_speaker": "Julian Joswig",
+   "to_party": "Grüne",
+   "date": "2026-12-17"
+  },
+  {
+   "quote": "Das ist falsch!",
+   "person": "Dr. Klaus Wiener",
+   "party": "CDU/CSU",
+   "to_speaker": "Lorenz Gösta Beutin",
+   "to_party": "Linke",
+   "date": "2026-12-17"
+  },
+  {
+   "quote": "Sehr gut, Gösta!",
+   "person": "Cem Ince",
    "party": "Linke",
-   "to_speaker": "Daniel Zerbin",
-   "to_party": "AfD",
-   "date": "2026-12-16"
+   "to_speaker": "Lorenz Gösta Beutin",
+   "to_party": "Linke",
+   "date": "2026-12-17"
   },
   {
-   "quote": "Dass Sie sich ausgebreitet haben, ist das Problem!",
-   "person": "Dr. Ralf Stegner",
-   "party": "SPD",
-   "to_speaker": "Daniel Zerbin",
-   "to_party": "AfD",
-   "date": "2026-12-16"
-  },
-  {
-   "quote": "Ja, und den kennen Sie doch gar nicht! Dann erklären Sie mir auch noch mal, was das Opium des Volkes ist!",
-   "person": "Lamya Kaddor",
+   "quote": "Gut!",
+   "person": "Michael Kellner",
    "party": "Grüne",
-   "to_speaker": "Daniel Zerbin",
-   "to_party": "AfD",
-   "date": "2026-12-16"
+   "to_speaker": "Hans Koller",
+   "to_party": "CDU/CSU",
+   "date": "2026-12-17"
   },
   {
-   "quote": "Wo steht das noch mal? Wo denn? Ich will mal gucken, ob Sie es wissen!",
-   "person": "Lamya Kaddor",
+   "quote": "Sorgen Sie dafür, dass die Frauenhäuser weiter unterstützt werden in Sachsen-Anhalt!",
+   "person": "Dr. Sandra Detzer",
    "party": "Grüne",
-   "to_speaker": "Daniel Zerbin",
+   "to_speaker": "Adam Balten",
    "to_party": "AfD",
-   "date": "2026-12-16"
+   "date": "2026-12-17"
   },
   {
-   "quote": "Das ist ein gutes Schlusswort!",
-   "person": "Sebastian Fiedler",
-   "party": "SPD",
-   "to_speaker": "Daniel Zerbin",
-   "to_party": "AfD",
-   "date": "2026-12-16"
+   "quote": "Ach so? Dann können Sie uns ja zustimmen!",
+   "person": "Nicole Höchst",
+   "party": "AfD",
+   "to_speaker": "Jan van Aken",
+   "to_party": "Linke",
+   "date": "2026-12-17"
   },
   {
-   "quote": "Deswegen hat man Sie immer so schlecht erreicht!",
-   "person": "Dr. Hendrik Hoppenstedt",
+   "quote": "Effizient!",
+   "person": "Dr. Klaus Wiener",
    "party": "CDU/CSU",
-   "to_speaker": "Sebastian Fiedler",
-   "to_party": "SPD",
-   "date": "2026-12-16"
+   "to_speaker": "Chantal Kopf",
+   "to_party": "Grüne",
+   "date": "2026-12-17"
   },
   {
-   "quote": "Aha!",
-   "person": "Rasha Nasr",
-   "party": "SPD",
-   "to_speaker": "Sebastian Fiedler",
-   "to_party": "SPD",
-   "date": "2026-12-16"
-  },
-  {
-   "quote": "Versorgungsposten?",
-   "person": "Arne Raue",
-   "party": "AfD",
-   "to_speaker": "Sebastian Fiedler",
-   "to_party": "SPD",
-   "date": "2026-12-16"
-  },
-  {
-   "quote": "Das verhindert Terroranschläge?",
-   "person": "Stephan Brandner",
-   "party": "AfD",
-   "to_speaker": "Sebastian Fiedler",
-   "to_party": "SPD",
-   "date": "2026-12-16"
-  },
-  {
-   "quote": "Ja! Genau so ist das! Das ist die Wahrheit!",
-   "person": "Stephan Brandner",
-   "party": "AfD",
-   "to_speaker": "Sebastian Fiedler",
-   "to_party": "SPD",
-   "date": "2026-12-16"
-  },
-  {
-   "quote": "Nichts! Null!",
-   "person": "Detlef Seif",
+   "quote": "Was hat das mit Ihrem Antrag zu tun?",
+   "person": "Nicklas Kappe",
    "party": "CDU/CSU",
-   "to_speaker": "Sebastian Fiedler",
-   "to_party": "SPD",
-   "date": "2026-12-16"
-  },
-  {
-   "quote": "Nicht! Null, genau! Die haben ja auch kein Interesse daran!",
-   "person": "Dr. Irene Mihalic",
-   "party": "Grüne",
-   "to_speaker": "Sebastian Fiedler",
-   "to_party": "SPD",
-   "date": "2026-12-16"
-  },
-  {
-   "quote": "Das ist falsch! Das ist falsch! Sie behaupten die Unwahrheit!",
-   "person": "Martin Hess",
-   "party": "AfD",
-   "to_speaker": "Sebastian Fiedler",
-   "to_party": "SPD",
-   "date": "2026-12-16"
-  },
-  {
-   "quote": "Und Sie stehen bei 6 Prozent!",
-   "person": "Steffen Janich",
-   "party": "AfD",
-   "to_speaker": "Sebastian Fiedler",
-   "to_party": "SPD",
-   "date": "2026-12-16"
-  },
-  {
-   "quote": "Ah!",
-   "person": "Dr. Hendrik Hoppenstedt",
-   "party": "CDU/CSU",
-   "to_speaker": "Daniel Zerbin",
-   "to_party": "AfD",
-   "date": "2026-12-16"
-  },
-  {
-   "quote": "Das ist Gott sei Dank vorbei!",
-   "person": "Sebastian Fiedler",
-   "party": "SPD",
-   "to_speaker": "Daniel Zerbin",
-   "to_party": "AfD",
-   "date": "2026-12-16"
+   "to_speaker": "Chantal Kopf",
+   "to_party": "Grüne",
+   "date": "2026-12-17"
   }
  ]
 }
