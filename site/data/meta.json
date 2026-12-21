@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T11:52:36Z",
+ "generated_at": "2026-12-21T14:43:10Z",
  "wahlperioden": [
   {
    "wp": 19,
@@ -101,11 +101,11 @@
   },
   {
    "wp": 21,
-   "sitzungen": 118,
-   "reden": 15939,
-   "ereignisse": 188472,
+   "sitzungen": 119,
+   "reden": 16015,
+   "ereignisse": 189600,
    "von": "2025-03-25",
-   "bis": "2026-12-17",
+   "bis": "2026-12-18",
    "fraktionen": [
     "CDU/CSU",
     "SPD",
@@ -126,7 +126,7 @@
     },
     {
      "von": "2025-05-06",
-     "bis": "2026-12-20",
+     "bis": "2026-12-21",
      "parteien": [
       "CDU/CSU",
       "SPD"
